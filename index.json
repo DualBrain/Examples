@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "samples": [
+    {
+      "id": "console/HelloWorld",
+      "category": "console",
+      "name": "Hello, World",
+      "description": "The smallest complete Visual Basic program: print a line, ask for a name and greet the person.",
+      "level": "beginner",
+      "project": "HelloWorld.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": []
+    }
+  ]
+}
