@@ -898,6 +898,24 @@
       ]
     },
     {
+      "id": "vbpge/demos/KeyTest",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Key Test",
+      "description": "An on-screen keyboard that lights each key while you hold it, shows the Caps Lock and Num Lock states, and lists the most recent key events. It is a quick way to see exactly what the engine reports for your keyboard.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "KeyTest.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
       "id": "vbpge/demos/LayerListDemo",
       "technology": "vbpge",
       "category": "demos",

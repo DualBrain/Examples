@@ -1,6 +1,6 @@
 # Index of examples
 
-146 samples. Open a folder to read its README and run it with `dotnet run`.
+147 samples. Open a folder to read its README and run it with `dotnet run`.
 
 Levels are numbered like courses: **101** beginner, **201** intermediate, **301** advanced, **401** is for the ones that make you ask why they are even in this list.
 
@@ -133,6 +133,7 @@ Levels are numbered like courses: **101** beginner, **201** intermediate, **301*
 | [Geometry Demo](vbpge/demos/GeometryDemo) | 201 | Windows, Linux, macOS | [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | A circle that follows the mouse over four shapes, showing which shapes it overlaps, where outlines cross and where a ray bounces. |
 | [GW-BASIC Screen](vbpge/demos/GwBasic) | 101 | Windows, Linux, macOS | [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | A mock-up of the startup screen of GW-BASIC 3.23 in 80 by 25 text mode: the banner, the Ok prompt, the function key bar along the bottom and a blinking cursor. |
 | [Hardware 3D Demo](vbpge/demos/Hardware3DDemo) | 301 | Windows, Linux, macOS | [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | Three textured cubes turn at different distances, drawn with a perspective projection, a depth buffer and face culling. |
+| [Key Test](vbpge/demos/KeyTest) | 201 | Windows, Linux, macOS | [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | An on-screen keyboard that lights each key while you hold it, shows the Caps Lock and Num Lock states, and lists the most recent key events. It is a quick way to see exactly what the engine reports for your keyboard. |
 | [Layer List Demo](vbpge/demos/LayerListDemo) | 101 | Windows, Linux, macOS | [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | A layers panel like the one in an image editor: a list of colored layers with one selected, which you can reorder, add to and remove from. |
 | [Mod Demo](vbpge/demos/ModDemo) | 301 | Windows, Linux, macOS | [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | A module player in the spirit of MOD4WIN, the Windows tracker player of the 1990s, with a WinAmp style playlist editor. |
 | [MP3 Demo](vbpge/demos/Mp3Demo) | 301 | Windows, Linux, macOS | [NLayer](https://www.nuget.org/packages/NLayer), [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | An MP3 player that shows how to teach the sound engine a file format it does not have. |
