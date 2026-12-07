@@ -224,7 +224,7 @@ Module Program
       Fail(s.Id, $"target framework {tfm}: samples target .NET 10 or later")
       ok = False
     End If
-    For Each setting In {"LangVersion", "OptionExplicit", "OptionStrict", "OptionInfer"}
+    For Each setting In {"LangVersion", "OptionExplicit", "OptionStrict", "OptionInfer", "OptionCompare", "UseWindowsForms", "TreatWarningsAsErrors", "RemoveIntegerChecks", "PublishAot", "InvariantGlobalization", "OptimizationPreference", "StackTraceSupport"}
       If Not xml.Descendants(setting).Any() Then
         Fail(s.Id, $"the .vbproj needs <{setting}> (latest, or On unless the README explains why not)")
         ok = False

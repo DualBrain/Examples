@@ -20,8 +20,14 @@ console/
    be supported when the first one arrives.)
 3. **Everything is in the `.vbproj`.** A sample is copied out of the repository on its own, so nothing is inherited from a
    parent folder. The project sets `<TargetFramework>net10.0</TargetFramework>` (`net10.0-windows` for a Windows-only
-   sample), `<LangVersion>latest</LangVersion>` so the newest language features are available, and `<OptionExplicit>`,
-   `<OptionStrict>` and `<OptionInfer>`, all `On`. The checker requires them.
+   sample), `<LangVersion>latest</LangVersion>` so the newest language features are available, `<OptionExplicit>`,
+   `<OptionStrict>` and `<OptionInfer>` all `On`, `<OptionCompare>Binary</OptionCompare>`,
+   `<UseWindowsForms>false</UseWindowsForms>` (`true` only for a Windows Forms sample),
+   `<TreatWarningsAsErrors>false</TreatWarningsAsErrors>` and `<RemoveIntegerChecks>false</RemoveIntegerChecks>`. Overflow
+   is checked; a port of C# code that relies on wraparound may set the last one `true`, with a comment saying why.
+   The Native AOT settings (`PublishAot`, `InvariantGlobalization`, `OptimizationPreference`, `StackTraceSupport`) are
+   written out with their default values so they are easy to find and change; they do not change how the sample builds
+   or runs until one is changed. The checker requires all of them.
 4. **Option Strict On** unless a sample must turn it off. Then set `<OptionStrict>Off</OptionStrict>` and say why in a
    comment next to it.
 5. **The top-level folder is the technology** (`console`, `winforms`, `quickvb`, `vbpge`, `audio`, `roslyn`): what a person

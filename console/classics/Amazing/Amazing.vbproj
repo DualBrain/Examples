@@ -3,13 +3,22 @@
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <RootNamespace>Amazing</RootNamespace>
-    <!-- Option Strict is off on purpose: the program keeps MBASIC's untyped arrays and Single variables used as
-         array indexes, so it reads like the original listing. Making it strict would mean a CInt on most lines. -->
-    <OptionStrict>Off</OptionStrict>
     <TargetFramework>net10.0</TargetFramework>
     <LangVersion>latest</LangVersion>
     <OptionExplicit>On</OptionExplicit>
+    <!-- Option Strict is off on purpose: the program keeps MBASIC's untyped arrays and Single variables used as
+         array indexes, so it reads like the original listing. Making it strict would mean a CInt on most lines. -->
+    <OptionStrict>Off</OptionStrict>
     <OptionInfer>On</OptionInfer>
+    <OptionCompare>Binary</OptionCompare>
+    <UseWindowsForms>false</UseWindowsForms>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <!-- Native AOT: these are the defaults, written out so they are easy to find and change. -->
+    <PublishAot>false</PublishAot>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <OptimizationPreference>Blended</OptimizationPreference>
+    <StackTraceSupport>true</StackTraceSupport>
   </PropertyGroup>
 
 </Project>
