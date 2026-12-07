@@ -1,0 +1,32 @@
+name: release
+
+# The release step: regenerates index.json and INDEX.md from the samples now in the repository and commits them.
+# Run it from the Actions tab (Run workflow) when you want the published list brought up to date.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      # Full check first: a sample with a bad README or a build error must not be released.
+      - run: dotnet run --project ci-tools/Indexer -- build --allow-stale
+      - run: dotnet run --project ci-tools/Indexer -- index
+      - name: Commit the generated files
+        run: |
+          if [ -n "$(git status --porcelain index.json INDEX.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add index.json INDEX.md
+            git commit -m "Release: regenerate index.json and INDEX.md"
+            git push
+          else
+            echo "index.json and INDEX.md are already current"
+          fi

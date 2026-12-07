@@ -2,11 +2,93 @@
   "version": 1,
   "samples": [
     {
-      "id": "console/HelloWorld",
-      "category": "console",
+      "id": "console/classics/AceyDucey",
+      "technology": "console",
+      "category": "classics",
+      "name": "Acey Ducey",
+      "description": "The card game Acey-Ducey from *BASIC Computer Games*.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "AceyDucey.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/classics/Amazing",
+      "technology": "console",
+      "category": "classics",
+      "name": "Amazing",
+      "description": "The maze generator AMAZING from *BASIC Computer Games*.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Amazing.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/classics/Cube",
+      "technology": "console",
+      "category": "classics",
+      "name": "Cube",
+      "description": "The game CUBE from *BASIC Computer Games*.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Cube.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/dotnet/FileSystemWatcher",
+      "technology": "console",
+      "category": "dotnet",
+      "name": "File System Watcher",
+      "description": "Watches a folder and prints a line each time a text file in it is created, changed, renamed or deleted.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "FileSystemWatcher.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/dotnet/Json101",
+      "technology": "console",
+      "category": "dotnet",
+      "name": "Json101",
+      "description": "Reads JSON from a web service and works with it: how many times each release of a GitHub project has been downloaded.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Json101.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/learning/HelloWorld",
+      "technology": "console",
+      "category": "learning",
       "name": "Hello, World",
       "description": "The smallest complete Visual Basic program: print a line, ask for a name and greet the person.",
-      "level": "beginner",
+      "level": 101,
+      "levelName": "Beginner",
       "project": "HelloWorld.vbproj",
       "platforms": [
         "windows",
@@ -14,6 +96,143 @@
         "macos"
       ],
       "needs": []
+    },
+    {
+      "id": "console/programming/QSortModern",
+      "technology": "console",
+      "category": "programming",
+      "name": "Quick Sort, the short way",
+      "description": "Quicksort in a handful of lines using LINQ, in the style of the two-line version in Haskell.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "QSortModern.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/programming/SortTest",
+      "technology": "console",
+      "category": "programming",
+      "name": "Sort Test",
+      "description": "Two simple sorts, an exchange sort and a bubble sort, run on the same 1000 random numbers and timed.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "SortTest.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/programming/TinyBASIC",
+      "technology": "console",
+      "category": "programming",
+      "name": "Tiny BASIC",
+      "description": "A small Tiny BASIC interpreter written in Visual Basic.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "TinyBASIC.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/tools/CompareFolders",
+      "technology": "console",
+      "category": "tools",
+      "name": "Compare Folders",
+      "description": "Compares two folders, including everything inside them, and lists what only one of them has and which files differ in size.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "CompareFolders.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/tui/Tui",
+      "technology": "console",
+      "category": "tui",
+      "name": "Terminal UI",
+      "description": "A small text-mode application with a menu bar, a window with controls, message boxes and a status bar, using the Terminal.Gui library.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Tui.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "Terminal.Gui"
+      ]
+    },
+    {
+      "id": "quickvb/games/Gorilla",
+      "technology": "quickvb",
+      "category": "games",
+      "name": "Gorilla",
+      "description": "Microsoft's QBasic Gorillas, a two-player game in which two gorillas on a city skyline throw exploding bananas at each other.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Gorilla.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "QB.Compatibility",
+        "QB.Compatibility.Sdl"
+      ]
+    },
+    {
+      "id": "quickvb/games/Nibbles",
+      "technology": "quickvb",
+      "category": "games",
+      "name": "Nibbles",
+      "description": "Microsoft's QBasic Nibbles, a snake game for one or two players, converted to Visual Basic.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Nibbles.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "QB.Compatibility"
+      ]
+    },
+    {
+      "id": "quickvb/tools/RemLine",
+      "technology": "quickvb",
+      "category": "tools",
+      "name": "RemLine",
+      "description": "Microsoft's QBasic line-number removal utility, converted to Visual Basic.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "RemLine.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "QB.Compatibility"
+      ]
     }
   ]
 }

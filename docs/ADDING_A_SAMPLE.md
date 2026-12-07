@@ -1,13 +1,14 @@
 # Adding a sample
 
-A sample is one folder, `category/Name`, that builds and runs on its own.
+A sample is one folder, `technology/Name` or `technology/category/Name`, that builds and runs on its own.
 
 ```
 console/
-  HelloWorld/
-    HelloWorld.vbproj
-    Program.vb
-    README.md
+  learning/
+    HelloWorld/
+      HelloWorld.vbproj
+      Program.vb
+      README.md
 ```
 
 ## Rules
@@ -15,12 +16,14 @@ console/
 1. **Self-contained.** It builds with `dotnet run` and nothing else. Libraries come from NuGet with a version
    (`PackageReference`), never a `ProjectReference` or a path outside the folder, and no native DLLs are committed:
    use the library's runtime NuGet package instead.
-2. **One project per folder.** The folder that holds the `.vbproj` is the sample.
+2. **One project per folder.** The folder that holds the `.vbproj` is the sample. (Samples made of several projects will
+   be supported when the first one arrives.)
 3. **Target .NET 10.** `Directory.Build.props` sets `net10.0`. A Windows-only sample sets
    `<TargetFramework>net10.0-windows</TargetFramework>` in its own `.vbproj`.
 4. **Option Strict On** is the default here. Say so in a comment if a sample must turn it off, and why.
-5. **A category is the top-level folder** (`console`, `winforms`, `games`, `qb-compatibility`, `audio`, `compilers`, `tools`).
-   Add a new one only when several samples need it, and add it to the README table.
+5. **The top-level folder is the technology** (`console`, `winforms`, `quickvb`, `vbpge`, `audio`, `roslyn`): what a person
+   chose to build with. A second folder is an optional category (`games`, `tools`, `learning`). Add a technology only
+   when several samples need it, and add it to the README table.
 6. **A README.md** in the shape below.
 
 ## The README
@@ -30,7 +33,7 @@ console/
 
 The smallest complete Visual Basic program: print a line, ask for a name and greet the person.
 
-**Level:** Beginner
+**Level:** 101
 
 ## Run it
 ...
@@ -38,7 +41,10 @@ The smallest complete Visual Basic program: print a line, ask for a name and gre
 
 - The first line is the title, which becomes the sample's name in the picker.
 - The first paragraph after it is the description: one or two sentences.
-- A `**Level:**` line holds `Beginner`, `Intermediate` or `Advanced`.
+- A `**Level:**` line holds a course-style number: **101** beginner, **201** intermediate, **301** advanced, or **401**
+  for the ones that make you wonder why they are even in this list.
+  This repository is for 101, 201 and 301. A 401 is a project that has outgrown a sample: it gets its own repository,
+  and 401 stays in the scale for that reason.
 - Everything else is yours: what it demonstrates, controls, screenshots, links.
 
 Nothing else is written down. **Platforms** come from the target framework (`-windows` means Windows only) and the
@@ -47,9 +53,9 @@ Nothing else is written down. **Platforms** come from the target framework (`-wi
 ## Check it
 
 ```
-dotnet run --project ci-tools/Indexer -- index    # regenerate index.json
-dotnet run --project ci-tools/Indexer -- build    # validate every sample and build what supports this OS
+dotnet run --project ci-tools/Indexer -- build --allow-stale    # validate every sample and build what supports this OS
 ```
 
-Commit the regenerated `index.json` with the sample. CI runs the same build on Linux and Windows and fails if
-`index.json` is out of date, a README is missing a part, or a sample targets older than .NET 10.
+Do not touch `index.json` or `INDEX.md`. They list what has been released, so a new sample is not in them until the next
+release, which regenerates them (the *release* workflow in the Actions tab; locally, `-- index` does the same). CI runs
+the build on Linux and Windows and fails if a README is missing a part or a sample targets older than .NET 10.

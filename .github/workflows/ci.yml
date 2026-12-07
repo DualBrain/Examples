@@ -22,5 +22,6 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           global-json-file: global.json
-      # Validates every sample (README and project file), checks index.json is current, builds each sample that supports this OS.
-      - run: dotnet run --project ci-tools/Indexer -- build
+      # Validates every sample (README and project file) and builds each one that supports this OS.
+      # index.json and INDEX.md list what has been released, so they may trail the samples: the release workflow regenerates them.
+      - run: dotnet run --project ci-tools/Indexer -- build --allow-stale

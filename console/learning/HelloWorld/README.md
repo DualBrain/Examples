@@ -2,7 +2,7 @@
 
 The smallest complete Visual Basic program: print a line, ask for a name and greet the person.
 
-**Level:** Beginner
+**Level:** 101
 
 ## Run it
 

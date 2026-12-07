@@ -1,10 +1,10 @@
 ' Maintains index.json, the catalog the VSCodeVB extension reads, from the samples themselves.
 '
-'   dotnet run --project ci-tools/Indexer -- index    write index.json
-'   dotnet run --project ci-tools/Indexer -- check    validate every sample; fail if index.json is out of date
+'   dotnet run --project ci-tools/Indexer -- index    write index.json and INDEX.md
+'   dotnet run --project ci-tools/Indexer -- check    validate every sample; fail if index.json or INDEX.md is out of date
 '   dotnet run --project ci-tools/Indexer -- build    check, then build each sample that supports this OS
 '
-' A sample is the folder that holds a .vbproj, inside a category folder (category/Name). What is read:
+' A sample is the folder that holds a .vbproj, inside a technology folder, optionally a category folder (technology/Name or technology/category/Name). What is read:
 '   README.md  "# Title" (the name), the first paragraph after it (the description) and a "**Level:** Beginner" line
 '   .vbproj    the target framework (a "-windows" one means Windows only) and the PackageReference list (needs)
 
@@ -17,7 +17,12 @@ Imports System.Xml.Linq
 
 Module Program
 
-  Private ReadOnly Levels As String() = {"beginner", "intermediate", "advanced"}
+  ' Levels are numbered like course numbers: 101 is the first course, 401 the last.
+  Private ReadOnly Levels As New SortedDictionary(Of Integer, String) From {
+    {101, "Beginner"},
+    {201, "Intermediate"},
+    {301, "Advanced"},
+    {401, "Why is this even in this list?"}}
   Private ReadOnly AllPlatforms As String() = {"windows", "linux", "macos"}
   Private ReadOnly SkipFolders As New HashSet(Of String) From {".git", ".github", "bin", "obj", "ci-tools", "docs"}
   Private Const DefaultTargetFramework As String = "net10.0" ' Directory.Build.props
@@ -30,10 +35,12 @@ Module Program
 
   Class Sample
     Public Property Id As String = ""
+    Public Property Technology As String = ""
     Public Property Category As String = ""
     Public Property Name As String = ""
     Public Property Description As String = ""
-    Public Property Level As String = ""
+    Public Property Level As Integer
+    Public Property LevelName As String = ""
     Public Property Project As String = ""
     Public Property Platforms As String() = {}
     Public Property Needs As String() = {}
@@ -64,21 +71,36 @@ Module Program
       Return 1
     End If
 
-    Dim indexFile = Path.Combine(root, "index.json")
-    Dim rendered = Render(samples)
+    ' The two generated files: the catalog the extension reads, and the one people read.
+    Dim generated As New Dictionary(Of String, String) From {
+      {"index.json", Render(samples)},
+      {"INDEX.md", RenderCatalog(samples)}}
 
     If command = "index" Then
-      File.WriteAllText(indexFile, rendered)
-      Console.WriteLine($"index.json: {samples.Count} sample(s)")
+      For Each file In generated
+        IO.File.WriteAllText(Path.Combine(root, file.Key), file.Value)
+      Next
+      Console.WriteLine($"index.json and INDEX.md: {samples.Count} sample(s)")
       Return 0
     End If
 
-    Dim current = If(File.Exists(indexFile), File.ReadAllText(indexFile).Replace(vbCrLf, vbLf), "")
-    If current <> rendered Then
-      Console.Error.WriteLine("index.json is out of date: run  dotnet run --project ci-tools/Indexer -- index  and commit it.")
-      Return 1
-    End If
-    Console.WriteLine($"{samples.Count} sample(s) valid, index.json current")
+    ' --allow-stale: pull requests do not have to carry the generated files; the workflow regenerates them after the merge.
+    Dim allowStale = args.Contains("--allow-stale")
+    Dim outOfDate = False
+    For Each file In generated
+      Dim path = IO.Path.Combine(root, file.Key)
+      Dim current = If(IO.File.Exists(path), IO.File.ReadAllText(path).Replace(vbCrLf, vbLf), "")
+      If current <> file.Value Then
+        If allowStale Then
+          Console.WriteLine($"{file.Key} is out of date (allowed: it is regenerated after the merge).")
+        Else
+          Console.Error.WriteLine($"{file.Key} is out of date: run  dotnet run --project ci-tools/Indexer -- index  and commit it.")
+          outOfDate = True
+        End If
+      End If
+    Next
+    If outOfDate Then Return 1
+    Console.WriteLine($"{samples.Count} sample(s) valid")
 
     If command = "build" Then Return BuildAll(root, samples)
     Return 0
@@ -114,11 +136,11 @@ Module Program
     For Each folder In FindSamples(root, root)
       Dim id = Path.GetRelativePath(root, folder).Replace("\"c, "/"c)
       Dim parts = id.Split("/"c)
-      If parts.Length < 2 Then
-        Fail(id, "a sample belongs in a category folder (category/Name)")
+      If parts.Length < 2 OrElse parts.Length > 3 Then
+        Fail(id, "a sample is technology/Name or technology/category/Name")
         Continue For
       End If
-      Dim s As New Sample With {.Id = id, .Category = parts(0)}
+      Dim s As New Sample With {.Id = id, .Technology = parts(0), .Category = If(parts.Length = 3, parts(1), "")}
       If ReadReadme(s, folder) AndAlso ReadProject(s, folder) Then samples.Add(s)
     Next
     Return samples.OrderBy(Function(x) x.Id, StringComparer.OrdinalIgnoreCase).ToList()
@@ -162,16 +184,18 @@ Module Program
       ok = False
     End If
 
-    Dim level = Regex.Match(text, "^\*\*Level:\*\*[ \t]*(\S+)[ \t]*$", RegexOptions.IgnoreCase Or RegexOptions.Multiline)
-    If Not level.Success OrElse Not Levels.Contains(level.Groups(1).Value.ToLowerInvariant()) Then
-      Fail(s.Id, $"README.md needs a ""**Level:** Beginner"" line (one of {String.Join(", ", Levels)})")
+    Dim level = Regex.Match(text, "^\*\*Level:\*\*[ \t]*(\d+)[ \t]*$", RegexOptions.Multiline)
+    Dim number As Integer
+    If Not level.Success OrElse Not Integer.TryParse(level.Groups(1).Value, number) OrElse Not Levels.ContainsKey(number) Then
+      Fail(s.Id, $"README.md needs a ""**Level:** 101"" line (one of {String.Join(", ", Levels.Keys)})")
       ok = False
     End If
 
     If ok Then
       s.Name = title.Groups(1).Value
       s.Description = description
-      s.Level = level.Groups(1).Value.ToLowerInvariant()
+      s.Level = number
+      s.LevelName = Levels(number)
     End If
     Return ok
 
@@ -221,6 +245,52 @@ Module Program
       .Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping
     }
     Return JsonSerializer.Serialize(New Catalog With {.Samples = samples}, options) & vbLf
+  End Function
+
+  ' INDEX.md: every sample, by technology and then category, for reading on GitHub.
+  Private Function RenderCatalog(samples As List(Of Sample)) As String
+
+    Dim text As New System.Text.StringBuilder()
+    text.Append("# Index of examples").Append(vbLf).Append(vbLf)
+    text.Append($"{samples.Count} samples. Open a folder to read its README and run it with `dotnet run`.").Append(vbLf).Append(vbLf)
+    text.Append("Levels are numbered like courses: ")
+    text.Append(String.Join(", ", Levels.Select(Function(l) $"**{l.Key}** {If(l.Key = 401, "is for the ones that make you ask why they are even in this list", l.Value.ToLowerInvariant())}")))
+    text.Append(".").Append(vbLf)
+
+    For Each technology In samples.GroupBy(Function(s) s.Technology).OrderBy(Function(g) g.Key, StringComparer.Ordinal)
+
+      text.Append(vbLf).Append($"## {technology.Key}").Append(vbLf)
+
+      ' Samples that sit directly in the technology folder come first, then each category.
+      For Each category In technology.GroupBy(Function(s) s.Category).OrderBy(Function(g) g.Key, StringComparer.Ordinal)
+
+        If category.Key.Length > 0 Then text.Append(vbLf).Append($"### {category.Key}").Append(vbLf)
+        text.Append(vbLf)
+        text.Append("| Sample | Level | Runs on | Uses | About |").Append(vbLf)
+        text.Append("| --- | --- | --- | --- | --- |").Append(vbLf)
+
+        For Each s In category.OrderBy(Function(x) x.Name, StringComparer.OrdinalIgnoreCase)
+          Dim level = s.Level.ToString()
+          Dim runsOn = If(s.Platforms.Length = AllPlatforms.Length, "Windows, Linux, macOS", "Windows only")
+          Dim uses = String.Join(", ", s.Needs.Select(Function(n) $"[{n}](https://www.nuget.org/packages/{n})"))
+          ' A package named in the description links to its NuGet page too.
+          Dim about = s.Description.Replace("|", "\|")
+          For Each n In s.Needs
+            Dim at = about.IndexOf(n, StringComparison.Ordinal)
+            If at >= 0 Then about = about.Substring(0, at) & $"[{n}](https://www.nuget.org/packages/{n})" & about.Substring(at + n.Length)
+          Next
+          text.Append($"| [{s.Name}]({s.Id}) | {level} | {runsOn} | {uses} | {about} |").Append(vbLf)
+        Next
+
+      Next
+
+    Next
+
+    text.Append(vbLf).Append("---").Append(vbLf).Append(vbLf)
+    text.Append("*This file is generated from the samples by `ci-tools/Indexer`: do not edit it by hand.*").Append(vbLf)
+
+    Return text.ToString()
+
   End Function
 
   Private Function BuildAll(root As String, samples As List(Of Sample)) As Integer
