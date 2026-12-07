@@ -498,6 +498,2027 @@
       ]
     },
     {
+      "id": "vbpge/3d/RaytracingTex",
+      "technology": "vbpge",
+      "category": "3d",
+      "name": "Raytracing Tex",
+      "description": "A ray tracer that draws six reflective spheres over a checkered floor and a sky gradient, one pixel at a time.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "RaytracingTex.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendAvalonia",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "Avalonia Backend",
+      "description": "Plugs the engine into an ordinary Avalonia window, so a game runs on Windows, Linux or macOS through the Avalonia UI toolkit instead of the library's own window code.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendAvalonia.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "Avalonia",
+        "Avalonia.Desktop",
+        "Avalonia.Themes.Fluent",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendBrowser",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "Browser Backend",
+      "description": "Runs the engine in a web page on .NET's WebAssembly runtime, with the window being a `<canvas>` and the frame drawn by the library's built-in browser backend.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendBrowser.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendD3d11",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "Direct3D 11 Backend",
+      "description": "Plugs a Direct3D 11 renderer into the library's own Windows window, drawing each frame as a texture on one triangle.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendD3d11.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendEgl",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "EGL Backend",
+      "description": "Draws the engine's frame with OpenGL ES 2 through EGL, the graphics API of the Raspberry Pi, Android and embedded Linux.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendEgl.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendFramebuffer",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "Framebuffer Backend",
+      "description": "Runs the engine on the Linux console with no window system at all, showing the frame through DRM/KMS or the older `/dev/fb0` framebuffer.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendFramebuffer.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendGdi",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "GDI Backend",
+      "description": "Plugs a plain Windows GDI renderer into the library's own Windows window, with no OpenGL and no graphics library of any kind.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendGdi.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendGl1x",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "OpenGL 1.x Backend",
+      "description": "Draws each frame with the fixed-function OpenGL 1.x pipeline, the way olcPixelGameEngine does, on the library's own X11 window.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendGl1x.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendGl33",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "OpenGL 3.3 Backend",
+      "description": "Draws each frame with an OpenGL 3.3 core profile renderer (shaders and a vertex array) on the library's own Windows or X11 window.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendGl33.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendGlut",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "GLUT Backend",
+      "description": "Plugs the engine into GLUT, which owns the window, the input and the main loop, with the frame drawn by fixed-function OpenGL.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendGlut.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendHeadless",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "Headless Backend",
+      "description": "A backend with no window and no display at all: it feeds a tiny game scripted key presses and prints the frame it drew as text.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BackendHeadless.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendSdl2",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "SDL2 Backend",
+      "description": "Plugs the engine into SDL2, which creates the window, delivers the input and shows each frame, so the library itself knows nothing about SDL2.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendSdl2.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "ppy.SDL2-CS",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendWayland",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "Wayland Backend",
+      "description": "A native Wayland window written with only `libwayland-client`: an xdg-shell toplevel, frames copied into shared-memory buffers, and pointer and keyboard input.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendWayland.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/BLoad",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "BLoad",
+      "description": "Loads old QuickBASIC and PC-game picture files saved with BSAVE (the EGA and CGA GET fragments, full-screen TDP pictures and font files) and shows one of them on a pixel screen.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BLoad.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/BSave",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "BSave",
+      "description": "Code for reading and writing QuickBASIC SCREEN 13 pictures in the BSAVE format, using a 256 color palette and a `Sprite`.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BSave.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/CameraDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Camera Demo",
+      "description": "A little hero walks about a world four times the size of the screen, while a 2D camera follows it in the mode you pick.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "CameraDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/CoCo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Color Computer Screen",
+      "description": "A mock-up of the startup screen of a Tandy Color Computer running Disk Extended Color BASIC 2.1: the banner, the OK prompt and a cursor that cycles through the machine's colors.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "CoCo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/ConsoleDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Console Demo",
+      "description": "A bouncing ball that you control from the engine's own in-window console.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "ConsoleDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/DecalDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Decal Demo",
+      "description": "Decals and layers: a picture drawn as a shape that can be turned, scaled, warped, tinted and blended, over a background layer that sways.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "DecalDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/GeometryDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Geometry Demo",
+      "description": "A circle that follows the mouse over four shapes, showing which shapes it overlaps, where outlines cross and where a ray bounces.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "GeometryDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/GwBasic",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "GW-BASIC Screen",
+      "description": "A mock-up of the startup screen of GW-BASIC 3.23 in 80 by 25 text mode: the banner, the Ok prompt, the function key bar along the bottom and a blinking cursor.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "GwBasic.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/Hardware3DDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Hardware 3D Demo",
+      "description": "Three textured cubes turn at different distances, drawn with a perspective projection, a depth buffer and face culling.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "Hardware3DDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/LayerListDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Layer List Demo",
+      "description": "A layers panel like the one in an image editor: a list of colored layers with one selected, which you can reorder, add to and remove from.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "LayerListDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/ModDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Mod Demo",
+      "description": "A module player in the spirit of MOD4WIN, the Windows tracker player of the 1990s, with a WinAmp style playlist editor.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "ModDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/Mp3Demo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "MP3 Demo",
+      "description": "An MP3 player that shows how to teach the sound engine a file format it does not have.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "Mp3Demo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "NLayer",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/NetworkDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Network Demo",
+      "description": "A small chat over the Network extension: a server and clients that pass messages over TCP.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "NetworkDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/OrbitCameraDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Orbit Camera Demo",
+      "description": "A grid of textured cubes seen through an orbit camera or a first person camera, with the cube and the floor point under the mouse found by sending a ray through the screen.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "OrbitCameraDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/PopUpMenuDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Pop-Up Menu Demo",
+      "description": "Game style pop-up menus: nested tables, a scrolling panel, a disabled item and items with ID numbers, drawn from a small sprite sheet.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "PopUpMenuDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/QuadTreeDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Quad Tree Demo",
+      "description": "Thousands of small squares drift around the window while a quad tree answers the question \"which of them are inside this rectangle?\", timed against a plain loop over all of them.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "QuadTreeDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/QuickGuiDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "QuickGui Demo",
+      "description": "Every control of the QuickGui extension in one window: labels, a button, a check box, a slider, a text box, a list box, image buttons and a file-open dialog.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "QuickGuiDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/RayCastDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Ray Cast Demo",
+      "description": "A first-person walk through a tile map, drawn by ray casting with the RayCastWorld extension, with barrels you can push around.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "RayCastDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/Screen2",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "SCREEN 2 Demo",
+      "description": "A mock-up of a QBasic program screen in 80 by 25 text mode: a \"Primality Test\" display with counters that tick up and a selection box that moves between three options.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Screen2.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/ShaderDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Shader Demo",
+      "description": "Pixel shaders with the Shade extension: a picture is run through an effect on the graphics card and the result is drawn next to the original.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "ShaderDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/SoundDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Sound Demo",
+      "description": "The Sound extension without any sound files: a small keyboard synth, samples built in memory, a looping hum and a filter, with a scope that draws what is playing.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "SoundDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/SplashDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Splash Demo",
+      "description": "A splash screen shown before the program starts: the engine logo holds, shakes and bursts apart for about five seconds, then the program's own updates begin.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "SplashDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/SplitScreenDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Split Screen Demo",
+      "description": "Manual rendering: the program draws the frame itself, in pieces, to show two views of the same turning cube side by side, one from the front and one from the top.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "SplitScreenDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/SpriteTest",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Sprite Test",
+      "description": "A thousand small sprites jitter over a tiled background, a simple test of how fast the engine draws sprites with transparency.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "SpriteTest.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/TransformedViewDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Transformed View Demo",
+      "description": "A tile map you can pan and zoom, drawn in world units with a `TileTransformedView` so that decals, circles, a sprite and text all follow the view.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "TransformedViewDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/WindowIcon",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Window Icon",
+      "description": "Changes the program's window icon while it runs, using one call, `SetWindowIcon`, with a sprite drawn in code, a clock redrawn every second, or an image file.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "WindowIcon.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/WindowModeDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Window Mode Demo",
+      "description": "The two window options of `Construct`, cohesion and a real window, so you can resize the window and see how each one behaves.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "WindowModeDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/demos/WireframeDemo",
+      "technology": "vbpge",
+      "category": "demos",
+      "name": "Wireframe Demo",
+      "description": "Hierarchical wireframe models with the Wireframe extension: a gear on a base, a two-segment arm hanging off the gear's rim and a small hand at the arm's tip, where every child turns with its parent.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "WireframeDemo.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/emulators/Chip8",
+      "technology": "vbpge",
+      "category": "emulators",
+      "name": "CHIP-8",
+      "description": "An interpreter for the CHIP-8 virtual machine: it loads a ROM into 4 KB of memory and runs it on a 64 by 32 pixel display.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "Chip8.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/games/Breakout2",
+      "technology": "vbpge",
+      "category": "games",
+      "name": "Breakout",
+      "description": "A Breakout clone modeled on the Atari 2600 version: six rows of colored bricks, a four-section paddle that decides the rebound, a ball that speeds up as you play, and a score and lives counter drawn with hand-made digits.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Breakout2.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/games/Catrun",
+      "technology": "vbpge",
+      "category": "games",
+      "name": "Catrun",
+      "description": "A small cat animation: a 32 by 13 pixel running cat, stored as a table of numbers, crosses the screen one frame at a time.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Catrun.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/games/KimmieFish",
+      "technology": "vbpge",
+      "category": "games",
+      "name": "Kimmie Fish",
+      "description": "Two fish, each built from short colored line segments, swim across the screen in opposite directions, changing color and height each time they wrap around.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "KimmieFish.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/games/Minimaze",
+      "technology": "vbpge",
+      "category": "games",
+      "name": "Minimaze",
+      "description": "A first-person maze walker built on a raycaster: walls of different colors are drawn as vertical stripes, one for each column of the screen.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "Minimaze.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/games/SotB",
+      "technology": "vbpge",
+      "category": "games",
+      "name": "Shadow of the Beast",
+      "description": "A parallax scrolling demo in the style of the Amiga game Shadow of the Beast: layers of clouds, mountains, grass, trees and a fence scroll at different speeds while a runner and a bat animate, with the title music playing.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "SotB.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/10print",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "10 PRINT",
+      "description": "The classic one-line BASIC maze, `10 PRINT CHR$(205.5+RND(1));:GOTO 10`, drawn as random diagonal line segments that fill the screen and then scroll upward.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "10print.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/1500_Circles",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "1500 Circles",
+      "description": "A spirograph-like pattern built from 1,500 circles, added one per frame in a repeating cycle of colors.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "1500_Circles.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/4501_Polys",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Polygons",
+      "description": "A web of regular polygons, from triangles up to 19-sided shapes, drawn with every corner joined to every other corner.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "4501_Polys.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/6502_Boxes",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Palette Boxes",
+      "description": "A square outline made of four lines that sweeps inward, with each pass stepping the color of the pixels it crosses through a palette.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "6502_Boxes.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/AlphaSparkles",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Alpha Sparkles",
+      "description": "Hold the mouse button to spray translucent white and grey rays that build up into a glowing starburst.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "AlphaSparkles.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/AmigaBall",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Amiga Ball",
+      "description": "A red and white checkered ball in the style of the famous Amiga demo, drawn pixel by pixel on a grey background with the colors cycling to make it look like it spins.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "AmigaBall.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/AmigaDemoLaxity",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Amiga Demo by Laxity",
+      "description": "An animated line curve in orange and cyan, drawn twice (normal and flipped) and slowly morphing as its parameters change.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "AmigaDemoLaxity.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/AniMathPat",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Mathematical Patterns",
+      "description": "Morphing scatter plots: a formula generates a cloud of 15,000 points, and the picture slides smoothly from one random pattern to the next.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "AniMathPat.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/AnimWave",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Animated Sinewave",
+      "description": "A grid of dots that forms a skewed three-dimensional surface and ripples like a wave.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "AnimWave.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/ArchSpiral",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Archimedes Spiral",
+      "description": "A single spiral drawn pixel by pixel from the polar equation of an Archimedean spiral.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "ArchSpiral.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/AreaFill",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Random Area Filling",
+      "description": "Randomly placed colored discs or squares that only land where there is empty space, so the screen slowly packs itself full.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "AreaFill.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/ArtCircles",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Art Circles",
+      "description": "A symmetrical arrangement of large overlapping circles on a colored background, drawn once with a custom pixel mode.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "ArtCircles.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/ArtCircles2",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Art Circles 2",
+      "description": "Rings of overlapping circles whose count changes every few seconds, with overlapping areas flipped in color to create an interference pattern.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "ArtCircles2.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Atlantis",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Atlantis",
+      "description": "A flowing, swirling spiral line that wobbles like a wave, drawn translucently so the strands glow where they overlap.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Atlantis.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Balls3",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Bouncing Balls 3",
+      "description": "Twenty green circles bounce around the window and reverse direction when they hit the edges.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Balls3.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/BamCymbal",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Bam Cymbal",
+      "description": "Circles of random size pulse out from the center in blue, drawn so fast that they pile up into a shimmering, cymbal-like disc.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BamCymbal.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/BanthorpePlot",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Banthorpe Plot",
+      "description": "A three-dimensional-looking surface plot with rippling terrain, redrawn as a parameter changes.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BanthorpePlot.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Batoidea",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Batoidea",
+      "description": "A flapping, ray-like shape made of vertical lines in a blue-to-yellow gradient, rippling like the wings of a manta ray.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Batoidea.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/BoingBall",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Boing Ball",
+      "description": "The red and white checkered bouncing ball in the style of the Amiga demo, spinning above a purple grid with a grey shadow.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BoingBall.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Boxes",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Boxes",
+      "description": "Rows of wireframe boxes in green, yellow and cyan, drawn with simple perspective and swaying from side to side.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Boxes.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/BubbleUniverse",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Bubble Universe",
+      "description": "A swirling cloud of dots drawn by iterating a pair of sine and cosine equations 40,000 times per frame, the \"Bubble Universe\" effect.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BubbleUniverse.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/CPET_Hat",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Commodore PET Hat",
+      "description": "A wire-frame hat in green on black, drawn point by point in the style of the old Commodore PET, with a caption on top.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "CPET_Hat.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/DottyContours",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Dotty Contours",
+      "description": "A grid of small dots whose positions and sizes are pushed around by a drifting noise field, so they flow like contour lines.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "DottyContours.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Explode",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Explode",
+      "description": "A thousand dots burst out from the center of the screen and then fall under gravity.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Explode.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/FakeCopper",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Fake Copper",
+      "description": "Horizontal shaded bars that wave up and down in front of a scrolling starfield, imitating the \"copper bar\" effect of the Amiga.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "FakeCopper.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/FakeVoronoiPlasma",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Fake Voronoi Plasma",
+      "description": "A shifting, colorful plasma made of translucent squares, with a faint Voronoi-like look.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "FakeVoronoiPlasma.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Fedora",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Fedora",
+      "description": "A fedora hat that draws itself slowly, one point per frame, in yellow and grey.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Fedora.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Fireworks",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Fireworks",
+      "description": "Rockets climb the screen, burst into fragments and then into fading stars, with gravity pulling everything down.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "Fireworks.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/FlippyHexMaze",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Flippy Hex Maze",
+      "description": "A hexagonal grid of three-armed cells whose arms rotate smoothly, so the maze appears to flip over and over.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "FlippyHexMaze.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/FlippyHexMaze2",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Flippy Hex Maze (Second Version)",
+      "description": "A second take on the flipping hex maze: each cell randomly turns a third of a turn and settles into a new orientation.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "FlippyHexMaze2.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Gears",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Gears",
+      "description": "Seven colored gears of different sizes whose teeth ripple as they turn.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Gears.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Hyperspace",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Hyperspace",
+      "description": "A flight through a tunnel of colored streaks rushing toward you, made by cycling the palette instead of redrawing.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "Hyperspace.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Loxodrome",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Loxodrome",
+      "description": "A spiral line wrapped around a sphere, seen in 3D, drawn in green.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Loxodrome.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Shapes",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Shapes",
+      "description": "Random colorful polygons and stars pile up on the screen until it is cleared and the process starts again.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Shapes.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/SnowBalls",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Snow Balls",
+      "description": "A thousand snowflakes drift down a dark window, blown about by wind that changes direction every few seconds.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "SnowBalls.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Spiral",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Spiral",
+      "description": "Two thousand green dots form a looping, braided curve that slowly shifts, like a classic oscilloscope figure.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Spiral.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Spirograph",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Spirograph",
+      "description": "A ring of short lines that turn around a circle, making a spirograph pattern in green.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Spirograph.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/SVirjeeFractal",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "S Virjee Fractal",
+      "description": "A zooming, shifting fractal rendered pixel by pixel, in blues, whites and the occasional hot color.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "SVirjeeFractal.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/Waves",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Colorful Waves",
+      "description": "A 3D chart of a rippling surface drawn as colored contour lines, in the style of QBasic's SCREEN 12.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Waves.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/graphics/XmasTree",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Xmas Tree",
+      "description": "A rotating Christmas tree made of green dots, with a yellow star-like curve in front of it.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "XmasTree.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/math/LissajousCurves",
+      "technology": "vbpge",
+      "category": "math",
+      "name": "Lissajous Curves",
+      "description": "A grid of twelve Lissajous curves, each drawn in a different QBasic color.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "LissajousCurves.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/math/Plinko",
+      "technology": "vbpge",
+      "category": "math",
+      "name": "Plinko",
+      "description": "A Plinko board simulation: 5,000 dots stream across the screen, and at regular steps each one moves randomly up or down, so the crowd spreads out into a bell shape.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Plinko.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/games/Asteroids",
+      "technology": "vbpge",
+      "category": "games",
+      "name": "Asteroids",
+      "description": "The classic arcade game: fly a wireframe ship, shoot the asteroids and watch them split into smaller ones.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Asteroids.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/games/Breakout",
+      "technology": "vbpge",
+      "category": "games",
+      "name": "Breakout",
+      "description": "A short Breakout game: a bat, a ball and a wall of blocks drawn from a text map of the level.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Breakout.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/games/CarCrimeCity1",
+      "technology": "vbpge",
+      "category": "games",
+      "name": "Car Crime City 1",
+      "description": "The first part of a top-down city game in 3D: a city of buildings and roads you edit with the mouse, and a car you drive around it.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "CarCrimeCity1.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/games/CarCrimeCity2",
+      "technology": "vbpge",
+      "category": "games",
+      "name": "Car Crime City 2",
+      "description": "The second part of the top-down city game: a larger, multi-file version with an editable 3D city, loaded models and textures, and cars and pedestrians that drive and walk around on their own.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "CarCrimeCity2.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "NLua",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/games/ProcGenUniverse",
+      "technology": "vbpge",
+      "category": "games",
+      "name": "Procedural Generation Universe",
+      "description": "A galaxy generated from nothing but coordinates: scroll through an endless field of stars and click one to see its planets and moons.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "ProcGenUniverse.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/games/RetroArcadeRacer",
+      "technology": "vbpge",
+      "category": "games",
+      "name": "Retro Arcade Racer",
+      "description": "A pseudo-3D arcade racer in the style of OutRun: a road that bends into the distance, hills, striped curbs and lap times, all drawn with simple perspective math.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "RetroArcadeRacer.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/graphics/8BitsImProc",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "8 Bits Of Image Processing",
+      "description": "Eight classic image-processing algorithms running on live webcam video, drawn side by side with the input.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "8BitsImProc.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": [
+        "OpenCvSharp4.Windows",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/graphics/GameOfLife",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Game of Life",
+      "description": "Conway's Game of Life on a 160 by 100 grid, started from a random scatter of live cells.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "GameOfLife.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/graphics/IsometricTiles",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Isometric Tiles",
+      "description": "A small isometric world: click a tile to cycle it through a visible tile, trees, a beach and water, with the tile under the mouse picked correctly.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "IsometricTiles.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/graphics/Mazes",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Mazes",
+      "description": "A maze that builds itself on screen, one step at a time, using a depth-first search with a stack that backtracks when it gets stuck.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Mazes.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/graphics/PathFinding_AStar",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Path Finding A*",
+      "description": "Draw walls with the mouse and watch the A* algorithm find the shortest path between a start and an end node on a 16 by 16 grid.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "PathFinding_AStar.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/graphics/PathFinding_WaveProp",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Path Finding Wave Propagation",
+      "description": "A flood-fill wave spreads out from a target on a grid, and the resulting distances are turned into a flow field of arrows that point the way around obstacles.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "PathFinding_WaveProp.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/graphics/PolygonCollisions1",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Polygon Collisions 1",
+      "description": "Three convex polygons you can push around, with four different overlap tests you can switch between.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "PolygonCollisions1.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/graphics/ShadowCasting2D",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Shadow Casting 2D",
+      "description": "Line of sight in 2D: a light follows the mouse in a room of blocks, and only the area the light can reach is lit.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "ShadowCasting2D.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/graphics/Spirographs",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Spirographs",
+      "description": "Draws spirograph curves with a pen carried by a small gear rolling inside a large one, with sliders to change the gears.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Spirographs.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/graphics/SpriteTransforms",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Sprite Transforms",
+      "description": "A car sprite, rotated and positioned with a 2D affine transform and drawn with transparency.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "SpriteTransforms.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/graphics/Webcam",
+      "technology": "vbpge",
+      "category": "graphics",
+      "name": "Webcam",
+      "description": "Shows the live picture from a webcam in the pixel window, one pixel at a time.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Webcam.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": [
+        "OpenCvSharp4",
+        "OpenCvSharp4.runtime.win",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/learning/Empty",
+      "technology": "vbpge",
+      "category": "learning",
+      "name": "Empty",
+      "description": "The smallest vbPixelGameEngine program: a window with a blank pixel screen and the two methods every program overrides, ready to be filled in.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Empty.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/learning/HelloWorld",
+      "technology": "vbpge",
+      "category": "learning",
+      "name": "Hello World",
+      "description": "A first tour of the pixel engine: random noise, colored squares, a square you move with the arrow keys, and a mouse cursor, switched with the space bar.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "HelloWorld.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/learning/Polymorphism",
+      "technology": "vbpge",
+      "category": "learning",
+      "name": "Polymorphism",
+      "description": "A small drawing editor where lines, boxes, circles and curves are all handled through one abstract `Shape` class, with a pannable, zoomable grid.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Polymorphism.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/tools/NESp2",
+      "technology": "vbpge",
+      "category": "tools",
+      "name": "NES Emulator Part 2: The CPU",
+      "description": "The 6502 processor at the heart of the NES, emulated in Visual Basic and shown in a debugger-style window that steps through a small hand-assembled program.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "NESp2.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/tools/NESp3",
+      "technology": "vbpge",
+      "category": "tools",
+      "name": "NES Emulator Part 3: Buses, RAMs, ROMs and Mappers",
+      "description": "The NES emulator after it gets a system bus, cartridge loading and a first stub of the picture processor, which for now only draws random noise.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "NESp3.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/olc/tools/NESp4",
+      "technology": "vbpge",
+      "category": "tools",
+      "name": "NES Emulator Part 4: PPU Background Rendering",
+      "description": "The NES emulator now draws backgrounds: the picture processor reads the pattern and name tables and the palettes, so a cartridge's screen appears, and the controller keys work.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "NESp4.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
       "id": "winforms/games/GameLoop",
       "technology": "winforms",
       "category": "games",

@@ -1,0 +1,66 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Chip8</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <OptionCompare>Binary</OptionCompare>
+    <UseWindowsForms>false</UseWindowsForms>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <!-- Native AOT: these are the defaults, written out so they are easy to find and change. -->
+    <PublishAot>false</PublishAot>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <OptimizationPreference>Blended</OptimizationPreference>
+    <StackTraceSupport>true</StackTraceSupport>
+    <!-- The library's experimental features (the extensions, patches, hardware 3D and manual rendering) are used on purpose. -->
+    <NoWarn>$(NoWarn);PGEX001;PGEX002;PGEX003;PGEX004</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="tests\1-chip8-logo.ch8" />
+    <None Remove="tests\2-ibm-logo.ch8" />
+    <None Remove="tests\3-corax+.ch8" />
+    <None Remove="tests\4-flags.ch8" />
+    <None Remove="tests\5-quirks.ch8" />
+    <None Remove="tests\6-keypad.ch8" />
+    <None Remove="tests\7-beep.ch8" />
+    <None Remove="tests\8-scrolling.ch8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="tests\1-chip8-logo.ch8">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="tests\2-ibm-logo.ch8">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="tests\3-corax+.ch8">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="tests\4-flags.ch8">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="tests\5-quirks.ch8">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="tests\6-keypad.ch8">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="tests\7-beep.ch8">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="tests\8-scrolling.ch8">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="vbPixelGameEngine" Version="1.0.0" />
+  </ItemGroup>
+
+</Project>

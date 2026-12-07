@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk.WebAssembly">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>ModDemo</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <OptionCompare>Binary</OptionCompare>
+    <UseWindowsForms>false</UseWindowsForms>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <!-- Native AOT: these are the defaults, written out so they are easy to find and change. -->
+    <PublishAot>false</PublishAot>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <OptimizationPreference>Blended</OptimizationPreference>
+    <StackTraceSupport>true</StackTraceSupport>
+    <!-- The library's experimental features (the extensions, patches, hardware 3D and manual rendering) are used on purpose. -->
+    <NoWarn>$(NoWarn);PGEX001;PGEX002;PGEX003;PGEX004;CA1416</NoWarn>
+    <StartupObject>ModDemo.WebHost</StartupObject>
+    <!-- Smaller download: no culture data -->
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The sample itself, and the browser backend -->
+    <Compile Include="..\Program.vb" Link="ModDemo\Program.vb" />
+    <!-- wwwroot/pge.js is a copy of src/vbPixelGameEngine/Platform/Browser/pge.js (change it there first, then copy) -->
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="vbPixelGameEngine" Version="1.0.0" />
+  </ItemGroup>
+
+</Project>
