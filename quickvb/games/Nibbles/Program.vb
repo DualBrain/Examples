@@ -1,8 +1,4 @@
-﻿Option Explicit On
-Option Strict On
-Option Infer On
-
-' Requires a reference to QB.Compatibility
+﻿' Requires a reference to QB.Compatibility
 ' Can be found at https://github.com/DualBrain/QB.Compatibility
 
 Imports QB.Video
@@ -119,7 +115,6 @@ Module Nibbles
   Private curSpeed%
   REM Private gameOver As Boolean
   Private nonum As Boolean
-
 
   Sub Main()
 
@@ -342,7 +337,6 @@ Module Nibbles
         sammy(1).row = 25 : sammy(2).row = 25
         sammy(1).col = 50 : sammy(2).col = 30
         sammy(1).direction = 4 : sammy(2).direction = 3
-
 
       Case 2
         For i = 20 To 60

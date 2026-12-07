@@ -18,9 +18,12 @@ console/
    use the library's runtime NuGet package instead.
 2. **One project per folder.** The folder that holds the `.vbproj` is the sample. (Samples made of several projects will
    be supported when the first one arrives.)
-3. **Target .NET 10.** `Directory.Build.props` sets `net10.0`. A Windows-only sample sets
-   `<TargetFramework>net10.0-windows</TargetFramework>` in its own `.vbproj`.
-4. **Option Strict On** is the default here. Say so in a comment if a sample must turn it off, and why.
+3. **Everything is in the `.vbproj`.** A sample is copied out of the repository on its own, so nothing is inherited from a
+   parent folder. The project sets `<TargetFramework>net10.0</TargetFramework>` (`net10.0-windows` for a Windows-only
+   sample), `<LangVersion>latest</LangVersion>` so the newest language features are available, and `<OptionExplicit>`,
+   `<OptionStrict>` and `<OptionInfer>`, all `On`. The checker requires them.
+4. **Option Strict On** unless a sample must turn it off. Then set `<OptionStrict>Off</OptionStrict>` and say why in a
+   comment next to it.
 5. **The top-level folder is the technology** (`console`, `winforms`, `quickvb`, `vbpge`, `audio`, `roslyn`): what a person
    chose to build with. A second folder is an optional category (`games`, `tools`, `learning`). Add a technology only
    when several samples need it, and add it to the README table.

@@ -1,7 +1,3 @@
-Option Explicit On
-Option Strict On
-Option Infer On
-
 Module Program
 
   ' pass 1 - parse/tokenize

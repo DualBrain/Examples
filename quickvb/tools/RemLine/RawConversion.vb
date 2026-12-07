@@ -1,6 +1,5 @@
 ﻿Option Explicit Off 'On
 Option Strict Off 'On
-Option Infer On
 
 Imports QB.Core
 Imports QB.Video

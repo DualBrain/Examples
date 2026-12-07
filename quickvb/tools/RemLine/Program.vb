@@ -1,7 +1,3 @@
-Option Explicit On
-Option Strict On
-Option Infer On
-
 ' Requires a reference to QB.Compatibility
 ' Can be found at https://github.com/DualBrain/QB.Compatibility
 

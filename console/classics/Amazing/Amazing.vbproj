@@ -6,6 +6,10 @@
     <!-- Option Strict is off on purpose: the program keeps MBASIC's untyped arrays and Single variables used as
          array indexes, so it reads like the original listing. Making it strict would mean a CInt on most lines. -->
     <OptionStrict>Off</OptionStrict>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
   </PropertyGroup>
 
 </Project>

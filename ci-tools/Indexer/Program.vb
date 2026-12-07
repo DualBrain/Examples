@@ -4,7 +4,7 @@
 '   dotnet run --project ci-tools/Indexer -- check    validate every sample; fail if index.json or INDEX.md is out of date
 '   dotnet run --project ci-tools/Indexer -- build    check, then build each sample that supports this OS
 '
-' A sample is the folder that holds a .vbproj, inside a technology folder, optionally a category folder (technology/Name or technology/category/Name). What is read:
+' A sample is the folder that holds a .vbproj, inside a technology folder, optionally a category folder (technology/Name, technology/category/Name, or with a folder above the category that is only for organizing, such as where an idea came from: technology/origin/category/Name). What is read:
 '   README.md  "# Title" (the name), the first paragraph after it (the description) and a "**Level:** Beginner" line
 '   .vbproj    the target framework (a "-windows" one means Windows only) and the PackageReference list (needs)
 
@@ -25,7 +25,6 @@ Module Program
     {401, "Why is this even in this list?"}}
   Private ReadOnly AllPlatforms As String() = {"windows", "linux", "macos"}
   Private ReadOnly SkipFolders As New HashSet(Of String) From {".git", ".github", "bin", "obj", "ci-tools", "docs"}
-  Private Const DefaultTargetFramework As String = "net10.0" ' Directory.Build.props
 
   Private ReadOnly Errors As New List(Of String)
 
@@ -136,11 +135,11 @@ Module Program
     For Each folder In FindSamples(root, root)
       Dim id = Path.GetRelativePath(root, folder).Replace("\"c, "/"c)
       Dim parts = id.Split("/"c)
-      If parts.Length < 2 OrElse parts.Length > 3 Then
-        Fail(id, "a sample is technology/Name or technology/category/Name")
+      If parts.Length < 2 OrElse parts.Length > 4 Then
+        Fail(id, "a sample is technology/Name, technology/category/Name or technology/origin/category/Name")
         Continue For
       End If
-      Dim s As New Sample With {.Id = id, .Technology = parts(0), .Category = If(parts.Length = 3, parts(1), "")}
+      Dim s As New Sample With {.Id = id, .Technology = parts(0), .Category = If(parts.Length >= 3, parts(parts.Length - 2), "")}
       If ReadReadme(s, folder) AndAlso ReadProject(s, folder) Then samples.Add(s)
     Next
     Return samples.OrderBy(Function(x) x.Id, StringComparer.OrdinalIgnoreCase).ToList()
@@ -217,11 +216,20 @@ Module Program
       ok = False
     End If
     Dim tfm = xml.Descendants("TargetFramework").Select(Function(e) e.Value.Trim()).FirstOrDefault()
-    If String.IsNullOrEmpty(tfm) Then tfm = DefaultTargetFramework
+    If String.IsNullOrEmpty(tfm) Then
+      Fail(s.Id, "the .vbproj needs a <TargetFramework> (a sample is copied out on its own, so nothing is inherited)")
+      Return False
+    End If
     If Not Regex.IsMatch(tfm, "^net1\d\.\d") Then
       Fail(s.Id, $"target framework {tfm}: samples target .NET 10 or later")
       ok = False
     End If
+    For Each setting In {"LangVersion", "OptionExplicit", "OptionStrict", "OptionInfer"}
+      If Not xml.Descendants(setting).Any() Then
+        Fail(s.Id, $"the .vbproj needs <{setting}> (latest, or On unless the README explains why not)")
+        ok = False
+      End If
+    Next
     If xml.Descendants("ProjectReference").Any() Then
       Fail(s.Id, "a ProjectReference breaks copying the sample out; reference a NuGet package")
       ok = False
