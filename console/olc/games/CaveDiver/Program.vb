@@ -1,117 +1,110 @@
 ﻿' Inspired by: "A Request! Then Some Terrible Code." -- @javidx9
 ' https://youtu.be/oJGx8cqaJLc
 
-Imports System.Runtime.InteropServices
 Imports System.Threading
 Imports System.Math
 
 Module Program
 
-  Private Const ENABLE_VIRTUAL_TERMINAL_PROCESSING As UInt32 = &H4
-  Private Const ENABLE_EXTENDED_FLAGS As UInt32 = &H80
-  Private Const STD_OUTPUT_HANDLE As UInt32 = &HFFFFFFF5UI
-  Private Const STD_INPUT_HANDLE As UInt32 = &HFFFFFFF4UI
+  Private Const Width As Integer = 80 ' the cave is 80 characters wide...
+  Private Const Rows As Integer = 28 ' ...and keeps 28 rows of it
 
   Private Declare Function GetAsyncKeyState Lib "user32.dll" (virtualKeyCode As Integer) As Short
-  Private Declare Auto Function GetStdHandle Lib "kernel32.dll" (nStdHandle As UInt32) As IntPtr
 
-  <DllImport("kernel32.dll", SetLastError:=True)>
-  Private Function GetConsoleMode(ByVal hConsoleHandle As IntPtr, ByRef lpMode As UInt32) As Boolean
-  End Function
+  Sub Main()
 
-  <DllImport("kernel32.dll", SetLastError:=True)>
-  Private Function SetConsoleMode(ByVal hConsoleHandle As IntPtr, ByVal dwMode As UInt32) As Boolean
-  End Function
+    If Console.WindowWidth < Width OrElse Console.WindowHeight < 30 Then
+      Console.WriteLine("Make the console window at least 80 characters wide and 30 lines high, then run it again.")
+      Return
+    End If
 
-  Sub Main() 'args As String())
-
-    Dim d As UInt32 = 0
-    GetConsoleMode(GetStdHandle(STD_OUTPUT_HANDLE), d)
-    SetConsoleMode(GetStdHandle(STD_OUTPUT_HANDLE), d Or &H4UI) ' ??? Mystery Console Mode Feature!
-    GetConsoleMode(GetStdHandle(STD_INPUT_HANDLE), d)
-    SetConsoleMode(GetStdHandle(STD_INPUT_HANDLE), d Or &H200UI)
+    Dim s(Width * Rows - 1) As Char ' the cave: one row is written per frame, and the rows scroll past the player
+    Array.Fill(s, " "c)
 
     Dim tp1 As DateTime = Now()
     Dim tp2 As DateTime = tp1
-    Dim s(80 * 30 - 1) As Char
-    Dim n(9) As Char
-
-    Dim pfxy = Sub(b As String, x As Integer, y As Integer)
-                 Console.SetCursorPosition(x, y)
-                 Console.Write(b)
-               End Sub
-    Dim sbxy = Sub(x As Integer, y As Integer, cc As Char) s(y * 80 + x) = cc
 
     Dim t As Single = 0.0F, f As Single = 0.0F, tt As Single = 0.0F ' Timing Variables
     Dim w As Single = 20.0F, m As Single = 40.0F, tw As Single = 20.0F, tm As Single = 40.0F ' World Shape Variables
     Dim e As Single = 1.0F, c As Single = 40.0F ' Difficulty, Player Position
-    Dim r As Integer = 0, h As Integer = 1000 ' Player Score
+    Dim r As Integer = 0, h As Integer = 1000 ' Row being written, Player Health
+
+    Console.Clear()
+    Console.CursorVisible = False
 
     While h > 0
 
       ' Timing
-      Thread.Sleep(10)
+      Thread.Sleep(25)
       tp2 = Now()
-      Dim elapsedTime As TimeSpan = tp2 - tp1 : tp1 = tp2
-      f = CSng(elapsedTime.TotalSeconds) : t += f : tt += f
+      f = CSng((tp2 - tp1).TotalSeconds) : tp1 = tp2
+      t += f : tt += f
 
-      ' Get and Handle Input
-      For i As Integer = 0 To 1
-        If GetAsyncKeyState(AscW((ChrW(&H25) & ChrW(&H27))(i))) <> 0 Then
-          c += If(i = 1, 1, -1) * 40.0F * f
-        End If
-      Next
+      ' Get and Handle Input (37 is the left arrow key, 39 the right)
+      If GetAsyncKeyState(37) <> 0 Then c -= 40.0F * f
+      If GetAsyncKeyState(39) <> 0 Then c += 40.0F * f
+      c = Max(3.0F, Min(CSng(Width - 4), c))
 
       ' Update World
       If t >= 1.5F Then
-        t -= 1.5F : tw = Rnd() * 10 + 10 : tm = Rnd() * (76 - (CInt(tw) >> 1)) + 4
+        t -= 1.5F : tw = CSng(Rnd() * 10 + 10) : tm = CSng(Rnd() * (76 - (CInt(tw) >> 1)) + 4)
       End If
       e += f * 0.001F : w += (tw - w) * e * f : m += (tm - m) * e * f
-      Dim p = Sin(tt * e) * m / 2.0F + 40.0F
+      Dim p = CSng(Sin(tt * e)) * m / 2.0F + 40.0F
 
       ' Fill Row
-      For x = 0 To 78
+      For x = 0 To Width - 2
         If x + 1 < p - w / 2 OrElse x > p + w / 2 Then
-          s(r * 80 + x) = "."c
+          s(r * Width + x) = "."c
         ElseIf x = CInt(p - w / 2) OrElse x = CInt(p + w / 2) Then
-          s(r * 80 + x) = "#"c
+          s(r * Width + x) = "#"c
         Else
-          s(r * 80 + x) = " "c
+          s(r * Width + x) = " "c
         End If
       Next
+      s(r * Width + Width - 1) = " "c
 
       ' Scrolling Effect
-      s(r * 80 + 79) = ControlChars.NullChar
-      r = (r + 1) Mod 28
+      r = (r + 1) Mod Rows
 
-      ' Draw To Screen
-      For y = 1 To 27
-        pfxy(New String(s, ((y + r) Mod 28) * 80, 79), 0, y)
+      ' Draw To Screen: the whole picture is built first and written in one go, which keeps it from flickering
+      Dim lines(Rows - 1) As String
+      For y = 0 To Rows - 1
+        lines(y) = If(y = 0, New String(" "c, Width - 1), New String(s, ((y + r) Mod Rows) * Width, Width - 1))
       Next
-      pfxy("O-V-O", CInt(c) - 2, 2)
-      pfxy(" O-O ", CInt(c) - 2, 3)
-      pfxy("  V  ", CInt(c) - 2, 4)
 
-      ' Collision Checking & Health Update
-      h -= If(s(((4 + r) Mod 28) * 80 + CInt(c) - 2) = ".", 1, 0)
+      ' The player is three lines of five characters, centered on the player position
+      Dim at = CInt(c) - 2
+      lines(2) = Overlay(lines(2), "O-V-O", at)
+      lines(3) = Overlay(lines(3), " O-O ", at)
+      lines(4) = Overlay(lines(4), "  V  ", at)
+
+      ' Collision Checking & Health Update (the rock is the dot)
+      If s(((4 + r) Mod Rows) * Width + CInt(c) - 2) = "."c Then h -= Max(1, CInt(f * 200.0F)) ' about 200 health a second
 
       ' Draw HUD
-      pfxy("===============================================================================", 0, 28)
-      pfxy("Cave Diver - gotBASIC.com and OneLoneCoder.com - Left Arrow / Right Arrow - Survive!", 2, 29)
-      Dim dist As Integer = CInt(tt * 100.0F)
-      pfxy("Distance Fallen:            ", 2, 30)
-      pfxy(dist.ToString(), 19, 30)
+      Dim hud = $"Cave Diver - Left Arrow / Right Arrow - Survive!   Distance: {CInt(tt * 100.0F),7}   Health: {Max(h, 0),4}"
 
-      Dim nn As String = CInt(tt * 100.0F).ToString("D10")
-      pfxy("Health:             ", 40, 30)
-      pfxy(nn, 48, 30)
+      Console.SetCursorPosition(0, 0)
+      Console.Write(String.Join(Environment.NewLine, lines))
+      Console.SetCursorPosition(0, Rows)
+      Console.Write(New String("="c, Width - 1))
+      Console.SetCursorPosition(0, Rows + 1)
+      Console.Write(hud.PadRight(Width - 1))
 
     End While
 
-    pfxy("Dead...", 70, 30)
+    Console.SetCursorPosition(0, Rows + 1)
+    Console.Write("Dead... press Enter to quit.".PadRight(Width - 1))
+    Console.CursorVisible = True
     Console.ReadLine()
 
-    'Return 0
-
   End Sub
+
+  ' Puts the text over a line, starting at a column.
+  Private Function Overlay(line As String, text As String, column As Integer) As String
+    If column < 0 OrElse column + text.Length > line.Length Then Return line
+    Return line.Substring(0, column) & text & line.Substring(column + text.Length)
+  End Function
+
 End Module
