@@ -1,7 +1,7 @@
 ﻿' Requires a reference to QB.Compatibility
 ' Can be found at https://github.com/DualBrain/QB.Compatibility
 
-Imports QB.Video
+Imports QB.Graphics
 Imports QB.Core
 Imports QB.Multimedia
 
@@ -117,6 +117,8 @@ Module Nibbles
   Private nonum As Boolean
 
   Sub Main()
+
+    SCREEN(9): SCREEN(0) ' a bit of a hack to force "graphics mode"
 
     Randomize(Timer)
 

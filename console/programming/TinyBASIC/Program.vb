@@ -13,7 +13,7 @@ Module Program
 
     ' A          temp
     ' B          temp
-    ' C          character index in line
+    ' C          character index in liney
     ' E          line number for error msg
     ' I          temp (loops)
     ' L          number of lines
