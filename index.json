@@ -2,6 +2,152 @@
   "version": 1,
   "samples": [
     {
+      "id": "console/audio/ContinuousTone",
+      "technology": "console",
+      "category": "audio",
+      "name": "Continuous Tone",
+      "description": "Plays a steady 440 Hz tone through the Windows WaveOut API by keeping several buffers in flight, and lists the sound devices.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "ContinuousTone.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/audio/ModExtract",
+      "technology": "console",
+      "category": "audio",
+      "name": "Mod Extract",
+      "description": "Pulls the instrument samples out of Amiga tracker (`.mod`) music files and saves each one as a WAV file.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "ModExtract.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/audio/Play2Wav",
+      "technology": "console",
+      "category": "audio",
+      "name": "Play to WAV",
+      "description": "Turns GW-BASIC PLAY strings into a WAV file, with three voices, volume, tempo and a choice of waveform.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "Play2Wav.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/audio/Rtttl2Play",
+      "technology": "console",
+      "category": "audio",
+      "name": "RTTTL to PLAY",
+      "description": "Converts a ringtone in RTTTL format into a numbered BASIC program of `PLAY` statements.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Rtttl2Play.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/audio/ThreadPlayer",
+      "technology": "console",
+      "category": "audio",
+      "name": "Thread Player",
+      "description": "A BASIC-style SOUND command that plays tones in the background on a second thread.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "ThreadPlayer.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/audio/ThreadPlayerRing",
+      "technology": "console",
+      "category": "audio",
+      "name": "Thread Player Ring",
+      "description": "The background SOUND player again, with a ring of buffers that the sound card hands back through a callback.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "ThreadPlayerRing.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/audio/TwoSecondTone",
+      "technology": "console",
+      "category": "audio",
+      "name": "Two Second Tone",
+      "description": "Plays a 440 Hz tone for two seconds through the Windows WaveOut API.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "TwoSecondTone.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/audio/Wasapi",
+      "technology": "console",
+      "category": "audio",
+      "name": "WASAPI",
+      "description": "Reaches the Windows audio system through COM: finds the default sound device and activates its audio client.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "Wasapi.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/audio/WaveOutBuffered",
+      "technology": "console",
+      "category": "audio",
+      "name": "Wave Out Buffered",
+      "description": "A one-octave keyboard played through WaveOut, with the sound generated a buffer at a time.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "WaveOutBuffered.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/audio/WaveOutFile",
+      "technology": "console",
+      "category": "audio",
+      "name": "Wave Out File",
+      "description": "Plays a WAV file through the Windows WaveOut API, reading the format from the file header.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "WaveOutFile.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
       "id": "console/classics/AceyDucey",
       "technology": "console",
       "category": "classics",
@@ -96,6 +242,122 @@
         "macos"
       ],
       "needs": []
+    },
+    {
+      "id": "console/olc/audio/Synth1",
+      "technology": "console",
+      "category": "audio",
+      "name": "Synth1",
+      "description": "Plays a single sine wave at the pitch of the key you press, with no envelope and no polyphony.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Synth1.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/olc/audio/Synth2",
+      "technology": "console",
+      "category": "audio",
+      "name": "Synth2",
+      "description": "Adds a choice of waveforms (sine, square, triangle, two kinds of saw and noise) and an ADSR envelope, so a note swells and fades like an instrument.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Synth2.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/olc/audio/Synth3",
+      "technology": "console",
+      "category": "audio",
+      "name": "Synth3",
+      "description": "Turns the oscillators into instruments (a bell and a harmonica) and plays several notes at once.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Synth3.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/olc/audio/Synth4",
+      "technology": "console",
+      "category": "audio",
+      "name": "Synth4",
+      "description": "Adds drum instruments and a sequencer that loops a beat while you play, and reaches the sound card through the Windows WaveOut API.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "Synth4.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/olc/games/CaveDiver",
+      "technology": "console",
+      "category": "games",
+      "name": "Cave Diver",
+      "description": "A tiny game in which you fall down a winding cave and steer with the arrow keys to stay inside it.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "CaveDiver.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/olc/games/Snake",
+      "technology": "console",
+      "category": "games",
+      "name": "Snake",
+      "description": "The classic snake game, drawn in the console with a character buffer.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Snake.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/olc/games/Tetris",
+      "technology": "console",
+      "category": "games",
+      "name": "Tetris",
+      "description": "Tetris in the console, with the pieces and the playing field kept in plain arrays.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Tetris.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "console/olc/scripting/EmbeddingLua",
+      "technology": "console",
+      "category": "scripting",
+      "name": "Embedding Lua",
+      "description": "Runs a Lua script from a Visual Basic program: reads values the script sets, calls a Lua function and lets the script call back into Visual Basic.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "EmbeddingLua.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "NLua"
+      ]
     },
     {
       "id": "console/programming/QSortModern",
@@ -213,7 +475,8 @@
         "macos"
       ],
       "needs": [
-        "QB.Compatibility"
+        "QB.Compatibility",
+        "QB.Compatibility.Sdl"
       ]
     },
     {
@@ -233,6 +496,34 @@
       "needs": [
         "QB.Compatibility"
       ]
+    },
+    {
+      "id": "winforms/games/GameLoop",
+      "technology": "winforms",
+      "category": "games",
+      "name": "Game Loop",
+      "description": "A drawing benchmark in a Windows Forms game loop: each frame it clears a double-buffered surface, draws 1,400 random shapes and shows how many frames per second it managed.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "GameLoop.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "winforms/games/TypingInvaders",
+      "technology": "winforms",
+      "category": "games",
+      "name": "Typing Invaders",
+      "description": "Letters fall down the window and you shoot them by pressing the matching key.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "TypingInvaders.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": []
     }
   ]
 }
