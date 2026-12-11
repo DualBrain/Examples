@@ -81,6 +81,10 @@ Friend Class ShadowOfTheBeast
   ''' pictures then load one a frame instead of all at once. The web page uses it for its progress bar.</summary>
   Friend Shared Property LoadProgress As Action(Of Single, String)
 
+  ''' <summary>Set before Start by a system whose sound card the engine does not know (Android's, see the Android folder); the
+  ''' music is then played through it. Left alone, the engine uses the sound card of the system it is running on.</summary>
+  Friend Shared Property AudioOutput As Sound.IAudioOutput
+
   Friend Sub New()
     AppName = "Shadow of the Beast (Demo)"
   End Sub
@@ -135,7 +139,8 @@ Friend Class ShadowOfTheBeast
     Sound.AddDecoder(New ModDecoder)
     ' A deep queue (8 blocks of 4096 values, about 370 ms): music has no need for quick response, and Windows' waveOut
     ' breaks up when less than about 100 ms is queued
-    If Not Sound.InitialiseAudio(44100, 2, 8, 4096) Then Return
+    Dim started = If(AudioOutput Is Nothing, Sound.InitialiseAudio(44100, 2, 8, 4096), Sound.InitialiseAudio(AudioOutput, 44100, 2, 8, 4096))
+    If Not started Then Return
     m_music = Sound.LoadMusic("assets/music.mod")
     If m_music > 0 Then Sound.PlaySample(m_music, True, 0.9F)
   End Sub

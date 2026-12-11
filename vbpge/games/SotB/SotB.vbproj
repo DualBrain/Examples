@@ -22,10 +22,13 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- The web version of this game has its own project, in Web (it needs another SDK) -->
+    <!-- The web and Android versions of this game have their own projects, in Web and Android (they need other SDKs) -->
     <Compile Remove="Web\**" />
     <EmbeddedResource Remove="Web\**" />
     <None Remove="Web\**" />
+    <Compile Remove="Android\**" />
+    <EmbeddedResource Remove="Android\**" />
+    <None Remove="Android\**" />
   </ItemGroup>
 
   <ItemGroup>

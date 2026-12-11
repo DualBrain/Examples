@@ -16,6 +16,8 @@ There are no controls: the scene scrolls by itself. The pictures and the music a
 
 There is also a Web folder that runs the same game in a browser: run `dotnet run` in it.
 
+There is also an Android folder that runs it on a phone or tablet (it needs the `android` workload and the Android SDK; see the BackendAndroid sample): with an emulator or a device connected, run `dotnet build -t:Run -f net10.0-android -p:AndroidSdkDirectory=<your Android SDK folder>` in it (the folder can be left out if the `ANDROID_HOME` environment variable names it). It is the same game code, with the Android backend, sound card and PNG decoder plugged in from the Activity.
+
 ## What it shows
 
 - Parallax scrolling: each layer is a wrapped sprite that moves at its own speed

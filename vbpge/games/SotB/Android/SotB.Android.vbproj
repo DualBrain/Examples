@@ -1,0 +1,52 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>SotB</RootNamespace>
+    <!-- .NET for Android: the Android API itself, with no UI framework on top. It needs the "android" workload
+         (dotnet workload install android) and the Android SDK. See the BackendAndroid sample for how the backend works. -->
+    <TargetFramework>net10.0-android</TargetFramework>
+    <!-- Android 11, the first version that can hide the system bars the modern way (WindowInsetsController) -->
+    <SupportedOSPlatformVersion>30</SupportedOSPlatformVersion>
+    <ApplicationId>com.vbpge.sotb</ApplicationId>
+    <ApplicationVersion>1</ApplicationVersion>
+    <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+    <LangVersion>latest</LangVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <OptionCompare>Binary</OptionCompare>
+    <UseWindowsForms>false</UseWindowsForms>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <!-- The designer file for the Resources folder is C# only, and this game has no resources of its own. -->
+    <AndroidGenerateResourceDesigner>false</AndroidGenerateResourceDesigner>
+    <!-- Native AOT: these are the defaults, written out so they are easy to find and change. (Android's own packaging is not a native
+         AOT publish; the setting is for the library's own code.) -->
+    <PublishAot>false</PublishAot>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <OptimizationPreference>Blended</OptimizationPreference>
+    <StackTraceSupport>true</StackTraceSupport>
+    <!-- The library's experimental features (the extensions, patches, hardware 3D and manual rendering) are used on purpose. -->
+    <NoWarn>$(NoWarn);PGEX001;PGEX002;PGEX003;PGEX004</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The game itself, as the other versions use it -->
+    <Compile Include="..\Program.vb" Link="SotB\Program.vb" />
+    <!-- The Android backend, from the BackendAndroid sample (change it there). MainActivity is this game's own. -->
+    <Compile Include="..\..\..\backends\BackendAndroid\AndroidPlatform.vb" Link="Backend\AndroidPlatform.vb" />
+    <Compile Include="..\..\..\backends\BackendAndroid\PixelScreen.vb" Link="Backend\PixelScreen.vb" />
+    <Compile Include="..\..\..\backends\BackendAndroid\AndroidKeys.vb" Link="Backend\AndroidKeys.vb" />
+    <Compile Include="..\..\..\backends\BackendAndroid\AndroidAudio.vb" Link="Backend\AndroidAudio.vb" />
+    <!-- The game's pictures and music, built into the program; MainActivity writes them out to the app's own folder, where the game
+         looks for them (assets/...) -->
+    <EmbeddedResource Include="..\assets\*.png" LogicalName="assets/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="..\assets\music.mod" LogicalName="assets/music.mod" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="vbPixelGameEngine" Version="1.0.0" />
+  </ItemGroup>
+
+</Project>
