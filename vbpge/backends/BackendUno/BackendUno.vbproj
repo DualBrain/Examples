@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>BackendUno</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <OptionCompare>Binary</OptionCompare>
+    <UseWindowsForms>false</UseWindowsForms>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <!-- Native AOT: these are the defaults, written out so they are easy to find and change. -->
+    <PublishAot>false</PublishAot>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <OptimizationPreference>Blended</OptimizationPreference>
+    <StackTraceSupport>true</StackTraceSupport>
+    <!-- The library's experimental features (the extensions, patches, hardware 3D and manual rendering) are used on purpose. -->
+    <NoWarn>$(NoWarn);PGEX001;PGEX002;PGEX003;PGEX004</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Uno Platform is not part of the library: this sample brings its own. Uno.WinUI is WinUI's API (Window, Grid, the pointer and
+         keyboard events) on every platform. The Skia runtime for each operating system puts it in a window: Win32 on Windows, X11 on
+         Linux. SkiaSharp draws, and its native library comes in a package for each system. Graphics2DSK gives a control that is
+         drawn with a SkiaSharp canvas, which is what shows the engine's screen with square pixels. -->
+    <PackageReference Include="Uno.WinUI" Version="6.7.462" />
+    <PackageReference Include="Uno.WinUI.Runtime.Skia.Win32" Version="6.7.462" />
+    <PackageReference Include="Uno.WinUI.Runtime.Skia.X11" Version="6.7.462" />
+    <PackageReference Include="Uno.WinUI.Graphics2DSK" Version="6.7.462" />
+    <PackageReference Include="SkiaSharp" Version="3.119.0" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Win32" Version="3.119.0" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="3.119.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="vbPixelGameEngine" Version="1.0.0" />
+  </ItemGroup>
+
+</Project>

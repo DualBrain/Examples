@@ -24,12 +24,33 @@ Friend Class BrowserDemo
   Inherits PixelGameEngine
 
   Private m_angle As Single
+  Private m_notes(7) As Integer
+  Private m_music As Integer
+  Private m_musicPlaying As Boolean
+  Private m_sound As String = "no sound"
 
   Public Sub New()
     AppName = "Browser"
   End Sub
 
   Protected Overrides Function OnUserCreate() As Boolean
+
+    ' Sound: in a page the library plays it through the browser's Web Audio (its software mixer makes the sound, and the page
+    ' plays what it makes), so nothing here is specific to the browser. A page only starts sound after a click or a key press.
+    If Sound.InitialiseAudio(44100, 1, 4, 2048) Then
+      m_sound = "Web Audio (software mixer)"
+      For i = 0 To 7
+        m_notes(i) = Sound.LoadAudioSample(DemoSounds.Note(DemoSounds.Frequencies(i)))
+      Next
+      m_music = Sound.LoadMusic(DemoSounds.Music())
+    End If
+
+    Return True
+
+  End Function
+
+  Protected Overrides Function OnUserDestroy() As Boolean
+    Sound.DestroyAudio()
     Return True
   End Function
 
@@ -59,7 +80,19 @@ Friend Class BrowserDemo
     DrawString(4, 42, $"Window  {windowSize.x}x{windowSize.y}", Presets.Grey)
     DrawString(4, 54, $"Display {displaySize.x}x{displaySize.y}", Presets.Grey)
     DrawString(4, 66, $"Mouse {GetMouseX()},{GetMouseY()}  in window {windowMouse.x},{windowMouse.y}", Presets.Grey)
+    DrawString(4, 78, $"Sound: {m_sound}", Presets.Cyan)
+    DrawString(4, 90, "1-8 or click: notes  M: music", Presets.Grey)
     DrawString(4, ScreenHeight - 12, "Esc stops", Presets.Grey)
+
+    ' 1 to 8 play the notes of a scale, a click plays the note for where it is, and M starts or stops the music
+    For i = 0 To 7
+      If GetKey(CType(CInt(Key.K1) + i, Key)).Pressed Then Sound.PlaySample(m_notes(i))
+    Next
+    If GetMouse(0).Pressed Then Sound.PlaySample(m_notes(Math.Clamp(GetMouseX() * 8 \ ScreenWidth, 0, 7)))
+    If GetKey(Key.M).Pressed Then
+      m_musicPlaying = Not m_musicPlaying
+      If m_musicPlaying Then Sound.PlaySample(m_music, True) Else Sound.StopSample(m_music)
+    End If
 
     Return Not GetKey(Key.ESCAPE).Pressed
 

@@ -591,6 +591,25 @@
       ]
     },
     {
+      "id": "vbpge/backends/BackendFna",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "FNA Backend",
+      "description": "Plugs the engine into FNA, a free reimplementation of Microsoft's XNA Framework, so a game that already knows `Game`, `SpriteBatch` and `Keyboard` can host the engine's screen.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendFna.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "FNA.NET",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
       "id": "vbpge/backends/BackendFramebuffer",
       "technology": "vbpge",
       "category": "backends",
@@ -699,6 +718,83 @@
       ]
     },
     {
+      "id": "vbpge/backends/BackendMonoGame",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "MonoGame Backend",
+      "description": "Plugs the engine into MonoGame, a free implementation of Microsoft's XNA Framework, so a game that already knows `Game`, `SpriteBatch` and `Keyboard` can host the engine's screen.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendMonoGame.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "MonoGame.Framework.DesktopGL",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendOpenSilver",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "OpenSilver Backend",
+      "description": "Plugs the engine into OpenSilver, which runs Silverlight and WPF style applications in a web browser on .NET's WebAssembly runtime, so the engine's screen becomes a piece of an OpenSilver page.",
+      "level": 401,
+      "levelName": "Why is this even in this list?",
+      "project": "BackendOpenSilver.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "OpenSilver",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendOpenTK",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "OpenTK Backend",
+      "description": "Plugs the engine into OpenTK, a .NET wrapper for GLFW and OpenGL, which creates the window, delivers the input and shows each frame, so the library itself knows nothing about OpenTK.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendOpenTK.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "OpenTK",
+        "Silk.NET.OpenAL.Soft.Native",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendRaylib",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "Raylib Backend",
+      "description": "Plugs the engine into Raylib, which creates the window, delivers the input and shows each frame, so the library itself knows nothing about Raylib.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendRaylib.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "Raylib-cs",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
       "id": "vbpge/backends/BackendSdl2",
       "technology": "vbpge",
       "category": "backends",
@@ -718,6 +814,52 @@
       ]
     },
     {
+      "id": "vbpge/backends/BackendSilk",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "Silk.NET Backend",
+      "description": "Plugs the engine into Silk.NET, which creates the window, delivers the input and gives access to OpenGL, so the library itself knows nothing about Silk.NET.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendSilk.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "Silk.NET.Input",
+        "Silk.NET.OpenGL",
+        "Silk.NET.Windowing",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendUno",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "Uno Platform Backend",
+      "description": "Plugs the engine into an ordinary Uno Platform window, so a game runs on Windows or Linux through WinUI's API instead of the library's own window code.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendUno.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "SkiaSharp",
+        "SkiaSharp.NativeAssets.Linux",
+        "SkiaSharp.NativeAssets.Win32",
+        "Uno.WinUI",
+        "Uno.WinUI.Graphics2DSK",
+        "Uno.WinUI.Runtime.Skia.Win32",
+        "Uno.WinUI.Runtime.Skia.X11",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
       "id": "vbpge/backends/BackendWayland",
       "technology": "vbpge",
       "category": "backends",
@@ -730,6 +872,22 @@
         "windows",
         "linux",
         "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
+      "id": "vbpge/backends/BackendWpf",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "WPF Backend",
+      "description": "Plugs the engine into an ordinary WPF window, so a game runs inside the Windows presentation framework instead of the library's own window code.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendWpf.vbproj",
+      "platforms": [
+        "windows"
       ],
       "needs": [
         "vbPixelGameEngine"

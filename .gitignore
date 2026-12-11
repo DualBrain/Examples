@@ -424,3 +424,6 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# OpenSilver copies its own JavaScript libraries into wwwroot/libs when the browser host builds
+vbpge/backends/BackendOpenSilver/Browser/wwwroot/libs/

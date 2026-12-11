@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <RootNamespace>BackendOpenSilver</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <!-- OpenSilver compiles this project as a Silverlight style application, with no XAML in it: everything is made in code -->
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <DefineSilverlight>true</DefineSilverlight>
+    <OpenSilverDialect>Silverlight</OpenSilverDialect>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <OptionCompare>Binary</OptionCompare>
+    <UseWindowsForms>false</UseWindowsForms>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <!-- Native AOT: these are the defaults, written out so they are easy to find and change. -->
+    <PublishAot>false</PublishAot>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <OptimizationPreference>Blended</OptimizationPreference>
+    <StackTraceSupport>true</StackTraceSupport>
+    <!-- The library's experimental features (the extensions, patches, hardware 3D and manual rendering) are used on purpose. -->
+    <!-- The calls into the page's JavaScript only exist in a browser, which is where this runs -->
+    <NoWarn>$(NoWarn);PGEX001;PGEX002;PGEX003;PGEX004;CA1416</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- OpenSilver is not part of the library: this sample brings its own. It is run by the project in the Browser folder. -->
+    <PackageReference Include="OpenSilver" Version="3.4.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="vbPixelGameEngine" Version="1.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="App.vb" />
+    <Compile Include="DemoSounds.vb" />
+    <Compile Include="OpenSilverAudio.vb" />
+    <Compile Include="OpenSilverPlatform.vb" />
+    <Compile Include="PixelScreen.vb" />
+    <Compile Include="Program.vb" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk.BlazorWebAssembly">
+
+  <!-- The page that hosts the OpenSilver application in a web browser. It is the same for every OpenSilver application: this is
+       OpenSilver's own template for a browser host (which is C#), written in Visual Basic. -->
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-browser</TargetFramework>
+    <RootNamespace>BackendOpenSilver.Browser</RootNamespace>
+    <OutputType>Exe</OutputType>
+    <OpenSilverType>8</OpenSilverType>
+    <OpenSilverDialect>Silverlight</OpenSilverDialect>
+    <WasmEnableSIMD>false</WasmEnableSIMD>
+    <LangVersion>latest</LangVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <OptionCompare>Binary</OptionCompare>
+    <UseWindowsForms>false</UseWindowsForms>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <!-- The library's experimental features are used in the application this runs; nothing here uses them -->
+    <NoWarn>$(NoWarn);PGEX001;PGEX002;PGEX003;PGEX004;CA1416</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="10.0.0" PrivateAssets="all" />
+    <PackageReference Include="OpenSilver.WebAssembly" Version="3.4.1" />
+    <!-- The version the WebAssembly package brings in has a known vulnerability; this one is the patched release -->
+    <PackageReference Include="Microsoft.Extensions.Validation" Version="10.0.16" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BackendOpenSilver.vbproj" />
+  </ItemGroup>
+
+</Project>

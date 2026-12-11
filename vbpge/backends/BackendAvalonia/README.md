@@ -21,3 +21,4 @@ A window opens with a small demo: move the mouse, hold the left button to paint,
 - Creating the window and a custom control in code, and copying each frame into a `WriteableBitmap` in `DisplayFrame`
 - Converting between Avalonia's device independent units and the engine's pixels using the display scaling
 - Translating Avalonia keys to engine keys, and reading the lock keys from the system in `LockKeys.vb`
+- No sound demo: Avalonia is a UI toolkit and has no audio API. The library's own `Sound` extension works with this backend as with any other, through its software mixer

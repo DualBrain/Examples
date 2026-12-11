@@ -3,6 +3,7 @@ Imports VbPixelGameEngine
 ' The same engine, drawn and driven by SDL2 instead of the library's own Windows or Linux code.
 ' See BackendSdl2.vb for everything that is SDL2 specific; this file only chooses the backend.
 '   Move the mouse, press keys, turn the wheel, hold the left button to draw. F11 toggles full screen.
+'   Sound: keys 1 to 8 (or a click) play notes, M starts and stops music.
 
 Friend Module Program
 
@@ -22,6 +23,10 @@ Friend Class Sdl2Demo
   Private m_angle As Single
   Private m_wheel As Integer
   Private m_canvas As Sprite
+  Private m_notes(7) As Integer
+  Private m_music As Integer
+  Private m_musicPlaying As Boolean
+  Private m_sound As String = "no sound"
 
   Public Sub New()
     AppName = "SDL2 backend"
@@ -29,6 +34,16 @@ Friend Class Sdl2Demo
 
   Protected Overrides Function OnUserCreate() As Boolean
     m_canvas = New Sprite(ScreenWidth, ScreenHeight)
+
+    ' Sound: the backend's own audio plays it (see Sdl2Audio.vb), through the library's Sound extension
+    If Sound.InitialiseAudio(New Sdl2AudioOutput(), 44100, 1, 4, 1024) Then
+      m_sound = "SDL2 audio (software mixer)"
+      For i = 0 To 7
+        m_notes(i) = Sound.LoadAudioSample(DemoSounds.Note(DemoSounds.Frequencies(i)))
+      Next
+      m_music = Sound.LoadMusic(DemoSounds.Music())
+    End If
+
     Return True
   End Function
 
@@ -68,8 +83,32 @@ Friend Class Sdl2Demo
     DrawString(4, ScreenHeight - 22, "Keys: " & String.Join(" ", held), Presets.Yellow)
     DrawString(4, ScreenHeight - 12, "Esc quits   F11 full screen", Presets.Grey)
 
+    PlaySounds()
+
     Return Not GetKey(Key.ESCAPE).Pressed
 
+  End Function
+
+  ' 1 to 8 play the notes of a scale, a click plays the note for where it is, and M starts or stops the music
+  Private Sub PlaySounds()
+
+    For i = 0 To 7
+      If GetKey(CType(CInt(Key.K1) + i, Key)).Pressed Then Sound.PlaySample(m_notes(i))
+    Next
+    If GetMouse(0).Pressed Then Sound.PlaySample(m_notes(Math.Clamp(GetMouseX() * 8 \ ScreenWidth, 0, 7)))
+    If GetKey(Key.M).Pressed Then
+      m_musicPlaying = Not m_musicPlaying
+      If m_musicPlaying Then Sound.PlaySample(m_music, True) Else Sound.StopSample(m_music)
+    End If
+
+    DrawString(4, 26, $"Sound: {m_sound}", Presets.Cyan)
+    DrawString(4, 36, "1-8 or click: notes  M: music", Presets.Grey)
+
+  End Sub
+
+  Protected Overrides Function OnUserDestroy() As Boolean
+    Sound.DestroyAudio()
+    Return True
   End Function
 
   Private Sub FillCircleOnCanvas(x As Integer, y As Integer, r As Integer)
