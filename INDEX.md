@@ -1,6 +1,6 @@
 # Index of examples
 
-156 samples. Open a folder to read its README and run it with `dotnet run`.
+157 samples. Open a folder to read its README and run it with `dotnet run`.
 
 Levels are numbered like courses: **101** beginner, **201** intermediate, **301** advanced, **401** is for the ones that make you ask why they are even in this list.
 
@@ -107,6 +107,7 @@ Levels are numbered like courses: **101** beginner, **201** intermediate, **301*
 
 | Sample | Level | Runs on | Uses | About |
 | --- | --- | --- | --- | --- |
+| [Android Backend](vbpge/backends/BackendAndroid) | 301 | Windows, Linux, macOS | [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | Plugs the engine into an Android app, using .NET for Android (the Android API itself) rather than a UI framework, so a game runs on a phone or tablet. |
 | [Avalonia Backend](vbpge/backends/BackendAvalonia) | 301 | Windows, Linux, macOS | [Avalonia](https://www.nuget.org/packages/Avalonia), [Avalonia.Desktop](https://www.nuget.org/packages/Avalonia.Desktop), [Avalonia.Themes.Fluent](https://www.nuget.org/packages/Avalonia.Themes.Fluent), [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | Plugs the engine into an ordinary [Avalonia](https://www.nuget.org/packages/Avalonia) window, so a game runs on Windows, Linux or macOS through the Avalonia UI toolkit instead of the library's own window code. |
 | [Browser Backend](vbpge/backends/BackendBrowser) | 301 | Windows, Linux, macOS | [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | Runs the engine in a web page on .NET's WebAssembly runtime, with the window being a `<canvas>` and the frame drawn by the library's built-in browser backend. |
 | [Direct3D 11 Backend](vbpge/backends/BackendD3d11) | 301 | Windows, Linux, macOS | [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | Plugs a Direct3D 11 renderer into the library's own Windows window, drawing each frame as a texture on one triangle. |

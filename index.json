@@ -516,6 +516,24 @@
       ]
     },
     {
+      "id": "vbpge/backends/BackendAndroid",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "Android Backend",
+      "description": "Plugs the engine into an Android app, using .NET for Android (the Android API itself) rather than a UI framework, so a game runs on a phone or tablet.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendAndroid.vbproj",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "needs": [
+        "vbPixelGameEngine"
+      ]
+    },
+    {
       "id": "vbpge/backends/BackendAvalonia",
       "technology": "vbpge",
       "category": "backends",
