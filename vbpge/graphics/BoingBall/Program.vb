@@ -38,13 +38,34 @@ Friend Class BoingBall
 
   Private m_t As Single
 
+  ' The sounds of a bounce; both stay 0 (silent) when the system has no sound
+  Private m_floorHit As Integer
+  Private m_wallHit As Integer
+
   Friend Sub New()
     AppName = "Boing"
   End Sub
 
   Protected Overrides Function OnUserCreate() As Boolean
+    If Sound.InitialiseAudio() Then
+      Dim floorHit = BoingSounds.Floor()
+      If floorHit IsNot Nothing Then
+        m_floorHit = Sound.LoadAudioSample(floorHit)
+        m_wallHit = Sound.LoadAudioSample(BoingSounds.Wall(floorHit))
+      End If
+    End If
     Return True
   End Function
+
+  Protected Overrides Function OnUserDestroy() As Boolean
+    Sound.DestroyAudio()
+    Return True
+  End Function
+
+  ' The clip is recorded close to full volume, so it is played a little quieter: two hits can overlap, and together they would clip
+  Private Sub PlayHit(id As Integer)
+    If id > 0 Then Sound.PlaySample(id, False, 0.7F)
+  End Sub
 
   Protected Overrides Function OnUserUpdate(elapsedTime As Single) As Boolean
 
@@ -57,13 +78,19 @@ Friend Class BoingBall
     m_phase = (m_phase + If(m_right, 45.0 - m_dp, m_dp)) Mod 45.0
     m_x += If(m_right, m_dx, -m_dx)
 
+    Dim wasRight = m_right
     If m_x >= 505 Then
       m_right = False
     ElseIf m_x <= 135 Then
       m_right = True
     End If
+    ' The ball has just touched a side wall and turned round
+    If m_right <> wasRight Then PlayHit(m_wallHit)
 
+    Dim before = m_yAng
     m_yAng = (m_yAng + 1.5) Mod 360.0
+    ' The ball has just reached the bottom of its arc (the angle passes 90 or 270 degrees): it lands on the floor
+    If (before < 90.0 AndAlso m_yAng >= 90.0) OrElse (before < 270.0 AndAlso m_yAng >= 270.0) Then PlayHit(m_floorHit)
     Dim yValue = 350.0 - 200.0 * Math.Abs(Math.Cos(m_yAng * Math.PI / 180.0))
 
     CalcAndDraw(m_phase, 120.0, m_x, yValue)

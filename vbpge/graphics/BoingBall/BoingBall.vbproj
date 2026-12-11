@@ -22,6 +22,17 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="assets\boing.wav" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The sound of a bounce, copied next to the program -->
+    <Content Include="assets\boing.wav">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="vbPixelGameEngine" Version="1.0.0" />
   </ItemGroup>
 
