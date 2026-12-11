@@ -4,6 +4,8 @@ Plugs a plain Windows GDI renderer into the library's own Windows window, with n
 
 **Level:** 301
 
+**Runs on:** Windows
+
 The renderer, `GdiRenderer.vb`, is a complete, plain copy of the kind the library has built in, kept in the sample as a worked example of writing a renderer. It is probably the shortest one to read.
 
 ## Run it

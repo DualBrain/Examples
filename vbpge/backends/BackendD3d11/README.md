@@ -4,6 +4,8 @@ Plugs a Direct3D 11 renderer into the library's own Windows window, drawing each
 
 **Level:** 301
 
+**Runs on:** Windows
+
 The renderer, `D3d11Renderer.vb`, is a complete, plain copy of the kind the library has built in, kept in the sample as a worked example of writing a renderer. Because it compiles into the sample's own namespace, the sample's `D3d11Renderer` is the one it uses.
 
 ## Run it

@@ -56,8 +56,12 @@ The smallest complete Visual Basic program: print a line, ask for a name and gre
   and 401 stays in the scale for that reason.
 - Everything else is yours: what it demonstrates, controls, screenshots, links.
 
-Nothing else is written down. **Platforms** come from the target framework (`-windows` means Windows only) and the
+Nothing else is written down. **Platforms** come from the target framework (`-windows` means Windows only, `-android` means Android, a
+WebAssembly SDK means a browser; a `Web` or `Android` folder inside the sample, with a project of its own, adds that platform; a project that is only a library takes the platforms of those folders) and the
 **libraries it needs** come from the `PackageReference` list in the `.vbproj`.
+
+When the project cannot say where the sample runs (a Windows-only renderer in an ordinary `net10.0` project, say), add a
+`**Runs on:** Windows` line next to `**Level:**`: platforms are Windows, Linux, macOS, WebAssembly and Android, separated by commas.
 
 ## Check it
 

@@ -525,9 +525,7 @@
       "levelName": "Advanced",
       "project": "BackendAndroid.vbproj",
       "platforms": [
-        "windows",
-        "linux",
-        "macos"
+        "android"
       ],
       "needs": [
         "vbPixelGameEngine"
@@ -564,9 +562,7 @@
       "levelName": "Advanced",
       "project": "BackendBrowser.vbproj",
       "platforms": [
-        "windows",
-        "linux",
-        "macos"
+        "webassembly"
       ],
       "needs": [
         "vbPixelGameEngine"
@@ -582,9 +578,7 @@
       "levelName": "Advanced",
       "project": "BackendD3d11.vbproj",
       "platforms": [
-        "windows",
-        "linux",
-        "macos"
+        "windows"
       ],
       "needs": [
         "vbPixelGameEngine"
@@ -637,9 +631,7 @@
       "levelName": "Advanced",
       "project": "BackendFramebuffer.vbproj",
       "platforms": [
-        "windows",
-        "linux",
-        "macos"
+        "linux"
       ],
       "needs": [
         "vbPixelGameEngine"
@@ -655,9 +647,7 @@
       "levelName": "Advanced",
       "project": "BackendGdi.vbproj",
       "platforms": [
-        "windows",
-        "linux",
-        "macos"
+        "windows"
       ],
       "needs": [
         "vbPixelGameEngine"
@@ -764,9 +754,7 @@
       "levelName": "Why is this even in this list?",
       "project": "BackendOpenSilver.vbproj",
       "platforms": [
-        "windows",
-        "linux",
-        "macos"
+        "webassembly"
       ],
       "needs": [
         "OpenSilver",
@@ -887,9 +875,7 @@
       "levelName": "Advanced",
       "project": "BackendWayland.vbproj",
       "platforms": [
-        "windows",
-        "linux",
-        "macos"
+        "linux"
       ],
       "needs": [
         "vbPixelGameEngine"
@@ -1139,7 +1125,8 @@
       "platforms": [
         "windows",
         "linux",
-        "macos"
+        "macos",
+        "webassembly"
       ],
       "needs": [
         "vbPixelGameEngine"
@@ -1157,7 +1144,8 @@
       "platforms": [
         "windows",
         "linux",
-        "macos"
+        "macos",
+        "webassembly"
       ],
       "needs": [
         "NLayer",
@@ -1410,7 +1398,8 @@
       "platforms": [
         "windows",
         "linux",
-        "macos"
+        "macos",
+        "webassembly"
       ],
       "needs": [
         "vbPixelGameEngine"
@@ -1554,7 +1543,9 @@
       "platforms": [
         "windows",
         "linux",
-        "macos"
+        "macos",
+        "webassembly",
+        "android"
       ],
       "needs": [
         "vbPixelGameEngine"

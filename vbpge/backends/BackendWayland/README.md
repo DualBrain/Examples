@@ -4,6 +4,8 @@ A native Wayland window written with only `libwayland-client`: an xdg-shell topl
 
 **Level:** 301
 
+**Runs on:** Linux
+
 The xdg-shell protocol is described by hand in `WaylandProtocol.vb`. Because some compositors do not decorate windows, the backend draws its own title bar, border, resize zones and cursors.
 
 ## Run it

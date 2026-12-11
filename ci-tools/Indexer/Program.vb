@@ -6,12 +6,15 @@
 '
 ' A sample is the folder that holds a .vbproj, inside a technology folder, optionally a category folder (technology/Name, technology/category/Name, or with a folder above the category that is only for organizing, such as where an idea came from: technology/origin/category/Name). What is read:
 '   README.md  "# Title" (the name), the first paragraph after it (the description) and a "**Level:** Beginner" line
-'   .vbproj    the target framework (a "-windows" one means Windows only) and the PackageReference list (needs)
+'   .vbproj    the target framework ("-windows" means Windows only, "-android" means Android, a WebAssembly SDK means a browser) and the
+'              PackageReference list (needs). A folder inside the sample with a .vbproj of its own (Web, Android) adds its platform;
+'              a sample that is only a library runs on what its folders run on. A "**Runs on:** Windows" line in the README overrides all of that.
 
 Imports System.IO
 Imports System.Runtime.InteropServices
 Imports System.Text.Encodings.Web
 Imports System.Text.Json
+Imports System.Text.Json.Serialization
 Imports System.Text.RegularExpressions
 Imports System.Xml.Linq
 
@@ -24,6 +27,9 @@ Module Program
     {301, "Advanced"},
     {401, "Why is this even in this list?"}}
   Private ReadOnly AllPlatforms As String() = {"windows", "linux", "macos"}
+  ' Every platform a sample can run on, in the order they are shown, and how each is written
+  Private ReadOnly PlatformNames As New Dictionary(Of String, String) From {
+    {"windows", "Windows"}, {"linux", "Linux"}, {"macos", "macOS"}, {"webassembly", "WebAssembly"}, {"android", "Android"}}
   Private ReadOnly SkipFolders As New HashSet(Of String) From {".git", ".github", "bin", "obj", "ci-tools", "docs"}
 
   Private ReadOnly Errors As New List(Of String)
@@ -42,6 +48,13 @@ Module Program
     Public Property LevelName As String = ""
     Public Property Project As String = ""
     Public Property Platforms As String() = {}
+    ''' <summary>The operating systems the build command builds this sample on (not written to index.json). A sample for Android, which
+    ''' needs a workload and an SDK, is built by hand.</summary>
+    <JsonIgnore>
+    Public Property BuildOn As String() = {}
+    ''' <summary>The platforms the README's "**Runs on:**" line names, when it has one (not written to index.json).</summary>
+    <JsonIgnore>
+    Public Property RunsOnDeclared As String() = Nothing
     Public Property Needs As String() = {}
   End Class
 
@@ -190,6 +203,23 @@ Module Program
       ok = False
     End If
 
+    ' An optional "**Runs on:** Windows" line says where the sample runs when the project cannot (a Windows-only renderer in a plain
+    ' net10.0 project, say). It names platforms the way the index writes them.
+    Dim runsOn = Regex.Match(text, "^\*\*Runs on:\*\*[ \t]*(.+?)[ \t]*$", RegexOptions.Multiline)
+    If runsOn.Success Then
+      Dim declared As New List(Of String)
+      For Each name In runsOn.Groups(1).Value.Split(","c).Select(Function(n) n.Trim())
+        Dim key = PlatformNames.FirstOrDefault(Function(k) k.Value.Equals(name, StringComparison.OrdinalIgnoreCase)).Key
+        If key Is Nothing Then
+          Fail(s.Id, $"README.md ""**Runs on:**"" names {name}, which is not one of {String.Join(", ", PlatformNames.Values)}")
+          ok = False
+        Else
+          declared.Add(key)
+        End If
+      Next
+      s.RunsOnDeclared = declared.ToArray()
+    End If
+
     If ok Then
       s.Name = title.Groups(1).Value
       s.Description = description
@@ -236,7 +266,26 @@ Module Program
     End If
 
     s.Project = found(0)
-    s.Platforms = If(tfm.Contains("-windows", StringComparison.OrdinalIgnoreCase), {"windows"}, AllPlatforms)
+    Dim own = TargetsOf(xml)
+    ' A library cannot run by itself: where it runs is what the versions inside the sample (below) run on
+    Dim isLibrary = xml.Descendants("OutputType").Any(Function(e) e.Value.Trim().Equals("Library", StringComparison.OrdinalIgnoreCase))
+    Dim platforms As New List(Of String)
+    If Not isLibrary Then platforms.AddRange(own)
+    ' A folder inside the sample with a project of its own (Web, Android) is another version of the same sample
+    For Each folder In Directory.EnumerateDirectories(dir).Where(Function(d) Not SkipFolders.Contains(Path.GetFileName(d)))
+      Dim projects = Directory.EnumerateFiles(folder, "*.vbproj").ToList()
+      If projects.Count <> 1 Then Continue For
+      For Each p In TargetsOf(XDocument.Load(projects(0)))
+        If Not platforms.Contains(p) Then platforms.Add(p)
+      Next
+    Next
+    If platforms.Count = 0 Then platforms.AddRange(own)
+    s.Platforms = PlatformNames.Keys.Where(Function(k) platforms.Contains(k)).ToArray()
+    s.BuildOn = If(own.Contains("android"), Array.Empty(Of String)(), If(own.Contains("windows") AndAlso own.Length = 1, {"windows"}, AllPlatforms))
+    If s.RunsOnDeclared IsNot Nothing Then
+      s.Platforms = PlatformNames.Keys.Where(Function(k) s.RunsOnDeclared.Contains(k)).ToArray()
+      s.BuildOn = s.BuildOn.Where(Function(k) s.RunsOnDeclared.Contains(k)).ToArray()
+    End If
     s.Needs = xml.Descendants("PackageReference").
       Select(Function(e) CStr(e.Attribute("Include"))).
       Where(Function(n) Not String.IsNullOrEmpty(n)).
@@ -279,7 +328,7 @@ Module Program
 
         For Each s In category.OrderBy(Function(x) x.Name, StringComparer.OrdinalIgnoreCase)
           Dim level = s.Level.ToString()
-          Dim runsOn = If(s.Platforms.Length = AllPlatforms.Length, "Windows, Linux, macOS", "Windows only")
+          Dim runsOn = If(s.Platforms.SequenceEqual({"windows"}), "Windows only", String.Join(", ", s.Platforms.Select(Function(k) PlatformNames(k))))
           Dim uses = String.Join(", ", s.Needs.Select(Function(n) $"[{n}](https://www.nuget.org/packages/{n})"))
           ' A package named in the description links to its NuGet page too.
           Dim about = s.Description.Replace("|", "\|")
@@ -301,11 +350,22 @@ Module Program
 
   End Function
 
+  ' What a project runs on, from its SDK and target framework: a WebAssembly SDK is a browser, "-android" is Android, "-windows" is
+  ' Windows only, and any other .NET 10 project runs on Windows, Linux and macOS.
+  Private Function TargetsOf(xml As XDocument) As String()
+    Dim sdk = If(CStr(xml.Root?.Attribute("Sdk")), "")
+    Dim tfm = xml.Descendants("TargetFramework").Select(Function(e) e.Value.Trim()).FirstOrDefault()
+    If sdk.Contains("WebAssembly", StringComparison.OrdinalIgnoreCase) Then Return {"webassembly"}
+    If tfm IsNot Nothing AndAlso tfm.Contains("-android", StringComparison.OrdinalIgnoreCase) Then Return {"android"}
+    If tfm IsNot Nothing AndAlso tfm.Contains("-windows", StringComparison.OrdinalIgnoreCase) Then Return {"windows"}
+    Return AllPlatforms
+  End Function
+
   Private Function BuildAll(root As String, samples As List(Of Sample)) As Integer
 
     Dim os = If(RuntimeInformation.IsOSPlatform(OSPlatform.Windows), "windows",
              If(RuntimeInformation.IsOSPlatform(OSPlatform.OSX), "macos", "linux"))
-    Dim mine = samples.Where(Function(x) x.Platforms.Contains(os)).ToList()
+    Dim mine = samples.Where(Function(x) x.BuildOn.Contains(os)).ToList()
     Dim failed As New List(Of String)
 
     For Each s In mine

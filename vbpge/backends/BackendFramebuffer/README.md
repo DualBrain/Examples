@@ -4,6 +4,8 @@ Runs the engine on the Linux console with no window system at all, showing the f
 
 **Level:** 301
 
+**Runs on:** Linux
+
 The whole screen is the window, and the keyboard and mouse come from the kernel's evdev devices. A game can run this way on a device with no desktop, such as a Raspberry Pi in console mode. The same renderer and input code serve both ways of reaching the screen.
 
 ## Run it
