@@ -1,6 +1,6 @@
 # Index of examples
 
-155 samples. Open a folder to read its README and run it with `dotnet run`.
+156 samples. Open a folder to read its README and run it with `dotnet run`.
 
 Levels are numbered like courses: **101** beginner, **201** intermediate, **301** advanced, **401** is for the ones that make you ask why they are even in this list.
 
@@ -126,6 +126,7 @@ Levels are numbered like courses: **101** beginner, **201** intermediate, **301*
 | [Silk.NET Backend](vbpge/backends/BackendSilk) | 301 | Windows, Linux, macOS | [Silk.NET.Input](https://www.nuget.org/packages/Silk.NET.Input), [Silk.NET.OpenGL](https://www.nuget.org/packages/Silk.NET.OpenGL), [Silk.NET.Windowing](https://www.nuget.org/packages/Silk.NET.Windowing), [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | Plugs the engine into Silk.NET, which creates the window, delivers the input and gives access to OpenGL, so the library itself knows nothing about Silk.NET. |
 | [Uno Platform Backend](vbpge/backends/BackendUno) | 301 | Windows, Linux, macOS | [SkiaSharp](https://www.nuget.org/packages/SkiaSharp), [SkiaSharp.NativeAssets.Linux](https://www.nuget.org/packages/SkiaSharp.NativeAssets.Linux), [SkiaSharp.NativeAssets.Win32](https://www.nuget.org/packages/SkiaSharp.NativeAssets.Win32), [Uno.WinUI](https://www.nuget.org/packages/Uno.WinUI), [Uno.WinUI.Graphics2DSK](https://www.nuget.org/packages/Uno.WinUI.Graphics2DSK), [Uno.WinUI.Runtime.Skia.Win32](https://www.nuget.org/packages/Uno.WinUI.Runtime.Skia.Win32), [Uno.WinUI.Runtime.Skia.X11](https://www.nuget.org/packages/Uno.WinUI.Runtime.Skia.X11), [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | Plugs the engine into an ordinary Uno Platform window, so a game runs on Windows or Linux through WinUI's API instead of the library's own window code. |
 | [Wayland Backend](vbpge/backends/BackendWayland) | 301 | Windows, Linux, macOS | [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | A native Wayland window written with only `libwayland-client`: an xdg-shell toplevel, frames copied into shared-memory buffers, and pointer and keyboard input. |
+| [WinUI 3 Backend](vbpge/backends/BackendWinUI3) | 301 | Windows only | [Microsoft.Windows.SDK.BuildTools](https://www.nuget.org/packages/Microsoft.Windows.SDK.BuildTools), [Microsoft.WindowsAppSDK](https://www.nuget.org/packages/Microsoft.WindowsAppSDK), [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | Plugs the engine into an ordinary WinUI 3 window from the Windows App SDK, so a game runs through Windows' own UI framework instead of the library's window code. |
 | [WPF Backend](vbpge/backends/BackendWpf) | 301 | Windows only | [vbPixelGameEngine](https://www.nuget.org/packages/vbPixelGameEngine) | Plugs the engine into an ordinary WPF window, so a game runs inside the Windows presentation framework instead of the library's own window code. |
 
 ### demos

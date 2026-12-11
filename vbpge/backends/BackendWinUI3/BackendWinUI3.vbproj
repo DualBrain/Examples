@@ -1,0 +1,51 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>BackendWinUI3</RootNamespace>
+    <!-- WinUI 3 is Windows only. The 19041 is the Windows SDK the Windows App SDK's projections are made for (Windows 10 2004). -->
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <Platforms>x64;ARM64</Platforms>
+    <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+    <LangVersion>latest</LangVersion>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <OptionCompare>Binary</OptionCompare>
+    <UseWindowsForms>false</UseWindowsForms>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <!-- Not packaged (no MSIX, no identity), and self contained: the Windows App SDK's runtime is copied next to the program, so
+         nothing has to be installed first and the folder can be run or copied as it is. -->
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+    <SelfContained>true</SelfContained>
+    <UseRidGraph>true</UseRidGraph>
+    <!-- Self contained turns on a step that adds a C# file to the project, which a Visual Basic project cannot compile. It is turned
+         off here and done in WindowsAppRuntime.vb instead (it is two lines). -->
+    <WindowsAppSdkUndockedRegFreeWinRTInitialize>false</WindowsAppSdkUndockedRegFreeWinRTInitialize>
+    <WindowsAppSdkAutoInitialize>false</WindowsAppSdkAutoInitialize>
+    <!-- Native AOT: dotnet publish -r win-x64 makes a native program (it needs the C++ build tools of Visual Studio). It works for WinUI 3 only
+         because of WinRtExposed.vb, which does by hand what C#'s source generator would do. -->
+    <PublishAot>true</PublishAot>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <OptimizationPreference>Blended</OptimizationPreference>
+    <StackTraceSupport>true</StackTraceSupport>
+    <!-- The library's experimental features (the extensions, patches, hardware 3D and manual rendering) are used on purpose. -->
+    <NoWarn>$(NoWarn);PGEX001;PGEX002;PGEX003;PGEX004</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The Windows App SDK is not part of the library: this sample brings its own. It holds WinUI 3 (Microsoft.UI.Xaml) and the
+         window (Microsoft.UI.Windowing). -->
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.*" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="vbPixelGameEngine" Version="1.0.0" />
+  </ItemGroup>
+
+</Project>

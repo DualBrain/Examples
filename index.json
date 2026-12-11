@@ -878,6 +878,24 @@
       ]
     },
     {
+      "id": "vbpge/backends/BackendWinUI3",
+      "technology": "vbpge",
+      "category": "backends",
+      "name": "WinUI 3 Backend",
+      "description": "Plugs the engine into an ordinary WinUI 3 window from the Windows App SDK, so a game runs through Windows' own UI framework instead of the library's window code.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BackendWinUI3.vbproj",
+      "platforms": [
+        "windows"
+      ],
+      "needs": [
+        "Microsoft.Windows.SDK.BuildTools",
+        "Microsoft.WindowsAppSDK",
+        "vbPixelGameEngine"
+      ]
+    },
+    {
       "id": "vbpge/backends/BackendWpf",
       "technology": "vbpge",
       "category": "backends",
