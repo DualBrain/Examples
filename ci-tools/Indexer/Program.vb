@@ -6,6 +6,10 @@
 '
 ' A sample is the folder that holds a .vbproj, inside a technology folder, optionally a category folder (technology/Name, technology/category/Name, or with a folder above the category that is only for organizing, such as where an idea came from: technology/origin/category/Name). What is read:
 '   README.md  "# Title" (the name), the first paragraph after it (the description) and a "**Level:** Beginner" line
+'
+' QBasic Pro samples (the "qb" technology folder) have no project: a sample is a folder with a README.md and a .bas file directly in it. The same
+' README lines are read; the program is the .bas file the "Run it" command names (or the only .bas), and it runs on the Windows and Linux builds
+' (the win64 and elf64 targets) unless a "**Runs on:**" line says otherwise. The other technology folders under the root are not scanned for .bas.
 '   .vbproj    the target framework ("-windows" means Windows only, "-android" means Android, a WebAssembly SDK means a browser) and the
 '              PackageReference list (needs). A folder inside the sample with a .vbproj of its own (Web, Android) adds its platform;
 '              a sample that is only a library runs on what its folders run on. A "**Runs on:** Windows" line in the README overrides all of that.
@@ -30,7 +34,9 @@ Module Program
   ' Every platform a sample can run on, in the order they are shown, and how each is written
   Private ReadOnly PlatformNames As New Dictionary(Of String, String) From {
     {"windows", "Windows"}, {"linux", "Linux"}, {"macos", "macOS"}, {"webassembly", "WebAssembly"}, {"android", "Android"}}
-  Private ReadOnly SkipFolders As New HashSet(Of String) From {".git", ".github", "bin", "obj", "ci-tools", "docs"}
+  ' Technology folders whose samples are .bas programs instead of .vbproj projects
+  Private ReadOnly BasicTechnologies As New HashSet(Of String)(StringComparer.Ordinal) From {"qb"}
+  Private ReadOnly SkipFolders As New HashSet(Of String) From {".git", ".github", "bin", "obj", "ci-tools", "docs", "bbc2qb"}
 
   Private ReadOnly Errors As New List(Of String)
 
@@ -134,6 +140,10 @@ Module Program
       Yield dir
       Return
     End If
+    If dir <> root AndAlso IsBasicSample(dir, root) Then
+      Yield dir
+      Return
+    End If
     For Each child In Directory.EnumerateDirectories(dir).OrderBy(Function(d) d, StringComparer.Ordinal)
       If Not SkipFolders.Contains(Path.GetFileName(child)) Then
         For Each found In FindSamples(child, root)
@@ -141,6 +151,13 @@ Module Program
         Next
       End If
     Next
+  End Function
+
+  ' A folder inside a Basic technology folder (qb) with a README.md and a .bas file of its own.
+  Private Function IsBasicSample(dir As String, root As String) As Boolean
+    Dim relative = Path.GetRelativePath(root, dir).Replace("\"c, "/"c)
+    If Not BasicTechnologies.Contains(relative.Split("/"c)(0)) OrElse relative.IndexOf("/"c) < 0 Then Return False
+    Return File.Exists(Path.Combine(dir, "README.md")) AndAlso Directory.EnumerateFiles(dir, "*.bas").Any()
   End Function
 
   Private Function Load(root As String) As List(Of Sample)
@@ -153,7 +170,8 @@ Module Program
         Continue For
       End If
       Dim s As New Sample With {.Id = id, .Technology = parts(0), .Category = If(parts.Length >= 3, parts(parts.Length - 2), "")}
-      If ReadReadme(s, folder) AndAlso ReadProject(s, folder) Then samples.Add(s)
+      Dim isBasic = BasicTechnologies.Contains(parts(0)) AndAlso Not Directory.EnumerateFiles(folder, "*.vbproj").Any()
+      If ReadReadme(s, folder) AndAlso If(isBasic, ReadBasic(s, folder), ReadProject(s, folder)) Then samples.Add(s)
     Next
     Return samples.OrderBy(Function(x) x.Id, StringComparer.OrdinalIgnoreCase).ToList()
   End Function
@@ -228,6 +246,26 @@ Module Program
     End If
     Return ok
 
+  End Function
+
+  ' A QBasic Pro sample: the program is what the README's "basic --build x.bas" / "basic --run x.bas" line names, else the only .bas file.
+  Private Function ReadBasic(s As Sample, dir As String) As Boolean
+    Dim files = Directory.EnumerateFiles(dir, "*.bas").Select(AddressOf Path.GetFileName).ToList()
+    Dim text = IO.File.ReadAllText(Path.Combine(dir, "README.md"))
+    Dim named = Regex.Match(text, "basic\s+--(?:build|run)\s+(\S+\.bas)", RegexOptions.IgnoreCase)
+    If named.Success AndAlso files.Contains(named.Groups(1).Value, StringComparer.OrdinalIgnoreCase) Then
+      s.Project = files.First(Function(f) f.Equals(named.Groups(1).Value, StringComparison.OrdinalIgnoreCase))
+    ElseIf files.Count = 1 Then
+      s.Project = files(0)
+    Else
+      Fail(s.Id, $"{files.Count} .bas files and the README's ""basic --build x.bas"" line names none of them")
+      Return False
+    End If
+    Dim platforms = If(s.RunsOnDeclared, {"windows", "linux"})
+    s.Platforms = PlatformNames.Keys.Where(Function(k) platforms.Contains(k)).ToArray()
+    s.BuildOn = Array.Empty(Of String)()
+    s.Needs = Array.Empty(Of String)()
+    Return True
   End Function
 
   Private Function ReadProject(s As Sample, dir As String) As Boolean
@@ -309,7 +347,7 @@ Module Program
 
     Dim text As New System.Text.StringBuilder()
     text.Append("# Index of examples").Append(vbLf).Append(vbLf)
-    text.Append($"{samples.Count} samples. Open a folder to read its README and run it with `dotnet run`.").Append(vbLf).Append(vbLf)
+    text.Append($"{samples.Count} samples. Open a folder to read its README, which says how to run it.").Append(vbLf).Append(vbLf)
     text.Append("Levels are numbered like courses: ")
     text.Append(String.Join(", ", Levels.Select(Function(l) $"**{l.Key}** {If(l.Key = 401, "is for the ones that make you ask why they are even in this list", l.Value.ToLowerInvariant())}")))
     text.Append(".").Append(vbLf)
