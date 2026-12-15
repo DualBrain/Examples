@@ -22,10 +22,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- Needs a vbPixelGameEngine newer than 1.0.0 (several engines in one process, SupportsMultipleEngines); see the README.
-         Built against the library source next to this repository until the next package is out: then use
-         <PackageReference Include="vbPixelGameEngine" Version="..." /> instead. -->
-    <ProjectReference Include="..\..\..\..\vbPixelGameEngine\src\vbPixelGameEngine\vbPixelGameEngine.vbproj" />
+    <!-- Needs vbPixelGameEngine 1.1.0 or newer (several engines in one process, SupportsMultipleEngines); see the README. -->
+    <PackageReference Include="vbPixelGameEngine" Version="1.1.0" />
   </ItemGroup>
 
 </Project>

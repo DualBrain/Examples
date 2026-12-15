@@ -29,7 +29,7 @@ Each window is a file of its own, and a window knows nothing about the others:
 
 This needs a vbPixelGameEngine that supports several engines in one process. The published 1.0.0 package does not: the launcher runs, but a second window fails to start on Windows, because that version registers its window class once per engine, sends every window message to the most recently created engine, and shares one global "running" flag.
 
-The library in the vbPixelGameEngine repository has those fixed, and this demo uses `SupportsMultipleEngines()` from it, so the project builds against the library source (a `ProjectReference` to `../vbPixelGameEngine`, next to this repository) until the next package is out; then switch it back to a `PackageReference`. The launcher greys out its buttons when the backend says it cannot open more windows.
+Version 1.1.0 of the vbPixelGameEngine package has those fixed, and this demo uses `SupportsMultipleEngines()` from it. The launcher greys out its buttons when the backend says it cannot open more windows.
 
 What is known so far (the Windows backends and the X11 ones, OpenGL 3.3 and XRender, were each tried with three engines at once; the demo itself only on Windows, Direct3D 11):
 
