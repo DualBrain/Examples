@@ -24,7 +24,7 @@
 
   <ItemGroup>
     <!-- WPF comes with the .NET SDK (UseWPF above), so there is nothing to add for it. Windows only. -->
-    <PackageReference Include="vbPixelGameEngine" Version="1.0.0" />
+    <PackageReference Include="vbPixelGameEngine" Version="1.1.0" />
   </ItemGroup>
 
 </Project>
