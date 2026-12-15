@@ -1,0 +1,5 @@
+FOR i% = 1 TO 3
+  SOUND 700, 4
+  SOUND 500, 4
+NEXT
+PRINT "Done."

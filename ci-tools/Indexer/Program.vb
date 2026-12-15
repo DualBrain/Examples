@@ -7,7 +7,7 @@
 ' A sample is the folder that holds a .vbproj, inside a technology folder, optionally a category folder (technology/Name, technology/category/Name, or with a folder above the category that is only for organizing, such as where an idea came from: technology/origin/category/Name). What is read:
 '   README.md  "# Title" (the name), the first paragraph after it (the description) and a "**Level:** Beginner" line
 '
-' QBasic Pro samples (the "qb" technology folder) have no project: a sample is a folder with a README.md and a .bas file directly in it. The same
+' QBasic samples (the "qbasic" technology folder: programs that run in QBasic 1.1 as well) and QBasic Pro samples ("qbasicpro": programs that need the modern dialect) have no project: a sample is a folder with a README.md and a .bas file directly in it. The same
 ' README lines are read; the program is the .bas file the "Run it" command names (or the only .bas), and it runs on the Windows and Linux builds
 ' (the win64 and elf64 targets) unless a "**Runs on:**" line says otherwise. The other technology folders under the root are not scanned for .bas.
 '   .vbproj    the target framework ("-windows" means Windows only, "-android" means Android, a WebAssembly SDK means a browser) and the
@@ -35,7 +35,7 @@ Module Program
   Private ReadOnly PlatformNames As New Dictionary(Of String, String) From {
     {"windows", "Windows"}, {"linux", "Linux"}, {"macos", "macOS"}, {"webassembly", "WebAssembly"}, {"android", "Android"}}
   ' Technology folders whose samples are .bas programs instead of .vbproj projects
-  Private ReadOnly BasicTechnologies As New HashSet(Of String)(StringComparer.Ordinal) From {"qb"}
+  Private ReadOnly BasicTechnologies As New HashSet(Of String)(StringComparer.Ordinal) From {"qbasic", "qbasicpro", "pdq", "gw", "mbasic", "secb"}
   Private ReadOnly SkipFolders As New HashSet(Of String) From {".git", ".github", "bin", "obj", "ci-tools", "docs", "bbc2qb"}
 
   Private ReadOnly Errors As New List(Of String)
@@ -153,7 +153,7 @@ Module Program
     Next
   End Function
 
-  ' A folder inside a Basic technology folder (qb) with a README.md and a .bas file of its own.
+  ' A folder inside a Basic technology folder (qbasic, qbasicpro, pdq, gw, mbasic, secb) with a README.md and a .bas file of its own.
   Private Function IsBasicSample(dir As String, root As String) As Boolean
     Dim relative = Path.GetRelativePath(root, dir).Replace("\"c, "/"c)
     If Not BasicTechnologies.Contains(relative.Split("/"c)(0)) OrElse relative.IndexOf("/"c) < 0 Then Return False

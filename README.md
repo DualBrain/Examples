@@ -38,6 +38,12 @@ technology/category/Name
 | Technology | What is in it |
 | --- | --- |
 | `quickvb` | Think QB+VB: QBasic programs brought to .NET with [QB.Compatibility](https://www.nuget.org/packages/QB.Compatibility) (and [QuickVB](https://www.nuget.org/packages/quickvb), a the *dotnet tool*) |
+| `qbasic` | QBasic programs (`.bas`) that also run in classic QBasic 1.1, for [QBasic Pro](https://qbasic.com) or the `basic` compiler |
+| `qbasicpro` | QBasic Pro programs that use the modern dialect (what classic QBasic 1.1 cannot run) |
+| `pdq` | Programs for the P.D.Q. library: small, fast QB45 programs with its own error model |
+| `gw` | GW-BASIC programs, including the graphics adapters (CGA, EGA, Tandy) |
+| `mbasic` | Plain line-numbered BASIC that runs on almost any version |
+| `secb` | Super Extended Color BASIC for the Color Computer 3 |
 | `vbpge` | Programs written against vbPixelGameEngine: games, and any other kind of UI program |
 | `console` | Plain text programs with `System.Console` |
 | `winforms` | Windows Forms applications (Windows only) |

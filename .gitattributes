@@ -5,3 +5,5 @@
 *.ico binary
 *.wav binary
 *.mp3 binary
+*.bas text eol=crlf
+*.BAS text eol=crlf
