@@ -2,6 +2,1626 @@
   "version": 1,
   "samples": [
     {
+      "id": "2600/Clock",
+      "technology": "2600",
+      "category": "",
+      "name": "Clock",
+      "description": "Counts seconds and minutes and prints them in the OUTPUT region.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Clock.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "2600/Key",
+      "technology": "2600",
+      "category": "",
+      "name": "Keypad Piano",
+      "description": "Play the eight notes from the keypad: keys 1 to 8.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Key.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "2600/KeyTest",
+      "technology": "2600",
+      "category": "",
+      "name": "Key Test",
+      "description": "Shows which key is held and which was held last.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Key_Test.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "2600/NoteKey",
+      "technology": "2600",
+      "category": "",
+      "name": "Note Walker",
+      "description": "A scale that runs by itself and changes its step while you hold a key.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Note_Key.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "2600/Notes",
+      "technology": "2600",
+      "category": "",
+      "name": "Climbing Notes",
+      "description": "A tune that climbs step by step, then jumps back, made with three lines of arithmetic on `Note`.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Notes.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "2600/Pong1",
+      "technology": "2600",
+      "category": "",
+      "name": "One-Paddle Pong",
+      "description": "A ball bounces up and down while you move the paddle at the top with the keypad.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Pong1.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "2600/Pong2",
+      "technology": "2600",
+      "category": "",
+      "name": "Catch the Ball",
+      "description": "A ball climbs the screen at a slant; slide your square along the top with the keypad to meet it, and it sounds and starts again from the bottom.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "Pong2.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "2600/Tune",
+      "technology": "2600",
+      "category": "",
+      "name": "Two-Part Tune",
+      "description": "A rising scale with a second, alternating note after every step.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "Tune.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/23Matches",
+      "technology": "altair",
+      "category": "games",
+      "name": "23 Matches",
+      "description": "You and the computer take turns removing one, two or three matches from a pile of 23, and whoever is forced to take the last match loses. A coin flip decides who starts, and the computer plays a perfect strategy when it can.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "23MATCH.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Amazing",
+      "technology": "altair",
+      "category": "games",
+      "name": "Amazing",
+      "description": "Asks for the width and length of a maze, then draws a random maze of that size in text, with one opening in the top row and one in the bottom row.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "AMAZING.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Animal",
+      "technology": "altair",
+      "category": "games",
+      "name": "Animal",
+      "description": "Think of an animal and the computer tries to guess it by asking yes/no questions. When it is wrong it asks you for a new question that tells your animal apart from its guess, and it remembers the answer for the rest of the run. Type LIST to see the animals it knows.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "ANIMAL.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Bagels",
+      "technology": "altair",
+      "category": "games",
+      "name": "Bagels",
+      "description": "The computer picks a secret three-digit number with no repeated digits, and you try to guess it in up to 20 tries. After each guess it gives clues: PICO for a right digit in the wrong place, FERMI for a right digit in the right place, and BAGELS if no digit is right.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BAGELS.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Banner",
+      "technology": "altair",
+      "category": "games",
+      "name": "Banner",
+      "description": "Prints a message in giant block letters made of a character you choose, scaled to the width and height you ask for, and optionally centered on the page. Each letter is built from a seven-row bitmap stored in DATA statements.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BANNER.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Basketball",
+      "technology": "altair",
+      "category": "games",
+      "name": "Basketball",
+      "description": "A text game of Dartmouth College basketball: you call the shots (long or short jump shot, lay up, set shot) and the defense, and the computer plays your chosen opponent through two halves with a score kept for each side.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BASKETBL.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Blackjack",
+      "technology": "altair",
+      "category": "games",
+      "name": "Blackjack",
+      "description": "The card game 21 for one to seven players against a dealer. You place bets, then stand, hit, double down or split pairs; the program also handles insurance, dealer blackjack, a reshuffling deck and a running total of winnings for each player and the dealer.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BLACKJCK.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Bowling",
+      "technology": "altair",
+      "category": "games",
+      "name": "Bowling",
+      "description": "A game of ten-pin bowling for one to four players. You type ROLL to send each ball, the program draws the ten pins (O for down, + for standing), calls out gutter balls, strikes and spares, and prints a table of the balls rolled at the end.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BOWLING.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Bug",
+      "technology": "altair",
+      "category": "games",
+      "name": "Bug",
+      "description": "You and the computer take turns rolling a die to build an insect piece by piece: body, neck, head, two feelers, a tail and six legs. A part can only be added when the part it hangs from exists, and the first to finish a bug wins. After any change you can ask to see both bugs drawn in text.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BUG.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Calendar",
+      "technology": "altair",
+      "category": "games",
+      "name": "Calendar",
+      "description": "Prints a full-year calendar for 1979, one month at a time, with each month's header showing how many days of the year have passed and how many remain. The weekday columns run Sunday through Saturday.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "CALENDAR.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Checkers",
+      "technology": "altair",
+      "category": "games",
+      "name": "Checkers",
+      "description": "Plays checkers against the computer, which is X and moves first, with you as O. You enter moves as board coordinates, including multiple jumps, and the computer scores every legal move and picks the best one.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "CHECKERS.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Chief",
+      "technology": "altair",
+      "category": "games",
+      "name": "Chief",
+      "description": "A number trick. Chief Numbers Freek has you think of a number, do a string of arithmetic on it, and tell him the result; he then names your original number. If you doubt him he shows the arithmetic, and if you still do not believe him he draws a lightning bolt.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "CHIEF.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Diamond",
+      "technology": "altair",
+      "category": "games",
+      "name": "Diamond",
+      "description": "Asks for an odd number between 5 and 21 and fills the page with a grid of small diamonds of that width, each drawn with rows that grow and then shrink. Each row is printed as the letters CC followed by exclamation marks.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "DIAMOND.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/FlipFlop",
+      "technology": "altair",
+      "category": "games",
+      "name": "Flip Flop",
+      "description": "A puzzle where you must turn a row of ten X's into ten O's by typing a position from 1 to 10. Some positions flip only the chosen square, while others also flip a second, seemingly unpredictable square, so you have to work out the hidden rule. You can type 0 to reset the row or 11 to start a new puzzle.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "FLIPFLOP.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Hangman",
+      "technology": "altair",
+      "category": "games",
+      "name": "Hangman",
+      "description": "The classic word-guessing game. The computer picks a word from a built-in list, you guess letters one at a time, and each wrong guess adds a part to a gallows figure drawn on the screen. You lose after ten misses.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "HANGMAN.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Hexapawn",
+      "technology": "altair",
+      "category": "games",
+      "name": "Hexapawn",
+      "description": "A game of three pawns a side on a 3 by 3 board: you move first, and the computer starts out knowing only the rules and moving at random, but learns from each game it loses so it gets harder to beat.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "HEXAPAWN.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Hockey",
+      "technology": "altair",
+      "category": "games",
+      "name": "Hockey",
+      "description": "A simulated game of ice hockey between two teams that you name. You enter the players, the length of the game and then, for each possession, how many passes to make, what kind of shot to take and where to aim; the program narrates the play, the saves and the goals and prints a scoring summary.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "HOCKEY.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/King",
+      "technology": "altair",
+      "category": "games",
+      "name": "King",
+      "description": "You are premier of Setats Detinu, a small island, for an eight-year term. Each year you decide how many square miles to sell to foreign industry, how many rallods to give to the people, how much land to plant and how much to spend on pollution control. You can be thrown out of office by famine, by hoarding money while people starve, or by letting foreign workers outnumber your own citizens.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "KING.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Letter",
+      "technology": "altair",
+      "category": "games",
+      "name": "Letter",
+      "description": "The computer thinks of a letter from A to Z and you guess it. After each guess you are told to try a higher or lower letter, and when you win the game tells you whether it took more than five guesses.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "LETTER.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Life",
+      "technology": "altair",
+      "category": "games",
+      "name": "Life",
+      "description": "Conway's Game of Life. You type in a starting pattern as lines of text, ending with DONE, and the program shows each generation on the screen with its generation number and population, advancing every time you press Return.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "LIFE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Love",
+      "technology": "altair",
+      "category": "games",
+      "name": "Love",
+      "description": "Prints a large picture of the word LOVE in the style of artist Robert Indiana, built out of a message you type, up to 60 characters. The message repeats to fill the whole picture.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "LOVE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/MasterMind",
+      "technology": "altair",
+      "category": "games",
+      "name": "Master Mind",
+      "description": "The code-breaking game Mastermind with a twist: you choose the number of colors (up to 8), positions and rounds, then try to guess the computer's hidden code using black and white peg feedback, and afterward the computer tries to guess a code you think of. Scores for both sides are kept.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "MASTRMND.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Name",
+      "technology": "altair",
+      "category": "games",
+      "name": "Name",
+      "description": "Asks for your name, prints it backward, then prints the letters sorted into alphabetical order, and finishes with a pleasant sign-off. It teaches nothing about courtesy but a good deal about handling strings letter by letter.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "NAME.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Poetry",
+      "technology": "altair",
+      "category": "games",
+      "name": "Poetry",
+      "description": "Writes random poetry in the style of Poe's The Raven, putting together stock phrases such as 'midnight dreary' and 'quoth the raven' with random commas, line breaks and indented lines. It pauses between verses until you press Return.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "POETRY.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Poker",
+      "technology": "altair",
+      "category": "games",
+      "name": "Poker",
+      "description": "A game of five-card draw poker against the computer, with $200 each. You see your hand, bet, choose up to three cards to replace, and the computer bets and draws too. If you run out of money you can sell your watch or diamond tie tack to the computer.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "POKER.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Roulette",
+      "technology": "altair",
+      "category": "games",
+      "name": "Roulette",
+      "description": "A roulette table with 38 pockets (1 to 36, 0 and 00) and 50 bet types, including straight numbers, dozens, columns, odd, even, red and black. You place several bets per spin against the house, and your winnings and the house's bank are shown after each spin.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "ROULETTE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Slalom",
+      "technology": "altair",
+      "category": "games",
+      "name": "Slalom",
+      "description": "A giant slalom ski race: you choose the number of gates (up to 25) and rate yourself as a skier, then at each gate you pick how much to speed up or slow down, trying to stay under the gate's top speed while keeping your time low enough to win a medal.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "SLALOM.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Stars",
+      "technology": "altair",
+      "category": "games",
+      "name": "Stars",
+      "description": "A number guessing game with stars as clues. The computer picks a whole number from 1 to 100 and you have seven guesses; after each one it prints from one to seven stars, and the more stars, the closer you are.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "STARS.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/TicTacToe2",
+      "technology": "altair",
+      "category": "games",
+      "name": "Tic Tac Toe 2",
+      "description": "Tic-tac-toe against the computer on a numbered board (squares 1 to 9). You choose X or O and enter the square for each move; the computer replies, the board is shown after every move, and the game reports a win, a loss or a draw.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "TICTAC2.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Trap",
+      "technology": "altair",
+      "category": "games",
+      "name": "Trap",
+      "description": "A number-guessing game with a twist: you try to trap the computer's secret number between two numbers of your choosing, and it says whether the number is inside the trap, larger than both or smaller. You have six guesses to find a number from 1 to 100.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "TRAP.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "altair/games/Word",
+      "technology": "altair",
+      "category": "games",
+      "name": "Word",
+      "description": "A word-guessing game. The computer picks one of twelve five-letter words, and after each guess it tells you how many letters match and which letters they are, and shows the letters that are in exactly the right place. Type ? to give up and see the answer.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "WORD.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-80/games/3DTicTacToe",
+      "technology": "basic-80",
+      "category": "games",
+      "name": "3-D Tic-Tac-Toe",
+      "description": "Qubic: tic-tac-toe played on a 4 x 4 x 4 cube against the computer. You enter each move as a three-digit level, row and column number, and the computer answers by blocking your lines, completing its own, or taking a favorable square, with an option to print the board at any time.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "QUBIC.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/3DPlot",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "3-D Plot",
+      "description": "Plots a three-dimensional surface, a smooth hill that fades out toward its edges, as rows of asterisks drawn on the text screen, with the parts hidden behind the hill left blank.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "3DPLOT.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/AceyDucey",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Acey Ducey",
+      "description": "Draws two cards from 2 through ace (jack, queen, king and ace count as 11 through 14), always with the lower card first, then asks how much you want to bet that a third card falls strictly between them. You start with 100 dollars; a bet of 0 skips the hand with a taunt, and the game ends when you lose your last dollar.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "ACEYDUCY.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Awari",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Awari",
+      "description": "A computer version of Awari, an African pit-and-stones game. You and the computer take turns sowing stones around a board of twelve pits and two home pits, capturing the stones opposite when your last stone lands in an empty pit on your side. The computer shows the board after every move and varies its opening from game to game.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "AWARI.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Battle",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Battle",
+      "description": "The computer hides six ships on a 6 by 6 grid, two each of three sizes, and shows a scrambled code of the fleet. You fire by entering column and row coordinates and try to sink them all while the program tracks your hits and misses.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "BATTLE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/BattleOfTheNumbers",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Battle of the Numbers",
+      "description": "A game of taking objects from a pile. You choose the size of the pile, the smallest and largest number of objects allowed per turn, whether taking the last object wins or loses, and who goes first. The computer then plays by a fixed arithmetic rule against you.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BATNUM.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Bombardment",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Bombardment",
+      "description": "A two-player game against the computer on a grid of 25 numbered outposts. You secretly place four platoons, the computer places its own four, and then you take turns firing at one outpost each until one side has lost all four.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BOMBARD.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/BombsAway",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Bombs Away",
+      "description": "A World War II bomber mission game: pick a side (Italy, the Allies, Japan or Germany), a target or aircraft and how many missions you have flown, and the computer decides whether you hit the target and survive the flak.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BOMBSAWY.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Bounce",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Bounce",
+      "description": "Plots the path of a bouncing ball. You give the time step, the starting velocity and how bouncy the ball is, and the program prints a chart of height against time with a zero for the ball at each strobe.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BOUNCE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Boxing",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Boxing",
+      "description": "A three-round Olympic boxing match. You name both boxers and choose your man's best punch and his vulnerability; each round you pick a punch (full swing, hook, uppercut or jab) while the computer's boxer throws at random, and the points decide each round and the match.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BOXING.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Bullfight",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Bullfight",
+      "description": "A bullfight in text: you draw a bull of some quality, watch the picadores and toreadores do their work, make cape moves on each pass, then try for the kill, and the crowd awards you ears or boos you based on how you did.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BULLFGHT.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Bullseye",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Bullseye",
+      "description": "Up to 20 players take turns throwing darts at a target with 10, 20, 30 and 40 point zones, choosing a fast, controlled or underarm throw each turn. The first to reach 200 points wins, and several players can win together if they pass 200 in the same round.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BULLSEYE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Bunny",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Bunny",
+      "description": "Prints a large picture of a bunny at the top of the screen, drawn with the letters B, U, N, N and Y repeated across its outline.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "BUNNY.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Buzzword",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Buzzword",
+      "description": "Prints three-word phrases of fancy education-style jargon that you can drop into reports and speeches. Type Y for another phrase or anything else to quit.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "BUZZWORD.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Change",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Change",
+      "description": "Asks for the cost of an item and the amount paid, then prints the change owed and how many ten dollar bills, five dollar bills, one dollar bills, half dollars, quarters, dimes, nickels and pennies make it up.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "CHANGE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Chemist",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Chemist",
+      "description": "A short quiz game about diluting a fictitious acid: given a random amount of acid, you must say how much water to add so the mix is 7 parts water to 3 parts acid. Miss by more than five percent and you are dissolved, and you have nine lives.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "CHEMIST.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Chomp",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Chomp",
+      "description": "A game of chomping a cookie for one or more human players. The cookie is a grid of up to 9 by 9 squares with a poisoned square in the upper left corner. Each turn a player names a square, and that square and everything below and to its right is eaten; whoever is forced to take the poison loses.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "CHOMP.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Combat",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Combat",
+      "description": "A war game against the computer: each side has 72000 soldiers, you split yours among army, navy and air force, then choose which branch to send into battle and how many men, and the program reports the results and decides who won.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "COMBAT.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Craps",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Craps",
+      "description": "Plays craps against the computer. You bet dollars and the computer throws the dice: a 7 or 11 wins, a 2, 3 or 12 loses, and anything else becomes your point, which must come up again before a 7. Your running total is tracked across rounds.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "CRAPS.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Cube",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Cube",
+      "description": "A game of crossing a 3 by 3 by 3 cube, with 27 locations, from corner 1,1,1 to corner 3,3,3 without stepping on one of five hidden mines. You type each move as three numbers, and you can bet money from a starting $500 on whether you make it.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "CUBE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/DepthCharge",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Depth Charge",
+      "description": "You captain a destroyer hunting a submarine hidden in a cube of water. You drop depth charges by giving three coordinates, and sonar tells you which direction and depth the shot missed by, until you find the sub or run out of charges.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "DEPTHCHG.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Dice",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Dice",
+      "description": "Rolls a pair of dice as many times as you ask and prints a table of how many times each total from 2 to 12 came up, so you can see the shape of the distribution.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "DICE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Digits",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Digits",
+      "description": "A guessing game in which you write 30 digits (0, 1 or 2) at random on paper and type them in ten at a time. The computer tries to predict each next digit from what you typed before, and you see whether it beats the one-in-three chance of luck.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "DIGITS.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/EvenWins",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Even Wins",
+      "description": "A two-person game with 27 marbles. You and the computer take turns removing one to four marbles, and whoever ends with an even number of marbles in total wins. The computer plays by a fixed strategy that depends on how many marbles are left and whether your total so far is odd or even.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "EVENWIN1.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/EvenWins2",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Even Wins 2",
+      "description": "A game of taking chips from a pile: you and the computer alternate taking one to four chips, and whoever ends up with an even number of chips wins. The computer starts knowing only the rules and learns from its losses, so it gets harder to beat after a number of games.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "EVENWIN2.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Football",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Football",
+      "description": "A text version of Dartmouth football: you name an opponent, call plays (runs, passes, punt, quick kick or place kick) each down, and the computer runs the other team, keeping down, field position, penalties and the score.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "FOOTBAL1.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Football2",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Football 2",
+      "description": "A two-person football game in which each team has a scrambled chart of 20 numbered plays. Both players choose an offensive and a defensive play number each down, and similar choices gain few yards. It supports punts, field goals, touchdowns, safeties and a score limit that ends the game.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "FOOTBAL2.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/FurTrader",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Fur Trader",
+      "description": "You lead a French fur trading expedition in 1776 with 190 pelts (mink, beaver, ermine and fox) and $600. You choose which of three forts to sell at, facing different prices, supply costs and dangers, then decide whether to trade again the next year.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "FURTRADR.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Golf",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Golf",
+      "description": "An eighteen-hole round of golf with commentary. You give your handicap and your worst problem (hook, slice, distance, traps or putting), then pick a club for each shot, gauge a percentage of a full swing near the green, and putt, while the program reports fairway, rough, trees, water, traps and out of bounds.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "GOLF.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Gomoko",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Gomoko",
+      "description": "A five-in-a-row game on an N by N board, N from 7 to 19. You play 1's by typing row and column, the computer plays 2's, and the board is printed after each computer move. The program does not announce a winner, so you check the board yourself; type -1,-1 to quit.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "GOMOKO.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Guess",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Guess",
+      "description": "The computer picks a secret number between 1 and a limit you choose, you keep guessing and it says too low or too high, then it tells you how your number of tries compares with the best possible.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "GUESS.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Gunner",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Gunner",
+      "description": "You are an artillery officer giving the elevation, in degrees, for a gun to hit a target at a distance chosen by the computer. A shot within 100 yards destroys the target, and you have five targets to clear, with at most five shots at each.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "GUNNER.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Hammurabi",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Hammurabi",
+      "description": "You rule ancient Sumeria for ten years, deciding each year how many acres of land to buy or sell, how much grain to feed the people, and how many acres to plant. Famine, rats and plague threaten you, and at the end you are rated on how many people starved and how much land each person has.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "HAMURABI.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Hello",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Hello",
+      "description": "A conversation with a make-believe computer psychologist. It asks your name, asks if you are enjoying yourself, and offers advice on sex, health, money or job problems, then charges you five dollars for the advice and asks if you left the money.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "HELLO.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/HiIQ",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Hi I-Q",
+      "description": "The classic peg solitaire puzzle on a cross-shaped board of 33 holes. You jump one peg over a neighbor into an empty hole, removing the neighbor, and try to finish with one peg. The program checks your move, redraws the board and detects when no moves remain.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "HIQ.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/HiLo",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Hi-Lo",
+      "description": "A number guessing game. The computer picks a secret jackpot between 1 and 100 dollars, you have six guesses with too high or too low hints, and a win adds the jackpot to your winnings and lets you play again.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "HILO.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/HorseRace",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Horse Race",
+      "description": "A betting game for up to ten players. A table shows eight horses with their odds, each player names a horse and a wager, and the race is then printed down the page as the horses advance in random bursts. Winners are paid the odds times their bet.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "HORSRACE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Hurkle",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Hurkle",
+      "description": "A hidden creature, the hurkle, sits on a 10 by 10 grid; you have five tries to guess its position as a pair of numbers, and after each wrong guess the computer tells you which compass directions to look in.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "HURKLE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Kinema",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Kinema",
+      "description": "A physics drill about a ball thrown straight up. The program gives a random starting speed and asks how high it goes, how long until it returns, and its speed after a given time. Answers within 15 percent count as correct, and your score out of 3 is shown.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "KINEMA.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/LifeForTwo",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Life for Two",
+      "description": "A two-player version of Conway's Life on a 5 by 5 board: each player places three starting pieces, then the players take turns adding one piece while the colonies grow and die by the Life rules, until one side is wiped out or both are.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "LIFE2.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/LiteratureQuiz",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Literature Quiz",
+      "description": "A four-question multiple-choice quiz on children's literature, covering Pinocchio, Bugs Bunny, The Wizard of Oz and Snow White. You type 1 to 4 for each answer, the program tells you whether you were right, and a final comment depends on your score.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "LITQUIZ.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/LunarLanding",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Lunar Landing",
+      "description": "A text-based lunar module landing simulation. Each turn you enter a time interval, a percent of engine thrust and an attitude angle, and the program shows height, distance from the landing site, speeds and fuel, until you land softly, crash, run out of fuel or are lost in space.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "LEM.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/LunarLanding2",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Lunar Landing 2",
+      "description": "A text simulation of landing an Apollo capsule. Every 10 seconds you set the retro rocket burn rate from 0 to 200 pounds of fuel per second, watching altitude, speed and fuel, and try to touch down gently before the fuel runs out.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "LUNAR.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/LunarLanding3",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Lunar Landing 3",
+      "description": "You pilot a lunar module down from 1000 feet at 50 feet per second with 150 units of fuel; each second you enter how much fuel to burn, and the program reports height, speed and fuel and plots your height until you touch down, softly or not.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "ROCKET.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/MathDice",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Math Dice",
+      "description": "A math drill that shows two dice as pictures made of characters, one after the other, and asks you for the total. You get two tries before the program tells you the answer, and then the dice roll again until you press Control-C.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "MATHDICE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Mugwump",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Mugwump",
+      "description": "Four mugwumps are hidden on a 10 by 10 grid and you have ten tries to find them. Each guess is a pair of coordinates, and the program tells you how far that guess is from every mugwump still hidden.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "MUGWUMP.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Nicomachus",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Nicomachus",
+      "description": "You think of a number from 1 to 100 and give the remainders when it is divided by 3, 5 and 7; the computer works out your number and asks whether it is right.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "NICOMA.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Nim",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Nim",
+      "description": "The classic game of Nim, played with several piles of objects. You choose whether the winner takes or avoids the last object, set the number and size of piles, and take turns with the computer, which plays by the binary strategy when it can.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "NIM.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Number",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Number",
+      "description": "A guessing game of chance. You start with 100 points and guess a number from 1 to 5. The computer draws five random numbers, and which one you match decides whether you gain, lose, double or halve your points. You win when you pass 500.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "NUMBER.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/OneCheck",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "One Check",
+      "description": "A solitaire checker puzzle. Forty-eight checkers fill the board except for an empty square block in the middle, and you remove them by diagonal jumps, naming the square to jump from and to. The board is reprinted after each move, and the game ends when you enter 0, reporting your jumps and the pieces left.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "ONECHECK.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Orbit",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Orbit",
+      "description": "You are defending a planet from a cloaked Romulan ship in a circular orbit at an unknown height and speed. Each hour you fire a photon bomb at an angle and distance you pick, and you are told how far it exploded from the ship. You have seven hours to land a bomb within 5,000 miles.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "ORBIT.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Pizza",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Pizza",
+      "description": "A pizza delivery game: the program prints a map of a small town with sixteen houses lettered A to P, then five times a customer calls and you must tell the driver the grid coordinates of that house.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "PIZZA.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Queen",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Queen",
+      "description": "A chessboard game with a single queen that can move only left, down, or diagonally down and to the left. You and the computer alternate moves, and whoever moves the queen into the lower left corner wins. You start by placing the queen anywhere on the top row or right-hand column.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "QUEEN.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Reverse",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Reverse",
+      "description": "A puzzle in which the computer shuffles the numbers 1 to 9 into random order and you try to sort them into ascending order. Each move you say how many numbers, counting from the left, to reverse, and the program reports how many moves you took.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "REVERSE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/RockScissorsPaper",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Rock, Scissors, Paper",
+      "description": "The classic hand game: you say how many games to play (up to 10), choose 3 for rock, 2 for scissors or 1 for paper each round, and the computer picks at random and tells you who won, with a final score.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "ROCKSP.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/RussianRoulette",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Russian Roulette",
+      "description": "A very short game of chance. You take turns spinning a revolver cylinder and pulling the trigger. Each pull has a one in six chance of a bang. If you get past ten pulls, you win, and you can also give up and be called a chicken.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "RUSROU.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Salvo",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Salvo",
+      "description": "Battleship played with salvos. You place your ships (a battleship, a cruiser and two destroyers) on a 10 by 10 grid by typing their coordinates while the computer hides its own fleet at random; each side fires several shots per turn, and the number of shots depends on the ships still afloat.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "SALVO.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/SineWave",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Sine Wave",
+      "description": "Prints the words CREATIVE and COMPUTING on alternating lines, each indented by a sine function, so the words trace a wave down the page.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "SINEWAVE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Slots",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Slots",
+      "description": "A slot machine simulator. You bet from 1 to 100 dollars and pull the arm, three reels stop on bar, bell, orange, lemon, plum or cherry, and pairs, triples and bars pay out. Your total winnings or losses are kept as you play.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "SLOTS.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Splat",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Splat",
+      "description": "A parachute jump simulation. You set (or let the computer choose) your terminal velocity and the planet's gravity, then say how many seconds to free fall before opening the chute. Wait too long and you go splat; open it low and the program ranks your jump against earlier jumps in the same session.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "SPLAT.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/StockMarket",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Stock Market",
+      "description": "A stock market simulation with five fictional companies (IBM, RCA, LBJ, ABC and CBS). You start with 10,000 dollars and each day type a number of shares to buy (positive) or sell (negative) for each stock. A 1 percent brokerage fee is charged, prices then change at random, and your total assets are reported.",
+      "level": 301,
+      "levelName": "Advanced",
+      "project": "STOCK.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Synonym",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Synonym",
+      "description": "A vocabulary drill: the computer shows a word and you type a synonym for it; typing HELP gives you one, and a correct answer earns a random word of praise, until all ten word groups have been used.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "SYNONYM.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Target",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Target",
+      "description": "You are the weapons officer on the Starship Enterprise, shooting at a target in three-dimensional space. The program gives angles and an estimated distance, you fire by entering an X angle, a Z angle and a distance, and it tells you how far and in which direction you missed until you score a hit.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "TARGET.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/TicTacToe",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Tic Tac Toe",
+      "description": "The computer plays tic tac toe, and always goes first. The board is numbered in a spiral, and you type the number of the square you want. The computer follows a fixed plan and announces either that it wins or that the game is a draw.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "TICTAC1.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Tower",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Tower",
+      "description": "The Towers of Hanoi puzzle for 1 to 7 disks. You move disks one at a time between three needles, never putting a larger disk on a smaller one, and the program draws the three towers with asterisks after each move and reports your move count.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "TOWERS.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Train",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Train",
+      "description": "Generates a word problem about a car and a train traveling the same trip at different speeds, asks how long the trip takes by car, and tells you how far off your answer was.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "TRAIN.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/War",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "War",
+      "description": "The card game of War. You and the computer each turn up one card from a shuffled deck of 52, and the higher card wins a point. Cards are shown as suit and rank, such as S-7 for the seven of spades, and you can stop at any time or play through the whole deck.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "WAR.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/games/Weekday",
+      "technology": "basic-plus",
+      "category": "games",
+      "name": "Weekday",
+      "description": "You give today's date and a date of interest, such as a birthday. The program tells you the day of the week for that date (it declines dates before 1582), warns of Friday the thirteenth, gives an age in years, months and days, and estimates how long you have spent sleeping, eating and working or playing.",
+      "level": 201,
+      "levelName": "Intermediate",
+      "project": "WEEKDAY.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "basic-plus/learning/TimesTable",
+      "technology": "basic-plus",
+      "category": "learning",
+      "name": "Times Table",
+      "description": "A multiplication table, written the way almost any line-numbered BASIC would accept it: line numbers, PRINT, INPUT, FOR and IF only.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "TABLE.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
       "id": "console/audio/ContinuousTone",
       "technology": "console",
       "category": "audio",
@@ -480,1506 +2100,6 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "TGA.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/23Matches",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "23 Matches",
-      "description": "You and the computer take turns removing one, two or three matches from a pile of 23, and whoever is forced to take the last match loses. A coin flip decides who starts, and the computer plays a perfect strategy when it can.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "23MATCH.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/3DPlot",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "3-D Plot",
-      "description": "Plots a three-dimensional surface, a smooth hill that fades out toward its edges, as rows of asterisks drawn on the text screen, with the parts hidden behind the hill left blank.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "3DPLOT.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/3DTicTacToe",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "3-D Tic-Tac-Toe",
-      "description": "Qubic: tic-tac-toe played on a 4 x 4 x 4 cube against the computer. You enter each move as a three-digit level, row and column number, and the computer answers by blocking your lines, completing its own, or taking a favorable square, with an option to print the board at any time.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "QUBIC.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/AceyDucey",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Acey Ducey",
-      "description": "Draws two cards from 2 through ace (jack, queen, king and ace count as 11 through 14), always with the lower card first, then asks how much you want to bet that a third card falls strictly between them. You start with 100 dollars; a bet of 0 skips the hand with a taunt, and the game ends when you lose your last dollar.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "ACEYDUCY.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Amazing",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Amazing",
-      "description": "Asks for the width and length of a maze, then draws a random maze of that size in text, with one opening in the top row and one in the bottom row.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "AMAZING.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Animal",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Animal",
-      "description": "Think of an animal and the computer tries to guess it by asking yes/no questions. When it is wrong it asks you for a new question that tells your animal apart from its guess, and it remembers the answer for the rest of the run. Type LIST to see the animals it knows.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "ANIMAL.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Awari",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Awari",
-      "description": "A computer version of Awari, an African pit-and-stones game. You and the computer take turns sowing stones around a board of twelve pits and two home pits, capturing the stones opposite when your last stone lands in an empty pit on your side. The computer shows the board after every move and varies its opening from game to game.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "AWARI.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Bagels",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Bagels",
-      "description": "The computer picks a secret three-digit number with no repeated digits, and you try to guess it in up to 20 tries. After each guess it gives clues: PICO for a right digit in the wrong place, FERMI for a right digit in the right place, and BAGELS if no digit is right.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "BAGELS.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Banner",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Banner",
-      "description": "Prints a message in giant block letters made of a character you choose, scaled to the width and height you ask for, and optionally centered on the page. Each letter is built from a seven-row bitmap stored in DATA statements.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "BANNER.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Basketball",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Basketball",
-      "description": "A text game of Dartmouth College basketball: you call the shots (long or short jump shot, lay up, set shot) and the defense, and the computer plays your chosen opponent through two halves with a score kept for each side.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "BASKETBL.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Battle",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Battle",
-      "description": "The computer hides six ships on a 6 by 6 grid, two each of three sizes, and shows a scrambled code of the fleet. You fire by entering column and row coordinates and try to sink them all while the program tracks your hits and misses.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "BATTLE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/BattleOfTheNumbers",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Battle of the Numbers",
-      "description": "A game of taking objects from a pile. You choose the size of the pile, the smallest and largest number of objects allowed per turn, whether taking the last object wins or loses, and who goes first. The computer then plays by a fixed arithmetic rule against you.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "BATNUM.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Blackjack",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Blackjack",
-      "description": "The card game 21 for one to seven players against a dealer. You place bets, then stand, hit, double down or split pairs; the program also handles insurance, dealer blackjack, a reshuffling deck and a running total of winnings for each player and the dealer.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "BLACKJCK.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Bombardment",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Bombardment",
-      "description": "A two-player game against the computer on a grid of 25 numbered outposts. You secretly place four platoons, the computer places its own four, and then you take turns firing at one outpost each until one side has lost all four.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "BOMBARD.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/BombsAway",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Bombs Away",
-      "description": "A World War II bomber mission game: pick a side (Italy, the Allies, Japan or Germany), a target or aircraft and how many missions you have flown, and the computer decides whether you hit the target and survive the flak.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "BOMBSAWY.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Bounce",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Bounce",
-      "description": "Plots the path of a bouncing ball. You give the time step, the starting velocity and how bouncy the ball is, and the program prints a chart of height against time with a zero for the ball at each strobe.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "BOUNCE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Bowling",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Bowling",
-      "description": "A game of ten-pin bowling for one to four players. You type ROLL to send each ball, the program draws the ten pins (O for down, + for standing), calls out gutter balls, strikes and spares, and prints a table of the balls rolled at the end.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "BOWLING.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Boxing",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Boxing",
-      "description": "A three-round Olympic boxing match. You name both boxers and choose your man's best punch and his vulnerability; each round you pick a punch (full swing, hook, uppercut or jab) while the computer's boxer throws at random, and the points decide each round and the match.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "BOXING.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Bug",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Bug",
-      "description": "You and the computer take turns rolling a die to build an insect piece by piece: body, neck, head, two feelers, a tail and six legs. A part can only be added when the part it hangs from exists, and the first to finish a bug wins. After any change you can ask to see both bugs drawn in text.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "BUG.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Bullfight",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Bullfight",
-      "description": "A bullfight in text: you draw a bull of some quality, watch the picadores and toreadores do their work, make cape moves on each pass, then try for the kill, and the crowd awards you ears or boos you based on how you did.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "BULLFGHT.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Bullseye",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Bullseye",
-      "description": "Up to 20 players take turns throwing darts at a target with 10, 20, 30 and 40 point zones, choosing a fast, controlled or underarm throw each turn. The first to reach 200 points wins, and several players can win together if they pass 200 in the same round.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "BULLSEYE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Bunny",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Bunny",
-      "description": "Prints a large picture of a bunny at the top of the screen, drawn with the letters B, U, N, N and Y repeated across its outline.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "BUNNY.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Buzzword",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Buzzword",
-      "description": "Prints three-word phrases of fancy education-style jargon that you can drop into reports and speeches. Type Y for another phrase or anything else to quit.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "BUZZWORD.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Calendar",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Calendar",
-      "description": "Prints a full-year calendar for 1979, one month at a time, with each month's header showing how many days of the year have passed and how many remain. The weekday columns run Sunday through Saturday.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "CALENDAR.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Change",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Change",
-      "description": "Asks for the cost of an item and the amount paid, then prints the change owed and how many ten dollar bills, five dollar bills, one dollar bills, half dollars, quarters, dimes, nickels and pennies make it up.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "CHANGE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Checkers",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Checkers",
-      "description": "Plays checkers against the computer, which is X and moves first, with you as O. You enter moves as board coordinates, including multiple jumps, and the computer scores every legal move and picks the best one.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "CHECKERS.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Chemist",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Chemist",
-      "description": "A short quiz game about diluting a fictitious acid: given a random amount of acid, you must say how much water to add so the mix is 7 parts water to 3 parts acid. Miss by more than five percent and you are dissolved, and you have nine lives.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "CHEMIST.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Chief",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Chief",
-      "description": "A number trick. Chief Numbers Freek has you think of a number, do a string of arithmetic on it, and tell him the result; he then names your original number. If you doubt him he shows the arithmetic, and if you still do not believe him he draws a lightning bolt.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "CHIEF.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Chomp",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Chomp",
-      "description": "A game of chomping a cookie for one or more human players. The cookie is a grid of up to 9 by 9 squares with a poisoned square in the upper left corner. Each turn a player names a square, and that square and everything below and to its right is eaten; whoever is forced to take the poison loses.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "CHOMP.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Combat",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Combat",
-      "description": "A war game against the computer: each side has 72000 soldiers, you split yours among army, navy and air force, then choose which branch to send into battle and how many men, and the program reports the results and decides who won.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "COMBAT.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Craps",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Craps",
-      "description": "Plays craps against the computer. You bet dollars and the computer throws the dice: a 7 or 11 wins, a 2, 3 or 12 loses, and anything else becomes your point, which must come up again before a 7. Your running total is tracked across rounds.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "CRAPS.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Cube",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Cube",
-      "description": "A game of crossing a 3 by 3 by 3 cube, with 27 locations, from corner 1,1,1 to corner 3,3,3 without stepping on one of five hidden mines. You type each move as three numbers, and you can bet money from a starting $500 on whether you make it.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "CUBE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/DepthCharge",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Depth Charge",
-      "description": "You captain a destroyer hunting a submarine hidden in a cube of water. You drop depth charges by giving three coordinates, and sonar tells you which direction and depth the shot missed by, until you find the sub or run out of charges.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "DEPTHCHG.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Diamond",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Diamond",
-      "description": "Asks for an odd number between 5 and 21 and fills the page with a grid of small diamonds of that width, each drawn with rows that grow and then shrink. Each row is printed as the letters CC followed by exclamation marks.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "DIAMOND.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Dice",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Dice",
-      "description": "Rolls a pair of dice as many times as you ask and prints a table of how many times each total from 2 to 12 came up, so you can see the shape of the distribution.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "DICE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Digits",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Digits",
-      "description": "A guessing game in which you write 30 digits (0, 1 or 2) at random on paper and type them in ten at a time. The computer tries to predict each next digit from what you typed before, and you see whether it beats the one-in-three chance of luck.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "DIGITS.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/EvenWins",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Even Wins",
-      "description": "A two-person game with 27 marbles. You and the computer take turns removing one to four marbles, and whoever ends with an even number of marbles in total wins. The computer plays by a fixed strategy that depends on how many marbles are left and whether your total so far is odd or even.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "EVENWIN1.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/EvenWins2",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Even Wins 2",
-      "description": "A game of taking chips from a pile: you and the computer alternate taking one to four chips, and whoever ends up with an even number of chips wins. The computer starts knowing only the rules and learns from its losses, so it gets harder to beat after a number of games.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "EVENWIN2.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/FlipFlop",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Flip Flop",
-      "description": "A puzzle where you must turn a row of ten X's into ten O's by typing a position from 1 to 10. Some positions flip only the chosen square, while others also flip a second, seemingly unpredictable square, so you have to work out the hidden rule. You can type 0 to reset the row or 11 to start a new puzzle.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "FLIPFLOP.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Football",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Football",
-      "description": "A text version of Dartmouth football: you name an opponent, call plays (runs, passes, punt, quick kick or place kick) each down, and the computer runs the other team, keeping down, field position, penalties and the score.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "FOOTBAL1.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Football2",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Football 2",
-      "description": "A two-person football game in which each team has a scrambled chart of 20 numbered plays. Both players choose an offensive and a defensive play number each down, and similar choices gain few yards. It supports punts, field goals, touchdowns, safeties and a score limit that ends the game.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "FOOTBAL2.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/FurTrader",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Fur Trader",
-      "description": "You lead a French fur trading expedition in 1776 with 190 pelts (mink, beaver, ermine and fox) and $600. You choose which of three forts to sell at, facing different prices, supply costs and dangers, then decide whether to trade again the next year.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "FURTRADR.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Golf",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Golf",
-      "description": "An eighteen-hole round of golf with commentary. You give your handicap and your worst problem (hook, slice, distance, traps or putting), then pick a club for each shot, gauge a percentage of a full swing near the green, and putt, while the program reports fairway, rough, trees, water, traps and out of bounds.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "GOLF.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Gomoko",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Gomoko",
-      "description": "A five-in-a-row game on an N by N board, N from 7 to 19. You play 1's by typing row and column, the computer plays 2's, and the board is printed after each computer move. The program does not announce a winner, so you check the board yourself; type -1,-1 to quit.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "GOMOKO.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Guess",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Guess",
-      "description": "The computer picks a secret number between 1 and a limit you choose, you keep guessing and it says too low or too high, then it tells you how your number of tries compares with the best possible.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "GUESS.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Gunner",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Gunner",
-      "description": "You are an artillery officer giving the elevation, in degrees, for a gun to hit a target at a distance chosen by the computer. A shot within 100 yards destroys the target, and you have five targets to clear, with at most five shots at each.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "GUNNER.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Hammurabi",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Hammurabi",
-      "description": "You rule ancient Sumeria for ten years, deciding each year how many acres of land to buy or sell, how much grain to feed the people, and how many acres to plant. Famine, rats and plague threaten you, and at the end you are rated on how many people starved and how much land each person has.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "HAMURABI.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Hangman",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Hangman",
-      "description": "The classic word-guessing game. The computer picks a word from a built-in list, you guess letters one at a time, and each wrong guess adds a part to a gallows figure drawn on the screen. You lose after ten misses.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "HANGMAN.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Hello",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Hello",
-      "description": "A conversation with a make-believe computer psychologist. It asks your name, asks if you are enjoying yourself, and offers advice on sex, health, money or job problems, then charges you five dollars for the advice and asks if you left the money.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "HELLO.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Hexapawn",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Hexapawn",
-      "description": "A game of three pawns a side on a 3 by 3 board: you move first, and the computer starts out knowing only the rules and moving at random, but learns from each game it loses so it gets harder to beat.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "HEXAPAWN.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/HiIQ",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Hi I-Q",
-      "description": "The classic peg solitaire puzzle on a cross-shaped board of 33 holes. You jump one peg over a neighbor into an empty hole, removing the neighbor, and try to finish with one peg. The program checks your move, redraws the board and detects when no moves remain.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "HIQ.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/HiLo",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Hi-Lo",
-      "description": "A number guessing game. The computer picks a secret jackpot between 1 and 100 dollars, you have six guesses with too high or too low hints, and a win adds the jackpot to your winnings and lets you play again.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "HILO.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Hockey",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Hockey",
-      "description": "A simulated game of ice hockey between two teams that you name. You enter the players, the length of the game and then, for each possession, how many passes to make, what kind of shot to take and where to aim; the program narrates the play, the saves and the goals and prints a scoring summary.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "HOCKEY.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/HorseRace",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Horse Race",
-      "description": "A betting game for up to ten players. A table shows eight horses with their odds, each player names a horse and a wager, and the race is then printed down the page as the horses advance in random bursts. Winners are paid the odds times their bet.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "HORSRACE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Hurkle",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Hurkle",
-      "description": "A hidden creature, the hurkle, sits on a 10 by 10 grid; you have five tries to guess its position as a pair of numbers, and after each wrong guess the computer tells you which compass directions to look in.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "HURKLE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Kinema",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Kinema",
-      "description": "A physics drill about a ball thrown straight up. The program gives a random starting speed and asks how high it goes, how long until it returns, and its speed after a given time. Answers within 15 percent count as correct, and your score out of 3 is shown.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "KINEMA.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/King",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "King",
-      "description": "You are premier of Setats Detinu, a small island, for an eight-year term. Each year you decide how many square miles to sell to foreign industry, how many rallods to give to the people, how much land to plant and how much to spend on pollution control. You can be thrown out of office by famine, by hoarding money while people starve, or by letting foreign workers outnumber your own citizens.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "KING.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Letter",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Letter",
-      "description": "The computer thinks of a letter from A to Z and you guess it. After each guess you are told to try a higher or lower letter, and when you win the game tells you whether it took more than five guesses.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "LETTER.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Life",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Life",
-      "description": "Conway's Game of Life. You type in a starting pattern as lines of text, ending with DONE, and the program shows each generation on the screen with its generation number and population, advancing every time you press Return.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "LIFE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/LifeForTwo",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Life for Two",
-      "description": "A two-player version of Conway's Life on a 5 by 5 board: each player places three starting pieces, then the players take turns adding one piece while the colonies grow and die by the Life rules, until one side is wiped out or both are.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "LIFE2.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/LiteratureQuiz",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Literature Quiz",
-      "description": "A four-question multiple-choice quiz on children's literature, covering Pinocchio, Bugs Bunny, The Wizard of Oz and Snow White. You type 1 to 4 for each answer, the program tells you whether you were right, and a final comment depends on your score.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "LITQUIZ.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Love",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Love",
-      "description": "Prints a large picture of the word LOVE in the style of artist Robert Indiana, built out of a message you type, up to 60 characters. The message repeats to fill the whole picture.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "LOVE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/LunarLanding",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Lunar Landing",
-      "description": "A text-based lunar module landing simulation. Each turn you enter a time interval, a percent of engine thrust and an attitude angle, and the program shows height, distance from the landing site, speeds and fuel, until you land softly, crash, run out of fuel or are lost in space.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "LEM.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/LunarLanding2",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Lunar Landing 2",
-      "description": "A text simulation of landing an Apollo capsule. Every 10 seconds you set the retro rocket burn rate from 0 to 200 pounds of fuel per second, watching altitude, speed and fuel, and try to touch down gently before the fuel runs out.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "LUNAR.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/LunarLanding3",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Lunar Landing 3",
-      "description": "You pilot a lunar module down from 1000 feet at 50 feet per second with 150 units of fuel; each second you enter how much fuel to burn, and the program reports height, speed and fuel and plots your height until you touch down, softly or not.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "ROCKET.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/MasterMind",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Master Mind",
-      "description": "The code-breaking game Mastermind with a twist: you choose the number of colors (up to 8), positions and rounds, then try to guess the computer's hidden code using black and white peg feedback, and afterward the computer tries to guess a code you think of. Scores for both sides are kept.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "MASTRMND.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/MathDice",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Math Dice",
-      "description": "A math drill that shows two dice as pictures made of characters, one after the other, and asks you for the total. You get two tries before the program tells you the answer, and then the dice roll again until you press Control-C.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "MATHDICE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Mugwump",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Mugwump",
-      "description": "Four mugwumps are hidden on a 10 by 10 grid and you have ten tries to find them. Each guess is a pair of coordinates, and the program tells you how far that guess is from every mugwump still hidden.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "MUGWUMP.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Name",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Name",
-      "description": "Asks for your name, prints it backward, then prints the letters sorted into alphabetical order, and finishes with a pleasant sign-off. It teaches nothing about courtesy but a good deal about handling strings letter by letter.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "NAME.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Nicomachus",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Nicomachus",
-      "description": "You think of a number from 1 to 100 and give the remainders when it is divided by 3, 5 and 7; the computer works out your number and asks whether it is right.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "NICOMA.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Nim",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Nim",
-      "description": "The classic game of Nim, played with several piles of objects. You choose whether the winner takes or avoids the last object, set the number and size of piles, and take turns with the computer, which plays by the binary strategy when it can.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "NIM.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Number",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Number",
-      "description": "A guessing game of chance. You start with 100 points and guess a number from 1 to 5. The computer draws five random numbers, and which one you match decides whether you gain, lose, double or halve your points. You win when you pass 500.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "NUMBER.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/OneCheck",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "One Check",
-      "description": "A solitaire checker puzzle. Forty-eight checkers fill the board except for an empty square block in the middle, and you remove them by diagonal jumps, naming the square to jump from and to. The board is reprinted after each move, and the game ends when you enter 0, reporting your jumps and the pieces left.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "ONECHECK.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Orbit",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Orbit",
-      "description": "You are defending a planet from a cloaked Romulan ship in a circular orbit at an unknown height and speed. Each hour you fire a photon bomb at an angle and distance you pick, and you are told how far it exploded from the ship. You have seven hours to land a bomb within 5,000 miles.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "ORBIT.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Pizza",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Pizza",
-      "description": "A pizza delivery game: the program prints a map of a small town with sixteen houses lettered A to P, then five times a customer calls and you must tell the driver the grid coordinates of that house.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "PIZZA.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Poetry",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Poetry",
-      "description": "Writes random poetry in the style of Poe's The Raven, putting together stock phrases such as 'midnight dreary' and 'quoth the raven' with random commas, line breaks and indented lines. It pauses between verses until you press Return.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "POETRY.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Poker",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Poker",
-      "description": "A game of five-card draw poker against the computer, with $200 each. You see your hand, bet, choose up to three cards to replace, and the computer bets and draws too. If you run out of money you can sell your watch or diamond tie tack to the computer.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "POKER.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Queen",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Queen",
-      "description": "A chessboard game with a single queen that can move only left, down, or diagonally down and to the left. You and the computer alternate moves, and whoever moves the queen into the lower left corner wins. You start by placing the queen anywhere on the top row or right-hand column.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "QUEEN.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Reverse",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Reverse",
-      "description": "A puzzle in which the computer shuffles the numbers 1 to 9 into random order and you try to sort them into ascending order. Each move you say how many numbers, counting from the left, to reverse, and the program reports how many moves you took.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "REVERSE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/RockScissorsPaper",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Rock, Scissors, Paper",
-      "description": "The classic hand game: you say how many games to play (up to 10), choose 3 for rock, 2 for scissors or 1 for paper each round, and the computer picks at random and tells you who won, with a final score.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "ROCKSP.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Roulette",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Roulette",
-      "description": "A roulette table with 38 pockets (1 to 36, 0 and 00) and 50 bet types, including straight numbers, dozens, columns, odd, even, red and black. You place several bets per spin against the house, and your winnings and the house's bank are shown after each spin.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "ROULETTE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/RussianRoulette",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Russian Roulette",
-      "description": "A very short game of chance. You take turns spinning a revolver cylinder and pulling the trigger. Each pull has a one in six chance of a bang. If you get past ten pulls, you win, and you can also give up and be called a chicken.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "RUSROU.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Salvo",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Salvo",
-      "description": "Battleship played with salvos. You place your ships (a battleship, a cruiser and two destroyers) on a 10 by 10 grid by typing their coordinates while the computer hides its own fleet at random; each side fires several shots per turn, and the number of shots depends on the ships still afloat.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "SALVO.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/SineWave",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Sine Wave",
-      "description": "Prints the words CREATIVE and COMPUTING on alternating lines, each indented by a sine function, so the words trace a wave down the page.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "SINEWAVE.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Slalom",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Slalom",
-      "description": "A giant slalom ski race: you choose the number of gates (up to 25) and rate yourself as a skier, then at each gate you pick how much to speed up or slow down, trying to stay under the gate's top speed while keeping your time low enough to win a medal.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "SLALOM.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Slots",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Slots",
-      "description": "A slot machine simulator. You bet from 1 to 100 dollars and pull the arm, three reels stop on bar, bell, orange, lemon, plum or cherry, and pairs, triples and bars pay out. Your total winnings or losses are kept as you play.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "SLOTS.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Splat",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Splat",
-      "description": "A parachute jump simulation. You set (or let the computer choose) your terminal velocity and the planet's gravity, then say how many seconds to free fall before opening the chute. Wait too long and you go splat; open it low and the program ranks your jump against earlier jumps in the same session.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "SPLAT.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Stars",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Stars",
-      "description": "A number guessing game with stars as clues. The computer picks a whole number from 1 to 100 and you have seven guesses; after each one it prints from one to seven stars, and the more stars, the closer you are.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "STARS.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/StockMarket",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Stock Market",
-      "description": "A stock market simulation with five fictional companies (IBM, RCA, LBJ, ABC and CBS). You start with 10,000 dollars and each day type a number of shares to buy (positive) or sell (negative) for each stock. A 1 percent brokerage fee is charged, prices then change at random, and your total assets are reported.",
-      "level": 301,
-      "levelName": "Advanced",
-      "project": "STOCK.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Synonym",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Synonym",
-      "description": "A vocabulary drill: the computer shows a word and you type a synonym for it; typing HELP gives you one, and a correct answer earns a random word of praise, until all ten word groups have been used.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "SYNONYM.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Target",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Target",
-      "description": "You are the weapons officer on the Starship Enterprise, shooting at a target in three-dimensional space. The program gives angles and an estimated distance, you fire by entering an X angle, a Z angle and a distance, and it tells you how far and in which direction you missed until you score a hit.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "TARGET.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/TicTacToe",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Tic Tac Toe",
-      "description": "The computer plays tic tac toe, and always goes first. The board is numbered in a spiral, and you type the number of the square you want. The computer follows a fixed plan and announces either that it wins or that the game is a draw.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "TICTAC1.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/TicTacToe2",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Tic Tac Toe 2",
-      "description": "Tic-tac-toe against the computer on a numbered board (squares 1 to 9). You choose X or O and enter the square for each move; the computer replies, the board is shown after every move, and the game reports a win, a loss or a draw.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "TICTAC2.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Tower",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Tower",
-      "description": "The Towers of Hanoi puzzle for 1 to 7 disks. You move disks one at a time between three needles, never putting a larger disk on a smaller one, and the program draws the three towers with asterisks after each move and reports your move count.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "TOWERS.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Train",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Train",
-      "description": "Generates a word problem about a car and a train traveling the same trip at different speeds, asks how long the trip takes by car, and tells you how far off your answer was.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "TRAIN.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Trap",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Trap",
-      "description": "A number-guessing game with a twist: you try to trap the computer's secret number between two numbers of your choosing, and it says whether the number is inside the trap, larger than both or smaller. You have six guesses to find a number from 1 to 100.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "TRAP.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/War",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "War",
-      "description": "The card game of War. You and the computer each turn up one card from a shuffled deck of 52, and the higher card wins a point. Cards are shown as suit and rank, such as S-7 for the seven of spades, and you can stop at any time or play through the whole deck.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "WAR.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Weekday",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Weekday",
-      "description": "You give today's date and a date of interest, such as a birthday. The program tells you the day of the week for that date (it declines dates before 1582), warns of Friday the thirteenth, gives an age in years, months and days, and estimates how long you have spent sleeping, eating and working or playing.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "WEEKDAY.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/games/Word",
-      "technology": "mbasic",
-      "category": "games",
-      "name": "Word",
-      "description": "A word-guessing game. The computer picks one of twelve five-letter words, and after each guess it tells you how many letters match and which letters they are, and shows the letters that are in exactly the right place. Type ? to give up and see the answer.",
-      "level": 201,
-      "levelName": "Intermediate",
-      "project": "WORD.BAS",
-      "platforms": [
-        "windows",
-        "linux"
-      ],
-      "needs": []
-    },
-    {
-      "id": "mbasic/learning/TimesTable",
-      "technology": "mbasic",
-      "category": "learning",
-      "name": "Times Table",
-      "description": "A multiplication table, written the way almost any line-numbered BASIC would accept it: line numbers, PRINT, INPUT, FOR and IF only.",
-      "level": 101,
-      "levelName": "Beginner",
-      "project": "TABLE.BAS",
       "platforms": [
         "windows",
         "linux"

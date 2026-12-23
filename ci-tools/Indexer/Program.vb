@@ -35,7 +35,7 @@ Module Program
   Private ReadOnly PlatformNames As New Dictionary(Of String, String) From {
     {"windows", "Windows"}, {"linux", "Linux"}, {"macos", "macOS"}, {"webassembly", "WebAssembly"}, {"android", "Android"}}
   ' Technology folders whose samples are .bas programs instead of .vbproj projects
-  Private ReadOnly BasicTechnologies As New HashSet(Of String)(StringComparer.Ordinal) From {"qbasic", "qbasicpro", "pdq", "gw", "mbasic", "secb"}
+  Private ReadOnly BasicTechnologies As New HashSet(Of String)(StringComparer.Ordinal) From {"qbasic", "qbasicpro", "pdq", "gw", "basic-80", "basic-plus", "altair", "dartmouth", "2600", "trs3", "trs4", "x16", "c64", "atari-xl", "family", "apple2e", "secb"}
   Private ReadOnly SkipFolders As New HashSet(Of String) From {".git", ".github", "bin", "obj", "ci-tools", "docs", "bbc2qb"}
 
   Private ReadOnly Errors As New List(Of String)
@@ -153,7 +153,7 @@ Module Program
     Next
   End Function
 
-  ' A folder inside a Basic technology folder (qbasic, qbasicpro, pdq, gw, mbasic, secb) with a README.md and a .bas file of its own.
+  ' A folder inside a Basic technology folder (qbasic, qbasicpro, pdq, gw, basic-80, basic-plus, altair, dartmouth, 2600, trs3, trs4, x16, c64, atari-xl, family, apple2e, secb) with a README.md and a .bas file of its own.
   Private Function IsBasicSample(dir As String, root As String) As Boolean
     Dim relative = Path.GetRelativePath(root, dir).Replace("\"c, "/"c)
     If Not BasicTechnologies.Contains(relative.Split("/"c)(0)) OrElse relative.IndexOf("/"c) < 0 Then Return False

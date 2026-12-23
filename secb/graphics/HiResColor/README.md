@@ -21,5 +21,5 @@ Super Extended Color BASIC on the Color Computer 3: HSCREEN 2 gives 320 x 192 pi
 In the browser, open **Examples** at [qbasic.com](https://qbasic.com) and choose it, or from a command line:
 
 ```
-basic --dialect SECB --run HIRES.BAS
+basic --run HIRES.BAS --dialect SECB
 ```

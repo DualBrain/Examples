@@ -42,7 +42,18 @@ technology/category/Name
 | `qbasicpro` | QBasic Pro programs that use the modern dialect (what classic QBasic 1.1 cannot run) |
 | `pdq` | Programs for the P.D.Q. library: small, fast QB45 programs with its own error model |
 | `gw` | GW-BASIC programs, including the graphics adapters (CGA, EGA, Tandy) |
-| `mbasic` | Plain line-numbered BASIC that runs on almost any version |
+| `basic-80` | Microsoft BASIC-80 (MBASIC) programs, line-numbered |
+| `basic-plus` | Line-numbered programs that BASIC-PLUS (1975) accepts, most from *BASIC Computer Games* |
+| `altair` | Programs for MITS Altair BASIC |
+| `dartmouth` | Dartmouth BASIC, 1st, 2nd and 4th editions (no samples yet) |
+| `2600` | Programs for the Atari 2600 BASIC Programming cartridge |
+| `trs3` | TRS-80 Model III ROM BASIC (no samples yet) |
+| `trs4` | TRS-80 Model 4 BASIC under TRSDOS 6 (no samples yet) |
+| `x16` | Commander X16 (no samples yet) |
+| `c64` | Commodore 64 (no samples yet) |
+| `atari-xl` | Atari XL (no samples yet) |
+| `family` | Family BASIC (no samples yet) |
+| `apple2e` | Apple IIe (no samples yet) |
 | `secb` | Super Extended Color BASIC for the Color Computer 3 |
 | `vbpge` | Programs written against vbPixelGameEngine: games, and any other kind of UI program |
 | `console` | Plain text programs with `System.Console` |
