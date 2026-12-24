@@ -626,6 +626,22 @@
       "needs": []
     },
     {
+      "id": "amiga/Diamonds",
+      "technology": "amiga",
+      "category": "",
+      "name": "Diamonds and Rings",
+      "description": "Filled diamonds, rings and a painted center on the Amiga's Workbench screen, in Microsoft's Amiga BASIC.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "DIAMONDS.BAS",
+      "dialect": "AMIGA",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
       "id": "apple2e/LoResRings",
       "technology": "apple2e",
       "category": "",
@@ -636,6 +652,20 @@
       "project": "RINGS.BAS",
       "platforms": [
         "apple2e"
+      ],
+      "needs": []
+    },
+    {
+      "id": "atari-xl/Sunburst",
+      "technology": "atari-xl",
+      "category": "",
+      "name": "Sunburst",
+      "description": "Draws rays from the middle of the screen in three colors and plays a scale while the background changes, in Atari BASIC.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "SUNBURST.BAS",
+      "platforms": [
+        "atari-xl"
       ],
       "needs": []
     },
@@ -2299,6 +2329,22 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "TGA.BAS",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "pdq/KeepGoing",
+      "technology": "pdq",
+      "category": "",
+      "name": "Keep Going",
+      "description": "Asks DOS two questions and then makes mistakes on purpose, to show how a P.D.Q. program carries on and reads ERR.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "KEEPGO.BAS",
+      "dialect": "PDQ",
       "platforms": [
         "windows",
         "linux"

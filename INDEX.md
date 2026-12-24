@@ -1,6 +1,6 @@
 # Index of examples
 
-287 samples. Open a folder to read its README, which says how to run it.
+290 samples. Open a folder to read its README, which says how to run it.
 
 Levels are numbered like courses: **101** beginner, **201** intermediate, **301** advanced, **401** is for the ones that make you ask why they are even in this list.
 
@@ -55,11 +55,23 @@ Levels are numbered like courses: **101** beginner, **201** intermediate, **301*
 | [Trap](altair/games/Trap) | 101 | Windows, Linux |  | A number-guessing game with a twist: you try to trap the computer's secret number between two numbers of your choosing, and it says whether the number is inside the trap, larger than both or smaller. You have six guesses to find a number from 1 to 100. |
 | [Word](altair/games/Word) | 201 | Windows, Linux |  | A word-guessing game. The computer picks one of twelve five-letter words, and after each guess it tells you how many letters match and which letters they are, and shows the letters that are in exactly the right place. Type ? to give up and see the answer. |
 
+## amiga
+
+| Sample | Level | Runs on | Uses | About |
+| --- | --- | --- | --- | --- |
+| [Diamonds and Rings](amiga/Diamonds) | 101 | Windows, Linux |  | Filled diamonds, rings and a painted center on the Amiga's Workbench screen, in Microsoft's Amiga BASIC. |
+
 ## apple2e
 
 | Sample | Level | Runs on | Uses | About |
 | --- | --- | --- | --- | --- |
 | [Lo-Res Rings](apple2e/LoResRings) | 101 | Apple IIe |  | Nested rectangles in all the colors of the Apple IIe's low resolution graphics, with a caption in inverse text. |
+
+## atari-xl
+
+| Sample | Level | Runs on | Uses | About |
+| --- | --- | --- | --- | --- |
+| [Sunburst](atari-xl/Sunburst) | 101 | Atari XL |  | Draws rays from the middle of the screen in three colors and plays a scale while the background changes, in Atari BASIC. |
 
 ## basic-80
 
@@ -254,6 +266,12 @@ Levels are numbered like courses: **101** beginner, **201** intermediate, **301*
 | [CGA Graphics](gw/graphics/CgaGraphics) | 101 | Windows, Linux |  | The Color Graphics Adapter in GW-BASIC: SCREEN 1 gives 320 x 200 pixels and four colors at a time. Draws circles, a frame and a sine wave. |
 | [EGA Graphics](gw/graphics/EgaGraphics) | 101 | Windows, Linux |  | The Enhanced Graphics Adapter in GW-BASIC: SCREEN 9 gives 640 x 350 pixels and 16 colors at a time. Draws all 16 colors as bars and a set of concentric circles. |
 | [TGA Graphics](gw/graphics/TgaGraphics) | 101 | Windows, Linux |  | The Tandy Graphics Adapter of the Tandy 1000 in Tandy GW-BASIC: SCREEN 5 gives 320 x 200 pixels and 16 colors. Draws the 16 colors, a fan of lines and a circle. |
+
+## pdq
+
+| Sample | Level | Runs on | Uses | About |
+| --- | --- | --- | --- | --- |
+| [Keep Going](pdq/KeepGoing) | 101 | Windows, Linux |  | Asks DOS two questions and then makes mistakes on purpose, to show how a P.D.Q. program carries on and reads ERR. |
 
 ## qbasic
 
