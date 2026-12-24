@@ -25,7 +25,7 @@ A scale that runs by itself and changes its step while you hold a key.
 In the browser, open **Examples** at [qbasic.com](https://qbasic.com) and choose it, or from a command line:
 
 ```
-basic --run Note_Key.BAS --dialect ATARI2600
+basic --run NoteKey.BAS --dialect ATARI2600
 ```
 
 The keypad, the picture and the sound are what the browser edition and VS Code are for: a plain command line shows only what the program prints.

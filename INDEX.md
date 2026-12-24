@@ -1,6 +1,6 @@
 # Index of examples
 
-278 samples. Open a folder to read its README, which says how to run it.
+287 samples. Open a folder to read its README, which says how to run it.
 
 Levels are numbered like courses: **101** beginner, **201** intermediate, **301** advanced, **401** is for the ones that make you ask why they are even in this list.
 
@@ -54,6 +54,12 @@ Levels are numbered like courses: **101** beginner, **201** intermediate, **301*
 | [Tic Tac Toe 2](altair/games/TicTacToe2) | 201 | Windows, Linux |  | Tic-tac-toe against the computer on a numbered board (squares 1 to 9). You choose X or O and enter the square for each move; the computer replies, the board is shown after every move, and the game reports a win, a loss or a draw. |
 | [Trap](altair/games/Trap) | 101 | Windows, Linux |  | A number-guessing game with a twist: you try to trap the computer's secret number between two numbers of your choosing, and it says whether the number is inside the trap, larger than both or smaller. You have six guesses to find a number from 1 to 100. |
 | [Word](altair/games/Word) | 201 | Windows, Linux |  | A word-guessing game. The computer picks one of twelve five-letter words, and after each guess it tells you how many letters match and which letters they are, and shows the letters that are in exactly the right place. Type ? to give up and see the answer. |
+
+## apple2e
+
+| Sample | Level | Runs on | Uses | About |
+| --- | --- | --- | --- | --- |
+| [Lo-Res Rings](apple2e/LoResRings) | 101 | Apple IIe |  | Nested rectangles in all the colors of the Apple IIe's low resolution graphics, with a caption in inverse text. |
 
 ## basic-80
 
@@ -143,6 +149,12 @@ Levels are numbered like courses: **101** beginner, **201** intermediate, **301*
 | --- | --- | --- | --- | --- |
 | [Times Table](basic-plus/learning/TimesTable) | 101 | Windows, Linux |  | A multiplication table, written the way almost any line-numbered BASIC would accept it: line numbers, PRINT, INPUT, FOR and IF only. |
 
+## c64
+
+| Sample | Level | Runs on | Uses | About |
+| --- | --- | --- | --- | --- |
+| [Color Bars](c64/ColorBars) | 101 | Commodore 64 |  | Paints a bar in each of the Commodore 64's colors, then plays a scale on the SID chip while the border changes. |
+
 ## console
 
 ### audio
@@ -219,6 +231,20 @@ Levels are numbered like courses: **101** beginner, **201** intermediate, **301*
 | --- | --- | --- | --- | --- |
 | [Terminal UI](console/tui/Tui) | 201 | Windows, Linux, macOS | [Terminal.Gui](https://www.nuget.org/packages/Terminal.Gui) | A small text-mode application with a menu bar, a window with controls, message boxes and a status bar, using the [Terminal.Gui](https://www.nuget.org/packages/Terminal.Gui) library. |
 
+## dartmouth
+
+| Sample | Level | Runs on | Uses | About |
+| --- | --- | --- | --- | --- |
+| [Name Sort](dartmouth/NameSort) | 101 | Windows, Linux |  | Sorts five pioneers of computing into order and spells each name out as character codes, in Dartmouth BASIC's 4th edition of 1968. |
+| [Quadratic Roots](dartmouth/QuadraticRoots) | 101 | Windows, Linux |  | Solves a list of quadratic equations in Dartmouth's first BASIC, from May 1964, and says when there is no real root. |
+| [Sales Table](dartmouth/SalesTable) | 101 | Windows, Linux |  | Reads what three salesmen sold of four products into a table and totals each row, in Dartmouth BASIC's 2nd edition of October 1964. |
+
+## family
+
+| Sample | Level | Runs on | Uses | About |
+| --- | --- | --- | --- | --- |
+| [Guess the Word](family/GuessTheWord) | 101 | Windows, Linux |  | A letter guessing game for Nintendo's Family BASIC: find the hidden word before four misses. |
+
 ## gw
 
 ### graphics
@@ -283,6 +309,18 @@ Levels are numbered like courses: **101** beginner, **201** intermediate, **301*
 | Sample | Level | Runs on | Uses | About |
 | --- | --- | --- | --- | --- |
 | [High-Resolution Color](secb/graphics/HiResColor) | 201 | Windows, Linux |  | Super Extended Color BASIC on the Color Computer 3: HSCREEN 2 gives 320 x 192 pixels and 16 colors at once, chosen from 64 with PALETTE. |
+
+## trs3
+
+| Sample | Level | Runs on | Uses | About |
+| --- | --- | --- | --- | --- |
+| [Bouncing Ball](trs3/BouncingBall) | 101 | Windows, Linux |  | A dot bounces around a walled box drawn in the Model III's block graphics, counting every wall it hits. |
+
+## trs4
+
+| Sample | Level | Runs on | Uses | About |
+| --- | --- | --- | --- | --- |
+| [Welcome to the Model 4](trs4/Welcome) | 101 | Windows, Linux |  | A title screen for the TRS-80 Model 4: a banner in reverse video, four tones from the speaker and a greeting by name. |
 
 ## vbpge
 
@@ -463,6 +501,12 @@ Levels are numbered like courses: **101** beginner, **201** intermediate, **301*
 | --- | --- | --- | --- | --- |
 | [Game Loop](winforms/games/GameLoop) | 301 | Windows only |  | A drawing benchmark in a Windows Forms game loop: each frame it clears a double-buffered surface, draws 1,400 random shapes and shows how many frames per second it managed. |
 | [Typing Invaders](winforms/games/TypingInvaders) | 201 | Windows only |  | Letters fall down the window and you shoot them by pressing the matching key. |
+
+## x16
+
+| Sample | Level | Runs on | Uses | About |
+| --- | --- | --- | --- | --- |
+| [Shapes](x16/Shapes) | 101 | Commander X16 |  | Draws rings, diagonals, a frame and a row of color swatches on the Commander X16's 320 by 240 screen. |
 
 ---
 

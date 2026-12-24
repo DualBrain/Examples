@@ -10,6 +10,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "Clock.BAS",
+      "dialect": "ATARI2600",
       "platforms": [
         "windows",
         "linux"
@@ -25,6 +26,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "Key.BAS",
+      "dialect": "ATARI2600",
       "platforms": [
         "windows",
         "linux"
@@ -39,7 +41,8 @@
       "description": "Shows which key is held and which was held last.",
       "level": 101,
       "levelName": "Beginner",
-      "project": "Key_Test.BAS",
+      "project": "KeyTest.BAS",
+      "dialect": "ATARI2600",
       "platforms": [
         "windows",
         "linux"
@@ -54,7 +57,8 @@
       "description": "A scale that runs by itself and changes its step while you hold a key.",
       "level": 101,
       "levelName": "Beginner",
-      "project": "Note_Key.BAS",
+      "project": "NoteKey.BAS",
+      "dialect": "ATARI2600",
       "platforms": [
         "windows",
         "linux"
@@ -70,6 +74,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "Notes.BAS",
+      "dialect": "ATARI2600",
       "platforms": [
         "windows",
         "linux"
@@ -85,6 +90,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "Pong1.BAS",
+      "dialect": "ATARI2600",
       "platforms": [
         "windows",
         "linux"
@@ -100,6 +106,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "Pong2.BAS",
+      "dialect": "ATARI2600",
       "platforms": [
         "windows",
         "linux"
@@ -115,6 +122,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "Tune.BAS",
+      "dialect": "ATARI2600",
       "platforms": [
         "windows",
         "linux"
@@ -130,6 +138,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "23MATCH.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -145,6 +154,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "AMAZING.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -160,6 +170,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "ANIMAL.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -175,6 +186,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "BAGELS.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -190,6 +202,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "BANNER.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -205,6 +218,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "BASKETBL.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -220,6 +234,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "BLACKJCK.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -235,6 +250,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "BOWLING.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -250,6 +266,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "BUG.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -265,6 +282,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "CALENDAR.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -280,6 +298,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "CHECKERS.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -295,6 +314,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "CHIEF.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -310,6 +330,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "DIAMOND.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -325,6 +346,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "FLIPFLOP.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -340,6 +362,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "HANGMAN.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -355,6 +378,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "HEXAPAWN.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -370,6 +394,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "HOCKEY.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -385,6 +410,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "KING.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -400,6 +426,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "LETTER.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -415,6 +442,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "LIFE.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -430,6 +458,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "LOVE.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -445,6 +474,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "MASTRMND.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -460,6 +490,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "NAME.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -475,6 +506,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "POETRY.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -490,6 +522,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "POKER.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -505,6 +538,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "ROULETTE.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -520,6 +554,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "SLALOM.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -535,6 +570,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "STARS.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -550,6 +586,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "TICTAC2.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -565,6 +602,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "TRAP.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
@@ -580,9 +618,24 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "WORD.BAS",
+      "dialect": "ALTAIR",
       "platforms": [
         "windows",
         "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "apple2e/LoResRings",
+      "technology": "apple2e",
+      "category": "",
+      "name": "Lo-Res Rings",
+      "description": "Nested rectangles in all the colors of the Apple IIe's low resolution graphics, with a caption in inverse text.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "RINGS.BAS",
+      "platforms": [
+        "apple2e"
       ],
       "needs": []
     },
@@ -595,6 +648,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "QUBIC.BAS",
+      "dialect": "MBASIC",
       "platforms": [
         "windows",
         "linux"
@@ -610,6 +664,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "3DPLOT.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -625,6 +680,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "ACEYDUCY.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -640,6 +696,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "AWARI.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -655,6 +712,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "BATTLE.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -670,6 +728,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "BATNUM.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -685,6 +744,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "BOMBARD.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -700,6 +760,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "BOMBSAWY.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -715,6 +776,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "BOUNCE.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -730,6 +792,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "BOXING.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -745,6 +808,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "BULLFGHT.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -760,6 +824,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "BULLSEYE.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -775,6 +840,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "BUNNY.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -790,6 +856,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "BUZZWORD.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -805,6 +872,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "CHANGE.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -820,6 +888,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "CHEMIST.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -835,6 +904,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "CHOMP.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -850,6 +920,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "COMBAT.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -865,6 +936,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "CRAPS.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -880,6 +952,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "CUBE.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -895,6 +968,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "DEPTHCHG.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -910,6 +984,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "DICE.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -925,6 +1000,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "DIGITS.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -940,6 +1016,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "EVENWIN1.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -955,6 +1032,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "EVENWIN2.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -970,6 +1048,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "FOOTBAL1.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -985,6 +1064,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "FOOTBAL2.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1000,6 +1080,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "FURTRADR.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1015,6 +1096,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "GOLF.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1030,6 +1112,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "GOMOKO.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1045,6 +1128,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "GUESS.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1060,6 +1144,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "GUNNER.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1075,6 +1160,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "HAMURABI.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1090,6 +1176,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "HELLO.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1105,6 +1192,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "HIQ.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1120,6 +1208,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "HILO.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1135,6 +1224,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "HORSRACE.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1150,6 +1240,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "HURKLE.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1165,6 +1256,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "KINEMA.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1180,6 +1272,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "LIFE2.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1195,6 +1288,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "LITQUIZ.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1210,6 +1304,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "LEM.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1225,6 +1320,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "LUNAR.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1240,6 +1336,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "ROCKET.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1255,6 +1352,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "MATHDICE.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1270,6 +1368,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "MUGWUMP.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1285,6 +1384,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "NICOMA.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1300,6 +1400,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "NIM.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1315,6 +1416,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "NUMBER.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1330,6 +1432,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "ONECHECK.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1345,6 +1448,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "ORBIT.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1360,6 +1464,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "PIZZA.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1375,6 +1480,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "QUEEN.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1390,6 +1496,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "REVERSE.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1405,6 +1512,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "ROCKSP.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1420,6 +1528,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "RUSROU.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1435,6 +1544,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "SALVO.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1450,6 +1560,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "SINEWAVE.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1465,6 +1576,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "SLOTS.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1480,6 +1592,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "SPLAT.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1495,6 +1608,7 @@
       "level": 301,
       "levelName": "Advanced",
       "project": "STOCK.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1510,6 +1624,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "SYNONYM.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1525,6 +1640,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "TARGET.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1540,6 +1656,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "TICTAC1.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1555,6 +1672,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "TOWERS.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1570,6 +1688,7 @@
       "level": 101,
       "levelName": "Beginner",
       "project": "TRAIN.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1585,6 +1704,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "WAR.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1600,6 +1720,7 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "WEEKDAY.BAS",
+      "dialect": "BASICPLUS",
       "platforms": [
         "windows",
         "linux"
@@ -1618,6 +1739,20 @@
       "platforms": [
         "windows",
         "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "c64/ColorBars",
+      "technology": "c64",
+      "category": "",
+      "name": "Color Bars",
+      "description": "Paints a bar in each of the Commodore 64's colors, then plays a scale on the SID chip while the border changes.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "COLORBAR.BAS",
+      "platforms": [
+        "c64"
       ],
       "needs": []
     },
@@ -2062,6 +2197,70 @@
       ]
     },
     {
+      "id": "dartmouth/NameSort",
+      "technology": "dartmouth",
+      "category": "",
+      "name": "Name Sort",
+      "description": "Sorts five pioneers of computing into order and spells each name out as character codes, in Dartmouth BASIC's 4th edition of 1968.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "NAMESORT.BAS",
+      "dialect": "BASIC4",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "dartmouth/QuadraticRoots",
+      "technology": "dartmouth",
+      "category": "",
+      "name": "Quadratic Roots",
+      "description": "Solves a list of quadratic equations in Dartmouth's first BASIC, from May 1964, and says when there is no real root.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "QUAD.BAS",
+      "dialect": "BASIC1",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "dartmouth/SalesTable",
+      "technology": "dartmouth",
+      "category": "",
+      "name": "Sales Table",
+      "description": "Reads what three salesmen sold of four products into a table and totals each row, in Dartmouth BASIC's 2nd edition of October 1964.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "SALES.BAS",
+      "dialect": "BASIC2",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "family/GuessTheWord",
+      "technology": "family",
+      "category": "",
+      "name": "Guess the Word",
+      "description": "A letter guessing game for Nintendo's Family BASIC: find the hidden word before four misses.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "GUESS.BAS",
+      "dialect": "FAMILY",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
       "id": "gw/graphics/CgaGraphics",
       "technology": "gw",
       "category": "graphics",
@@ -2291,6 +2490,39 @@
       "level": 201,
       "levelName": "Intermediate",
       "project": "HIRES.BAS",
+      "dialect": "SECB",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "trs3/BouncingBall",
+      "technology": "trs3",
+      "category": "",
+      "name": "Bouncing Ball",
+      "description": "A dot bounces around a walled box drawn in the Model III's block graphics, counting every wall it hits.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "BOUNCE.BAS",
+      "dialect": "TRSM3",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "needs": []
+    },
+    {
+      "id": "trs4/Welcome",
+      "technology": "trs4",
+      "category": "",
+      "name": "Welcome to the Model 4",
+      "description": "A title screen for the TRS-80 Model 4: a banner in reverse video, four tones from the speaker and a greeting by name.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "WELCOME.BAS",
+      "dialect": "TRSDOS6",
       "platforms": [
         "windows",
         "linux"
@@ -4564,6 +4796,20 @@
       "project": "TypingInvaders.vbproj",
       "platforms": [
         "windows"
+      ],
+      "needs": []
+    },
+    {
+      "id": "x16/Shapes",
+      "technology": "x16",
+      "category": "",
+      "name": "Shapes",
+      "description": "Draws rings, diagonals, a frame and a row of color swatches on the Commander X16's 320 by 240 screen.",
+      "level": 101,
+      "levelName": "Beginner",
+      "project": "SHAPES.BAS",
+      "platforms": [
+        "x16"
       ],
       "needs": []
     }

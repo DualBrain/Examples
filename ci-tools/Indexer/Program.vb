@@ -9,7 +9,8 @@
 '
 ' QBasic samples (the "qbasic" technology folder: programs that run in QBasic 1.1 as well) and QBasic Pro samples ("qbasicpro": programs that need the modern dialect) have no project: a sample is a folder with a README.md and a .bas file directly in it. The same
 ' README lines are read; the program is the .bas file the "Run it" command names (or the only .bas), and it runs on the Windows and Linux builds
-' (the win64 and elf64 targets) unless a "**Runs on:**" line says otherwise. The other technology folders under the root are not scanned for .bas.
+' (the win64 and elf64 targets) unless a "**Runs on:**" line says otherwise; a sample for a machine whose BASIC we do not run (apple2e, atari-xl, c64, x16) runs on that machine. A
+' "--dialect ID" on the "Run it" command is written to the index, so that an editor opens the sample in that BASIC. The other technology folders under the root are not scanned for .bas.
 '   .vbproj    the target framework ("-windows" means Windows only, "-android" means Android, a WebAssembly SDK means a browser) and the
 '              PackageReference list (needs). A folder inside the sample with a .vbproj of its own (Web, Android) adds its platform;
 '              a sample that is only a library runs on what its folders run on. A "**Runs on:** Windows" line in the README overrides all of that.
@@ -33,7 +34,10 @@ Module Program
   Private ReadOnly AllPlatforms As String() = {"windows", "linux", "macos"}
   ' Every platform a sample can run on, in the order they are shown, and how each is written
   Private ReadOnly PlatformNames As New Dictionary(Of String, String) From {
-    {"windows", "Windows"}, {"linux", "Linux"}, {"macos", "macOS"}, {"webassembly", "WebAssembly"}, {"android", "Android"}}
+    {"windows", "Windows"}, {"linux", "Linux"}, {"macos", "macOS"}, {"webassembly", "WebAssembly"}, {"android", "Android"},
+    {"apple2e", "Apple IIe"}, {"atari-xl", "Atari XL"}, {"c64", "Commodore 64"}, {"x16", "Commander X16"}}
+  ' Technology folders whose BASIC we do not run: their samples run on the machine itself, which has the folder's name
+  Private ReadOnly MachineTechnologies As New HashSet(Of String)(StringComparer.Ordinal) From {"apple2e", "atari-xl", "c64", "x16"}
   ' Technology folders whose samples are .bas programs instead of .vbproj projects
   Private ReadOnly BasicTechnologies As New HashSet(Of String)(StringComparer.Ordinal) From {"qbasic", "qbasicpro", "pdq", "gw", "basic-80", "basic-plus", "altair", "dartmouth", "2600", "trs3", "trs4", "x16", "c64", "atari-xl", "family", "apple2e", "secb"}
   Private ReadOnly SkipFolders As New HashSet(Of String) From {".git", ".github", "bin", "obj", "ci-tools", "docs", "bbc2qb"}
@@ -53,6 +57,9 @@ Module Program
     Public Property Level As Integer
     Public Property LevelName As String = ""
     Public Property Project As String = ""
+    ''' <summary>The dialect the README's "basic --run x.bas --dialect ID" line names, for a .bas sample whose line names one.</summary>
+    <JsonIgnore(Condition:=JsonIgnoreCondition.WhenWritingNull)>
+    Public Property Dialect As String = Nothing
     Public Property Platforms As String() = {}
     ''' <summary>The operating systems the build command builds this sample on (not written to index.json). A sample for Android, which
     ''' needs a workload and an SDK, is built by hand.</summary>
@@ -261,7 +268,9 @@ Module Program
       Fail(s.Id, $"{files.Count} .bas files and the README's ""basic --build x.bas"" line names none of them")
       Return False
     End If
-    Dim platforms = If(s.RunsOnDeclared, {"windows", "linux"})
+    Dim dialect = Regex.Match(text, "basic\s+--(?:build|run)\s+\S+\.bas\s+--dialect[ \t]+([A-Za-z0-9-]+)", RegexOptions.IgnoreCase)
+    If dialect.Success Then s.Dialect = dialect.Groups(1).Value.ToUpperInvariant()
+    Dim platforms = If(s.RunsOnDeclared, If(MachineTechnologies.Contains(s.Technology), {s.Technology}, {"windows", "linux"}))
     s.Platforms = PlatformNames.Keys.Where(Function(k) platforms.Contains(k)).ToArray()
     s.BuildOn = Array.Empty(Of String)()
     s.Needs = Array.Empty(Of String)()
